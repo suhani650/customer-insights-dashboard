@@ -1,0 +1,2001 @@
+Customer_ID,Customer_Name,Age,Gender,City,Product,Quantity,Price,Discount_Percent,Sales_Amount,Payment_Mode,Customer_Segment,Purchase_Date,Customer_Rating
+CUST00001,Catherine Nolan,33,Male,Chennai,Phone,4,31302,18,102670.56,UPI,Regular,2025-05-04,2
+CUST00002,Jennifer Ibarra,29,Male,Hyderabad,Speaker,2,79440,28,114393.6,Net Banking,VIP,2024-02-08,2
+CUST00003,Warren Terry,21,Female,Bangalore,Speaker,4,48234,9,175571.76,Cash,Premium,2024-08-29,1
+CUST00004,Dylan Wilson,34,Female,Delhi,Camera,4,40141,8,147718.88,Credit Card,VIP,2024-12-23,5
+CUST00005,Jason Pena,38,Female,Chennai,Camera,1,16109,27,11759.57,UPI,Premium,2024-03-17,4
+CUST00006,Karen Garner,40,Female,Jaipur,Speaker,4,38144,7,141895.68,Net Banking,Premium,2025-03-17,2
+CUST00007,Michele Mueller,58,Female,Chennai,Tablet,3,2432,23,5617.92,Net Banking,Premium,2024-06-03,1
+CUST00008,Lisa Rice,30,Female,Hyderabad,Camera,3,7841,24,17877.48,UPI,Regular,2024-08-17,5
+CUST00009,Julie Miller,25,Female,Jaipur,Smartwatch,4,36072,17,119759.04000000001,Net Banking,Premium,2024-01-03,1
+CUST00010,Tanya Jones,45,Male,Kolkata,Camera,3,6905,10,18643.5,Net Banking,VIP,2024-01-15,1
+CUST00011,Stephanie Sullivan,38,Male,Delhi,Laptop,1,7565,7,7035.45,Credit Card,VIP,2024-06-11,3
+CUST00012,Eric Pratt,40,Male,Bangalore,Camera,5,67565,10,304042.5,Cash,Premium,2024-08-19,2
+CUST00013,Nicole Herring,26,Female,Jaipur,Headphones,3,39786,6,112196.52,UPI,Regular,2024-12-05,4
+CUST00014,Michael Martinez,58,Female,Chennai,Headphones,5,20028,16,84117.6,Debit Card,VIP,2024-12-13,3
+CUST00015,Danny Roth,29,Female,Jaipur,Tablet,1,27180,15,23103.0,UPI,VIP,2024-03-26,5
+CUST00016,David Graham,39,Male,Jaipur,Speaker,3,40319,17,100394.31,Cash,VIP,2024-03-15,1
+CUST00017,Allison Summers,31,Female,Chennai,Speaker,5,69231,3,335770.35,Net Banking,Premium,2024-02-18,3
+CUST00018,Danielle Ball,33,Female,Mumbai,Speaker,3,62886,0,188658.0,UPI,VIP,2025-01-22,5
+CUST00019,Justin Yang,26,Female,Chennai,Camera,1,30031,19,24325.11,Cash,Regular,2024-12-07,4
+CUST00020,Teresa Wood,20,Male,Delhi,Laptop,5,32829,3,159220.65,UPI,Premium,2024-05-02,1
+CUST00021,David Larson,55,Female,Pune,Smartwatch,2,74328,16,124871.04000000001,Cash,Regular,2024-03-31,5
+CUST00022,Lisa Perez,58,Male,Pune,Laptop,1,61225,6,57551.5,Credit Card,VIP,2024-03-30,3
+CUST00023,John Cruz,58,Female,Mumbai,Tablet,4,41390,15,140726.0,Credit Card,VIP,2024-11-13,3
+CUST00024,Gwendolyn Thompson,48,Female,Delhi,Printer,5,57466,9,261470.3,Net Banking,Regular,2025-04-12,4
+CUST00025,Erin Curtis,20,Male,Delhi,Headphones,4,70764,9,257580.96,Cash,VIP,2024-12-08,2
+CUST00026,Paul Sutton,21,Male,Jaipur,Camera,3,32528,10,87825.6,UPI,Regular,2025-04-20,3
+CUST00027,Veronica Smith DDS,58,Male,Kolkata,Smartwatch,4,17398,3,67504.24,UPI,Premium,2025-03-23,5
+CUST00028,Joshua Price,49,Male,Mumbai,Camera,1,67714,18,55525.479999999996,Net Banking,VIP,2024-06-03,1
+CUST00029,Wendy Crosby,43,Female,Kolkata,Phone,4,15039,26,44515.44,Debit Card,Premium,2024-03-14,3
+CUST00030,Matthew Gibson,42,Female,Kolkata,Speaker,4,3534,28,10177.92,Cash,VIP,2024-04-14,3
+CUST00031,Anthony Ortiz,48,Male,Pune,Headphones,1,25155,20,20124.0,Net Banking,Regular,2024-10-12,2
+CUST00032,Willie Ochoa,31,Female,Chennai,Laptop,4,35885,29,101913.4,UPI,Premium,2024-09-10,4
+CUST00033,Nicole Jacobs,37,Male,Mumbai,Smartwatch,5,17713,6,83251.1,Debit Card,Regular,2024-10-28,1
+CUST00034,Veronica Edwards,19,Male,Chennai,Phone,3,8797,22,20584.98,UPI,Premium,2025-05-14,4
+CUST00035,Patricia Richmond,34,Male,Jaipur,Speaker,5,1742,15,7403.5,Debit Card,Regular,2024-04-07,2
+CUST00036,Kevin Leonard,31,Female,Mumbai,Tablet,3,3509,10,9474.3,Net Banking,Regular,2025-05-13,5
+CUST00037,Andrea Johnson,29,Male,Chennai,Headphones,1,665,2,651.7,UPI,Premium,2024-03-20,1
+CUST00038,Monica Young,51,Female,Chennai,Speaker,5,61659,22,240470.1,Cash,VIP,2024-12-29,2
+CUST00039,Ryan White,54,Female,Chennai,Laptop,5,3733,11,16611.85,UPI,VIP,2024-11-30,5
+CUST00040,Jim Flores,23,Female,Bangalore,Phone,3,7315,30,15361.5,Cash,VIP,2025-03-30,1
+CUST00041,Caitlin Ferguson,38,Male,Mumbai,Camera,5,39159,18,160551.9,Debit Card,Regular,2024-06-12,5
+CUST00042,Robert Morgan,26,Female,Hyderabad,Smartwatch,2,20582,17,34166.12,Cash,Regular,2025-04-27,3
+CUST00043,Clayton Clark,36,Male,Hyderabad,Camera,4,5357,4,20570.88,Debit Card,Regular,2024-06-03,4
+CUST00044,Patricia Fuller,52,Male,Kolkata,Laptop,3,45390,20,108936.0,Debit Card,VIP,2025-02-09,5
+CUST00045,Cheryl Foster,46,Male,Bangalore,Camera,1,6674,6,6273.56,UPI,VIP,2024-04-04,4
+CUST00046,Lauren Garcia,52,Male,Hyderabad,Camera,1,31906,6,29991.64,Cash,VIP,2025-02-12,2
+CUST00047,Charles Cruz,53,Male,Pune,Headphones,2,29523,29,41922.66,Net Banking,VIP,2025-02-15,2
+CUST00048,Mrs. Tina Carter,22,Female,Mumbai,Tablet,3,78323,15,199723.65,Credit Card,Premium,2025-04-29,3
+CUST00049,Cody Sawyer,40,Female,Chennai,Headphones,5,2359,26,8728.3,UPI,Premium,2024-12-04,2
+CUST00050,Briana Warner MD,20,Male,Mumbai,Smartwatch,2,32947,15,56009.9,Credit Card,Premium,2024-04-12,2
+CUST00051,Nicholas Brady,43,Female,Kolkata,Printer,5,23085,17,95802.75,Net Banking,VIP,2024-03-28,1
+CUST00052,Shane Ramsey,29,Female,Chennai,Laptop,4,65957,24,200509.28,Cash,Premium,2025-04-12,3
+CUST00053,Roger Thompson,58,Male,Bangalore,Printer,4,19259,21,60858.44,Credit Card,Regular,2024-10-12,3
+CUST00054,Julia Whitehead,50,Male,Delhi,Speaker,3,71207,17,177305.43,Net Banking,Premium,2024-12-23,4
+CUST00055,Candice Duncan,42,Female,Kolkata,Laptop,4,49340,1,195386.4,Debit Card,Premium,2024-10-01,5
+CUST00056,Sarah Smith,35,Male,Bangalore,Laptop,5,53450,24,203110.0,Cash,Regular,2025-03-31,1
+CUST00057,Emily Frey,32,Male,Hyderabad,Camera,1,35185,22,27444.3,Credit Card,Premium,2025-01-04,5
+CUST00058,Christina Blake,29,Male,Pune,Printer,4,14613,6,54944.88,Cash,Premium,2025-04-14,3
+CUST00059,Brandon Allen,43,Female,Bangalore,Headphones,2,39107,15,66481.9,Net Banking,VIP,2025-04-30,5
+CUST00060,Bryan Barber,20,Female,Pune,Smartwatch,4,57176,22,178389.12,Cash,Premium,2025-04-27,3
+CUST00061,Dakota Bishop,31,Male,Delhi,Tablet,5,70160,29,249068.0,UPI,Regular,2024-03-08,1
+CUST00062,Victor Perkins,37,Male,Bangalore,Smartwatch,3,38269,28,82661.04000000001,Credit Card,Premium,2024-05-01,3
+CUST00063,Amber Cook,47,Female,Delhi,Printer,4,70979,8,261202.72,Cash,Premium,2024-10-30,2
+CUST00064,Justin Harrison,43,Female,Bangalore,Speaker,4,26847,5,102018.6,Debit Card,Premium,2024-08-22,3
+CUST00065,Wendy Brown,32,Female,Bangalore,Speaker,1,59388,10,53449.2,Debit Card,Premium,2024-04-29,1
+CUST00066,Miss Jennifer Jackson,33,Male,Mumbai,Phone,4,71827,15,244211.8,Cash,Regular,2024-02-10,4
+CUST00067,Tammy Harvey,53,Female,Pune,Headphones,2,40427,30,56597.8,Debit Card,VIP,2024-10-07,5
+CUST00068,Michael Vega,60,Male,Chennai,Printer,3,37369,7,104259.51,Net Banking,Regular,2024-10-19,3
+CUST00069,Jill Young,30,Female,Hyderabad,Tablet,4,61749,14,212416.56,Net Banking,VIP,2025-01-14,3
+CUST00070,Kim Durham,54,Female,Kolkata,Phone,4,44904,30,125731.2,Debit Card,VIP,2024-01-17,2
+CUST00071,Amy Stephenson DDS,23,Female,Mumbai,Tablet,2,76705,6,144205.4,Credit Card,Premium,2024-05-30,2
+CUST00072,Elizabeth Carter,22,Female,Kolkata,Speaker,1,71684,12,63081.92,Cash,VIP,2025-02-21,5
+CUST00073,Megan Hill,25,Male,Pune,Speaker,3,68518,0,205554.0,Net Banking,Premium,2024-07-11,5
+CUST00074,Christopher Marsh,32,Male,Hyderabad,Printer,4,32123,12,113072.95999999999,Cash,Regular,2025-02-24,4
+CUST00075,Kathy Zhang,34,Male,Kolkata,Speaker,1,16571,4,15908.16,Debit Card,VIP,2024-12-04,2
+CUST00076,Timothy Hogan,24,Female,Chennai,Printer,3,76420,17,190285.8,Credit Card,Premium,2024-03-07,5
+CUST00077,James Sims,35,Female,Kolkata,Phone,4,45921,29,130415.64,Credit Card,Regular,2024-10-17,2
+CUST00078,Stephanie Hines,23,Male,Mumbai,Camera,4,54630,15,185742.0,Credit Card,Regular,2024-10-19,1
+CUST00079,Jacob Smith,19,Female,Jaipur,Camera,5,70429,8,323973.4,UPI,Premium,2024-04-16,3
+CUST00080,Samantha Daniels,26,Male,Jaipur,Tablet,2,9797,14,16850.84,UPI,Regular,2024-09-29,1
+CUST00081,Brandy Henry,42,Male,Bangalore,Camera,5,23058,15,97996.5,UPI,VIP,2024-07-16,3
+CUST00082,Nicholas Jackson,35,Male,Hyderabad,Camera,2,3062,18,5021.68,Cash,Premium,2024-10-25,5
+CUST00083,Justin Green,48,Female,Jaipur,Phone,3,67584,15,172339.2,UPI,Regular,2024-05-19,4
+CUST00084,Rebecca Miller,43,Female,Kolkata,Headphones,3,13317,27,29164.23,UPI,Premium,2024-03-09,1
+CUST00085,Shane Perez,31,Male,Delhi,Headphones,4,44294,28,127566.72,Net Banking,Regular,2025-02-06,4
+CUST00086,Tonya Reynolds,40,Male,Jaipur,Camera,5,49329,6,231846.3,Credit Card,VIP,2025-04-13,3
+CUST00087,Adam Welch,32,Male,Pune,Headphones,5,31044,24,117967.2,Cash,Premium,2024-04-30,3
+CUST00088,Ashley Turner,40,Male,Delhi,Smartwatch,4,19760,10,71136.0,UPI,VIP,2024-10-05,3
+CUST00089,Emily Mendez,41,Female,Chennai,Laptop,5,39172,23,150812.2,Cash,Premium,2025-04-02,4
+CUST00090,Christopher Johnson,50,Male,Kolkata,Camera,1,32085,16,26951.4,Net Banking,VIP,2024-07-07,3
+CUST00091,Michael Walker,48,Female,Mumbai,Laptop,2,26606,5,50551.4,Debit Card,Regular,2024-03-05,1
+CUST00092,Heather Murray,58,Female,Pune,Tablet,5,43032,12,189340.8,Debit Card,Premium,2024-02-22,5
+CUST00093,Audrey Miller,60,Male,Jaipur,Laptop,2,9008,12,15854.08,UPI,Regular,2025-03-10,5
+CUST00094,Mrs. Jennifer Taylor DVM,50,Female,Hyderabad,Smartwatch,3,34370,10,92799.0,Debit Card,VIP,2024-05-31,1
+CUST00095,Katherine Woodward,21,Female,Chennai,Printer,3,43805,30,91990.5,Cash,Premium,2025-02-16,3
+CUST00096,Jason Long,52,Male,Kolkata,Smartwatch,3,62328,20,149587.2,Cash,VIP,2024-05-22,5
+CUST00097,Allen Bell,58,Male,Pune,Speaker,4,1021,28,2940.48,UPI,VIP,2025-01-08,1
+CUST00098,Joseph Warren,60,Male,Hyderabad,Speaker,1,46269,30,32388.3,Debit Card,Premium,2024-06-16,3
+CUST00099,Alvin Marquez,42,Male,Hyderabad,Printer,4,12775,19,41391.0,Net Banking,Premium,2024-06-05,1
+CUST00100,Rachel White,33,Male,Pune,Smartwatch,4,7493,18,24577.04,Debit Card,VIP,2024-06-10,1
+CUST00101,Katrina Velez,33,Female,Hyderabad,Phone,4,21414,27,62528.880000000005,Cash,Premium,2024-02-29,2
+CUST00102,Rebecca Thomas,32,Female,Kolkata,Laptop,2,58983,21,93193.14,Cash,VIP,2025-02-07,5
+CUST00103,Ebony Richardson,52,Female,Hyderabad,Phone,5,19578,16,82227.6,Net Banking,Premium,2024-12-26,1
+CUST00104,Hailey Brooks,29,Male,Chennai,Tablet,3,20530,12,54199.2,Net Banking,Premium,2025-03-02,4
+CUST00105,Julia Wade,39,Male,Hyderabad,Laptop,4,51930,14,178639.2,UPI,Regular,2024-12-04,5
+CUST00106,Alice Fleming,41,Female,Delhi,Speaker,5,36416,14,156588.8,Credit Card,Regular,2024-01-25,4
+CUST00107,Kevin Buchanan,28,Female,Chennai,Camera,2,44091,5,83772.9,Cash,Regular,2024-05-19,2
+CUST00108,Sara Oliver,34,Female,Mumbai,Headphones,2,54358,24,82624.16,UPI,VIP,2025-01-09,3
+CUST00109,Suzanne Heath,25,Female,Pune,Phone,4,49947,17,165824.04,UPI,Premium,2024-05-17,4
+CUST00110,Linda Nelson,42,Male,Hyderabad,Phone,5,10189,4,48907.2,Cash,Regular,2024-09-26,3
+CUST00111,Richard Castillo,21,Female,Kolkata,Smartwatch,2,66464,14,114318.08,Cash,VIP,2024-11-10,5
+CUST00112,Luke Williams,22,Male,Kolkata,Speaker,2,30661,3,59482.34,Debit Card,VIP,2024-03-20,2
+CUST00113,Jack Hines,40,Female,Pune,Tablet,3,61522,29,131041.86,UPI,Premium,2024-02-11,4
+CUST00114,Robert Fox,35,Female,Hyderabad,Tablet,2,10152,25,15228.0,Net Banking,Regular,2024-09-21,2
+CUST00115,Johnny Palmer,24,Male,Pune,Speaker,4,61494,26,182022.24,Debit Card,Regular,2024-02-05,5
+CUST00116,Colleen Mays,34,Male,Chennai,Headphones,3,5474,4,15765.12,Cash,Premium,2024-09-13,5
+CUST00117,Joseph Bryant,18,Male,Delhi,Smartwatch,3,73897,11,197304.99,Credit Card,Premium,2024-12-14,3
+CUST00118,Troy Moore,59,Female,Chennai,Smartwatch,3,72157,1,214306.29,Debit Card,Regular,2025-04-17,2
+CUST00119,Sophia Martinez,20,Male,Mumbai,Printer,4,12848,28,37002.24,Net Banking,VIP,2024-07-24,1
+CUST00120,Jeremy Mckinney,55,Male,Chennai,Speaker,2,40082,29,56916.44,Cash,Premium,2025-04-21,4
+CUST00121,Cynthia Owens,21,Female,Chennai,Speaker,3,28246,19,68637.78,Debit Card,Premium,2024-10-08,3
+CUST00122,Jacob Grimes,35,Male,Pune,Printer,2,30178,1,59752.44,Net Banking,Premium,2024-05-20,4
+CUST00123,Thomas Waters,55,Female,Hyderabad,Phone,5,68838,28,247816.8,UPI,VIP,2024-05-21,1
+CUST00124,Alice Rubio,49,Female,Hyderabad,Tablet,2,56323,26,83358.04000000001,Cash,Regular,2025-01-23,5
+CUST00125,Crystal Schultz,40,Female,Kolkata,Tablet,2,62483,3,121217.02,Net Banking,Regular,2024-12-01,3
+CUST00126,Kelly Gibson,49,Female,Jaipur,Headphones,5,53364,17,221460.6,UPI,VIP,2024-02-02,3
+CUST00127,Linda Pierce,59,Male,Chennai,Headphones,3,58886,24,134260.08000000002,Credit Card,Premium,2024-03-04,4
+CUST00128,Amy Moore,55,Male,Jaipur,Speaker,1,20497,22,15987.66,Net Banking,VIP,2024-04-08,4
+CUST00129,Mary Brown,35,Female,Chennai,Headphones,5,75329,25,282483.75,Credit Card,VIP,2025-01-04,3
+CUST00130,Dawn Lucas,44,Male,Mumbai,Printer,3,5545,19,13474.35,UPI,VIP,2024-09-16,1
+CUST00131,Matthew Flynn,43,Female,Delhi,Smartwatch,2,33976,25,50964.0,Cash,Regular,2024-12-07,5
+CUST00132,James Cox,48,Male,Delhi,Camera,5,8262,5,39244.5,Debit Card,VIP,2024-06-11,4
+CUST00133,Jeffrey Oconnor,46,Female,Bangalore,Speaker,1,8413,18,6898.66,Credit Card,Premium,2024-08-15,1
+CUST00134,Kevin Ochoa,20,Female,Mumbai,Laptop,5,52185,14,224395.5,Cash,Regular,2024-12-22,3
+CUST00135,Sarah White,54,Male,Pune,Printer,2,65472,17,108683.52,Net Banking,Regular,2025-01-15,4
+CUST00136,Paul Kelley,41,Male,Hyderabad,Phone,2,6224,15,10580.8,Credit Card,Premium,2025-04-09,4
+CUST00137,Jennifer Green,20,Female,Pune,Laptop,2,50506,29,71718.52,UPI,Premium,2024-01-24,1
+CUST00138,Justin Brandt,20,Female,Mumbai,Headphones,4,41028,17,136212.96,Cash,VIP,2024-08-01,4
+CUST00139,Nicole Anderson,29,Male,Kolkata,Headphones,1,54173,17,44963.59,Cash,Premium,2024-03-30,2
+CUST00140,Todd Villarreal,41,Male,Kolkata,Camera,5,1798,18,7371.8,Debit Card,VIP,2024-03-02,3
+CUST00141,Erik Graves,44,Female,Kolkata,Speaker,1,22755,26,16838.7,Cash,Regular,2024-11-07,2
+CUST00142,Sandra Brown,18,Female,Hyderabad,Laptop,2,20940,1,41461.2,UPI,Regular,2024-02-07,2
+CUST00143,Sean Smith,33,Male,Kolkata,Speaker,1,12335,14,10608.1,Debit Card,VIP,2024-06-07,4
+CUST00144,Wendy Saunders,60,Female,Mumbai,Smartwatch,4,28317,11,100808.52,UPI,Premium,2025-05-07,4
+CUST00145,Dustin Morrow,48,Female,Kolkata,Laptop,1,63420,23,48833.4,Net Banking,Premium,2024-07-17,5
+CUST00146,Amanda Garcia,21,Male,Hyderabad,Smartwatch,3,67441,10,182090.7,UPI,Premium,2024-07-02,2
+CUST00147,Ariana Jordan,42,Female,Delhi,Phone,2,12073,26,17868.04,Cash,Premium,2025-05-06,1
+CUST00148,Julie Coleman,25,Male,Kolkata,Smartwatch,5,78059,18,320041.9,Debit Card,Premium,2024-09-21,4
+CUST00149,David Simon,36,Male,Mumbai,Printer,4,66551,19,215625.24,Credit Card,Regular,2024-12-24,4
+CUST00150,Matthew Nelson,40,Female,Delhi,Laptop,3,16975,24,38703.0,Credit Card,Premium,2024-05-31,3
+CUST00151,Brian Gill,49,Male,Delhi,Printer,1,20044,14,17237.84,Net Banking,Regular,2024-10-18,2
+CUST00152,Courtney Welch,48,Male,Kolkata,Tablet,1,9293,18,7620.26,Credit Card,Premium,2025-02-03,3
+CUST00153,Brian Frank,43,Male,Pune,Headphones,1,15044,16,12636.96,Net Banking,Regular,2024-10-24,1
+CUST00154,Jonathon Padilla,20,Male,Delhi,Tablet,3,32693,7,91213.47,Credit Card,Premium,2024-12-16,4
+CUST00155,Angel Rodriguez,49,Male,Hyderabad,Phone,2,65822,15,111897.4,Debit Card,VIP,2025-03-01,2
+CUST00156,Janice Sanchez,35,Male,Chennai,Speaker,3,7650,9,20884.5,Net Banking,Regular,2025-03-16,1
+CUST00157,Kayla Osborne,58,Female,Jaipur,Laptop,3,73589,16,185444.28,Debit Card,Premium,2024-07-23,1
+CUST00158,Kenneth Adams,35,Female,Chennai,Camera,2,58860,23,90644.4,Cash,Regular,2025-05-14,2
+CUST00159,Michael Kidd,51,Male,Jaipur,Tablet,5,13532,20,54128.0,Net Banking,Regular,2025-03-08,1
+CUST00160,Danielle Conner,45,Female,Hyderabad,Camera,3,19648,15,50102.4,UPI,VIP,2024-05-18,3
+CUST00161,Haley Bishop,23,Female,Kolkata,Printer,5,77634,10,349353.0,Net Banking,Premium,2025-03-08,1
+CUST00162,Emily Gonzalez,36,Male,Mumbai,Phone,4,62442,21,197316.72,Debit Card,Premium,2024-08-22,5
+CUST00163,Mrs. Laura Walker,44,Female,Mumbai,Smartwatch,1,42074,18,34500.68,Debit Card,Premium,2024-06-13,5
+CUST00164,Seth Clark,36,Male,Kolkata,Smartwatch,5,11679,9,53139.45,Net Banking,Premium,2025-03-04,4
+CUST00165,Connie Rivera,59,Female,Mumbai,Laptop,5,41546,16,174493.2,Net Banking,VIP,2024-12-29,2
+CUST00166,Kelly Baldwin,29,Female,Delhi,Headphones,4,34327,17,113965.64,Debit Card,Premium,2024-01-21,4
+CUST00167,Melissa Thompson,20,Male,Kolkata,Printer,5,3847,6,18080.9,UPI,Premium,2024-07-29,3
+CUST00168,Benjamin Miller,59,Female,Delhi,Camera,1,30854,6,29002.76,Debit Card,Premium,2024-04-29,1
+CUST00169,Aaron Choi,50,Male,Bangalore,Laptop,2,46750,22,72930.0,Credit Card,Regular,2024-11-10,2
+CUST00170,Annette Bush,40,Female,Bangalore,Headphones,5,48876,16,205279.2,Debit Card,Premium,2024-09-28,3
+CUST00171,Holly Gonzalez,18,Male,Bangalore,Printer,4,18797,17,62406.04,Net Banking,Premium,2024-01-26,4
+CUST00172,Lonnie Rhodes,35,Female,Hyderabad,Laptop,4,66614,24,202506.56,Credit Card,VIP,2024-03-25,4
+CUST00173,Marvin Glass,24,Female,Delhi,Laptop,4,61911,28,178303.68,Cash,Regular,2024-03-08,3
+CUST00174,Cory Allison,54,Female,Jaipur,Smartwatch,1,32751,14,28165.86,Net Banking,Regular,2024-09-23,4
+CUST00175,Laura Reyes,52,Female,Delhi,Headphones,4,48444,22,151145.28,Debit Card,Regular,2025-02-03,1
+CUST00176,Ricky Williams,56,Male,Chennai,Smartwatch,5,25483,1,126140.85,UPI,Regular,2024-06-05,2
+CUST00177,Caitlin Blanchard,28,Female,Bangalore,Speaker,5,62230,26,230251.0,UPI,Premium,2024-02-28,2
+CUST00178,Oscar Williams,48,Female,Jaipur,Tablet,1,47799,7,44453.07,Cash,VIP,2025-03-23,2
+CUST00179,Daniel Campos,37,Male,Kolkata,Laptop,4,68222,13,237412.56,Cash,Regular,2024-12-29,2
+CUST00180,Samantha Williams,42,Female,Chennai,Headphones,5,73600,12,323840.0,Cash,Premium,2024-09-13,3
+CUST00181,Leah Mckay,25,Male,Bangalore,Tablet,1,71763,28,51669.36,UPI,Premium,2024-08-30,3
+CUST00182,Holly Webb,54,Male,Chennai,Tablet,1,9677,4,9289.92,Credit Card,Regular,2024-01-21,2
+CUST00183,Kelsey Richardson,51,Male,Delhi,Laptop,4,4778,14,16436.32,Net Banking,Regular,2024-10-26,4
+CUST00184,Lori Williams,37,Male,Kolkata,Printer,5,37600,4,180480.0,Cash,VIP,2025-03-23,3
+CUST00185,Jaime Hawkins,40,Female,Hyderabad,Phone,5,5098,4,24470.4,UPI,Regular,2025-03-02,1
+CUST00186,Keith Williams,40,Male,Mumbai,Tablet,2,36906,21,58311.479999999996,Credit Card,Regular,2025-02-21,1
+CUST00187,Keith Colon,42,Female,Delhi,Tablet,1,47629,4,45723.84,Credit Card,Premium,2024-10-07,5
+CUST00188,Monica Harris,59,Female,Delhi,Camera,3,33652,22,78745.68,Debit Card,Premium,2025-04-08,4
+CUST00189,Amanda Brown,21,Male,Pune,Phone,2,12253,27,17889.38,Cash,VIP,2025-01-28,3
+CUST00190,Todd Dean,19,Male,Bangalore,Tablet,3,15808,23,36516.479999999996,Debit Card,Regular,2024-04-19,3
+CUST00191,Ryan Campbell,45,Female,Mumbai,Camera,5,30865,22,120373.5,Cash,Premium,2024-05-01,5
+CUST00192,Hector Smith,20,Male,Chennai,Smartwatch,1,34828,11,30996.92,Net Banking,VIP,2024-01-30,4
+CUST00193,Stacey Alvarez,50,Male,Chennai,Laptop,3,51977,19,126304.11,UPI,Premium,2025-04-06,3
+CUST00194,Kelly Hobbs,19,Female,Jaipur,Smartwatch,4,40722,25,122166.0,UPI,Regular,2024-11-18,4
+CUST00195,Sydney Davila,25,Female,Jaipur,Speaker,3,50998,4,146874.24,Cash,Premium,2024-06-25,2
+CUST00196,Bailey Smith,43,Female,Chennai,Speaker,1,8654,28,6230.88,Credit Card,VIP,2024-10-10,5
+CUST00197,Troy Hodge,54,Female,Jaipur,Printer,1,14433,25,10824.75,Net Banking,Premium,2024-09-07,5
+CUST00198,Christopher Cervantes,45,Male,Jaipur,Headphones,1,734,1,726.66,Debit Card,Premium,2024-12-25,4
+CUST00199,Norma Meadows,50,Male,Delhi,Headphones,4,31169,24,94753.76,Cash,Regular,2025-03-18,3
+CUST00200,April Brown PhD,55,Female,Mumbai,Headphones,5,74924,3,363381.4,UPI,Regular,2024-09-14,5
+CUST00201,Kristina Diaz,18,Male,Jaipur,Headphones,4,2292,12,8067.84,Debit Card,Premium,2024-12-02,1
+CUST00202,Steven Crawford,48,Female,Kolkata,Headphones,3,14641,17,36456.09,UPI,Regular,2025-03-09,1
+CUST00203,Mark Taylor,49,Male,Delhi,Printer,3,56028,12,147913.91999999998,UPI,VIP,2024-09-21,1
+CUST00204,Elizabeth Williams,26,Female,Hyderabad,Phone,4,75458,19,244483.91999999998,Net Banking,VIP,2024-08-02,3
+CUST00205,Jeffrey Baker III,40,Female,Jaipur,Tablet,2,50320,21,79505.6,Credit Card,VIP,2024-07-19,1
+CUST00206,Megan Perez,32,Female,Pune,Speaker,4,65765,25,197295.0,UPI,VIP,2024-05-10,3
+CUST00207,Jennifer Turner,43,Female,Kolkata,Smartwatch,3,37138,21,88017.06,Debit Card,Regular,2024-07-07,1
+CUST00208,Scott Mclaughlin,54,Male,Hyderabad,Tablet,4,33993,7,126453.95999999999,Cash,Regular,2024-06-02,1
+CUST00209,Wendy Johnson,38,Female,Bangalore,Tablet,4,37285,11,132734.6,Debit Card,Regular,2025-05-07,5
+CUST00210,Bradley Moore,54,Male,Kolkata,Smartwatch,2,25559,14,43961.479999999996,Credit Card,Regular,2024-09-24,3
+CUST00211,John Wilson,26,Female,Hyderabad,Laptop,3,77719,17,193520.31,Net Banking,Regular,2025-04-24,5
+CUST00212,Anne Mason,23,Male,Pune,Printer,5,24792,10,111564.0,Net Banking,VIP,2024-10-01,5
+CUST00213,Terry Ramirez,50,Female,Bangalore,Smartwatch,3,42022,16,105895.44,Net Banking,Regular,2024-04-20,1
+CUST00214,Jorge Gillespie,44,Female,Delhi,Tablet,4,57734,1,228626.64,UPI,Premium,2024-10-07,2
+CUST00215,Donna Mullins,29,Female,Jaipur,Tablet,2,40511,20,64817.6,Credit Card,VIP,2024-06-26,2
+CUST00216,Beth Williams,36,Male,Bangalore,Laptop,1,29728,7,27647.04,UPI,VIP,2024-06-19,4
+CUST00217,Adam Arellano,56,Female,Bangalore,Camera,5,61018,29,216613.9,Net Banking,Regular,2024-06-12,1
+CUST00218,Shannon Fields,45,Female,Mumbai,Speaker,2,6577,3,12759.38,Credit Card,Premium,2024-12-03,3
+CUST00219,Wesley Murray,31,Female,Mumbai,Phone,3,66199,9,180723.27,Debit Card,Premium,2024-11-08,4
+CUST00220,April Fields,55,Male,Kolkata,Speaker,3,50170,9,136964.1,UPI,Premium,2025-04-20,4
+CUST00221,Kristi Mcfarland,50,Female,Chennai,Camera,1,42719,5,40583.05,Cash,Regular,2024-11-21,5
+CUST00222,Joseph Stanley,59,Male,Chennai,Phone,2,23982,27,35013.72,UPI,VIP,2024-12-26,4
+CUST00223,Sherry Butler,52,Male,Kolkata,Phone,5,31022,14,133394.6,Debit Card,VIP,2024-07-12,4
+CUST00224,Amanda Adams,60,Female,Chennai,Smartwatch,1,46449,8,42733.08,Net Banking,VIP,2025-04-17,5
+CUST00225,Elizabeth Wilcox,21,Male,Pune,Phone,4,12723,1,50383.08,Credit Card,VIP,2024-06-17,1
+CUST00226,Heidi Graham,43,Female,Chennai,Phone,2,62853,18,103078.92,Debit Card,Premium,2024-08-06,4
+CUST00227,Laura Johnston DVM,20,Female,Jaipur,Phone,2,78265,13,136181.1,Net Banking,Premium,2024-08-24,5
+CUST00228,Kenneth Morales,20,Female,Delhi,Speaker,2,60231,26,89141.88,Cash,Premium,2024-08-24,5
+CUST00229,Lauren Morrison,29,Female,Pune,Printer,4,76207,12,268248.64,Net Banking,Premium,2024-10-06,3
+CUST00230,Robin Morris,59,Female,Mumbai,Smartwatch,5,32109,21,126830.55,UPI,Regular,2024-07-18,3
+CUST00231,Christina Brown,20,Female,Chennai,Headphones,1,79534,20,63627.2,Credit Card,Regular,2024-11-13,3
+CUST00232,Sara Travis,48,Female,Mumbai,Headphones,3,73254,11,195588.18,Debit Card,Premium,2024-02-22,4
+CUST00233,Susan Petersen,42,Male,Hyderabad,Tablet,2,10251,29,14556.42,Credit Card,Regular,2024-09-12,3
+CUST00234,Teresa Mullins,36,Male,Pune,Tablet,4,79485,10,286146.0,Cash,Premium,2024-03-28,2
+CUST00235,Alan Boyd,26,Male,Chennai,Laptop,5,13472,17,55908.8,Cash,Premium,2024-08-15,5
+CUST00236,Ethan Young,36,Male,Mumbai,Tablet,2,76026,17,126203.16,Debit Card,Regular,2024-03-25,3
+CUST00237,Thomas Garrett,28,Male,Hyderabad,Smartwatch,1,25133,28,18095.760000000002,Credit Card,Premium,2024-10-10,4
+CUST00238,Daniel Kaiser,35,Male,Bangalore,Speaker,4,55210,22,172255.2,Net Banking,VIP,2025-04-15,5
+CUST00239,Cynthia Duran,45,Male,Hyderabad,Headphones,4,51345,4,197164.8,Debit Card,VIP,2025-02-24,2
+CUST00240,James Dixon,56,Male,Bangalore,Laptop,5,68385,18,280378.5,Debit Card,Regular,2025-03-22,5
+CUST00241,Lauren White,20,Female,Kolkata,Phone,2,65716,10,118288.8,Cash,Premium,2024-05-24,3
+CUST00242,Marie Mitchell,48,Male,Delhi,Tablet,4,50300,4,193152.0,Debit Card,Regular,2024-08-02,1
+CUST00243,Michael Gonzalez,48,Female,Chennai,Laptop,3,40421,5,115199.85,Debit Card,Premium,2024-07-21,1
+CUST00244,Rebecca Carter,58,Male,Chennai,Laptop,2,32074,26,47469.520000000004,Cash,Regular,2024-07-11,1
+CUST00245,Evelyn Yates,57,Male,Mumbai,Smartwatch,1,37055,2,36313.9,Debit Card,Premium,2024-08-31,2
+CUST00246,Mr. Andrew Bartlett MD,23,Male,Mumbai,Phone,1,67156,25,50367.0,Credit Card,Premium,2025-05-10,2
+CUST00247,Kimberly Rhodes,18,Male,Hyderabad,Speaker,3,15780,28,34084.8,Credit Card,VIP,2024-06-22,2
+CUST00248,Alyssa Wagner,34,Female,Mumbai,Camera,4,47475,19,153819.0,Debit Card,VIP,2024-12-20,5
+CUST00249,Susan Cruz,26,Male,Pune,Printer,5,60177,21,237699.15,UPI,VIP,2024-06-28,2
+CUST00250,Alison Nichols,38,Male,Pune,Printer,5,45673,3,221514.05,Cash,VIP,2025-03-05,2
+CUST00251,Michael Taylor,45,Female,Mumbai,Camera,2,66284,12,116659.84,Net Banking,VIP,2024-03-05,4
+CUST00252,Ashley Peterson,38,Male,Mumbai,Laptop,4,68716,6,258372.16,UPI,Regular,2024-10-08,1
+CUST00253,Paul Allen,19,Male,Hyderabad,Camera,3,58075,17,144606.75,Credit Card,Regular,2025-04-23,2
+CUST00254,Ryan Baird,34,Female,Jaipur,Printer,1,27115,27,19793.95,UPI,Regular,2025-04-17,4
+CUST00255,Kelly French,59,Female,Mumbai,Tablet,3,36090,12,95277.6,Net Banking,Premium,2024-01-30,2
+CUST00256,John Jackson,20,Female,Kolkata,Camera,3,13931,4,40121.28,Credit Card,Regular,2025-01-10,5
+CUST00257,Matthew Montoya,54,Female,Kolkata,Printer,2,15885,12,27957.6,Credit Card,VIP,2024-01-18,2
+CUST00258,Kristen Williams,47,Female,Delhi,Camera,4,54010,8,198756.8,Debit Card,VIP,2024-09-22,4
+CUST00259,Richard Andersen,53,Female,Chennai,Printer,5,61307,16,257489.4,UPI,Premium,2024-07-05,4
+CUST00260,Jason Chapman,24,Female,Hyderabad,Printer,3,68946,3,200632.86,UPI,Regular,2025-05-12,2
+CUST00261,Sarah Anderson,58,Female,Bangalore,Smartwatch,3,1129,25,2540.25,Debit Card,Regular,2024-06-07,3
+CUST00262,Michael Clark,50,Female,Bangalore,Laptop,3,76755,28,165790.8,Net Banking,VIP,2024-05-16,2
+CUST00263,Mary Bauer,40,Male,Delhi,Speaker,5,1750,18,7175.0,Credit Card,VIP,2024-04-21,2
+CUST00264,Amanda Jones,37,Male,Kolkata,Speaker,1,2652,30,1856.4,Net Banking,VIP,2025-02-10,1
+CUST00265,Jim Williams,39,Male,Kolkata,Printer,1,17311,5,16445.45,Debit Card,Premium,2025-03-08,5
+CUST00266,Carrie Poole,30,Male,Chennai,Phone,3,26168,26,58092.96,UPI,VIP,2025-01-06,4
+CUST00267,Christopher Delgado,52,Male,Pune,Printer,4,69278,1,274340.88,Cash,Premium,2025-04-25,3
+CUST00268,Blake Martinez,34,Male,Hyderabad,Speaker,5,10654,1,52737.3,Net Banking,Premium,2024-07-27,2
+CUST00269,Julie Oliver,37,Female,Pune,Smartwatch,4,64188,1,254184.48,Net Banking,Regular,2024-05-27,5
+CUST00270,Mr. Anthony Fisher DDS,58,Female,Mumbai,Tablet,3,62854,6,177248.28,Cash,Premium,2025-02-02,3
+CUST00271,William Wood,49,Female,Chennai,Tablet,1,62176,4,59688.96,UPI,Premium,2025-01-26,1
+CUST00272,Mrs. Shelley Turner,56,Male,Bangalore,Camera,2,67519,27,98577.73999999999,Net Banking,Regular,2024-07-12,5
+CUST00273,Jonathan Estrada,48,Male,Hyderabad,Speaker,5,27064,3,131260.4,Credit Card,Regular,2024-11-09,2
+CUST00274,Dustin Barrett,50,Male,Delhi,Laptop,5,23322,19,94454.1,Cash,Regular,2024-07-08,2
+CUST00275,Laura Perry,39,Male,Jaipur,Laptop,3,27624,0,82872.0,Net Banking,Premium,2024-11-27,1
+CUST00276,Linda Taylor,42,Male,Hyderabad,Phone,3,6140,16,15472.8,Credit Card,VIP,2025-03-01,1
+CUST00277,Brittany Diaz,32,Male,Jaipur,Tablet,3,78972,12,208486.08000000002,Cash,Regular,2024-01-20,2
+CUST00278,Heather Lucero,30,Female,Kolkata,Speaker,4,50084,11,178299.04,Net Banking,Regular,2024-09-17,1
+CUST00279,Jocelyn Brown,33,Male,Bangalore,Headphones,3,52641,29,112125.33,Cash,VIP,2024-04-15,3
+CUST00280,Tiffany Hogan,51,Female,Jaipur,Smartwatch,5,66246,11,294794.7,Net Banking,VIP,2024-03-05,1
+CUST00281,Alyssa Smith DDS,43,Female,Kolkata,Tablet,2,28431,18,46626.84,Debit Card,VIP,2025-03-05,5
+CUST00282,Robert Dixon,35,Female,Kolkata,Printer,1,23599,17,19587.17,Debit Card,VIP,2024-12-19,3
+CUST00283,Daniel Francis,39,Female,Kolkata,Tablet,1,16710,22,13033.8,Credit Card,Premium,2024-06-01,4
+CUST00284,Jamie Allison,27,Male,Chennai,Camera,4,4659,0,18636.0,UPI,Premium,2024-01-30,1
+CUST00285,Christopher Wang,38,Female,Jaipur,Camera,2,28229,23,43472.66,Cash,Regular,2025-05-02,5
+CUST00286,Gregory Reed,53,Female,Mumbai,Laptop,2,55933,5,106272.7,Cash,VIP,2024-02-29,5
+CUST00287,Justin Henry,59,Male,Pune,Camera,3,26680,2,78439.2,Cash,VIP,2024-01-27,3
+CUST00288,Mrs. Melanie Perry,26,Male,Hyderabad,Camera,2,5912,10,10641.6,Credit Card,Regular,2025-03-03,5
+CUST00289,Lisa Jones,36,Female,Pune,Phone,4,40721,15,138451.4,Debit Card,VIP,2024-11-30,5
+CUST00290,Jessica Lambert,36,Female,Chennai,Speaker,2,51941,18,85183.24,Cash,Regular,2024-10-10,3
+CUST00291,Eric Francis,53,Female,Chennai,Speaker,2,5956,17,9886.96,Net Banking,Premium,2024-09-19,3
+CUST00292,Caroline Salinas,55,Female,Hyderabad,Headphones,2,69314,17,115061.24,Cash,Premium,2024-02-12,5
+CUST00293,Michelle Arnold,47,Male,Bangalore,Smartwatch,1,38115,23,29348.55,Credit Card,Premium,2024-10-21,2
+CUST00294,John Brown,38,Female,Pune,Headphones,1,52068,21,41133.72,Credit Card,Premium,2024-03-08,5
+CUST00295,James Johnson,49,Male,Delhi,Laptop,5,6465,13,28122.75,Cash,Regular,2024-05-10,1
+CUST00296,Caleb Brown,33,Male,Chennai,Smartwatch,2,33176,16,55735.68,Cash,Regular,2024-06-21,5
+CUST00297,Kara Richmond,23,Female,Jaipur,Phone,5,61937,16,260135.4,UPI,VIP,2024-04-23,4
+CUST00298,Michael Ramirez,49,Female,Delhi,Speaker,3,52997,1,157401.09,Net Banking,Regular,2024-10-11,1
+CUST00299,Jordan Barnes,58,Male,Mumbai,Smartwatch,2,75877,7,141131.22,UPI,VIP,2024-03-07,5
+CUST00300,Kyle Moore,52,Female,Delhi,Tablet,3,23848,24,54373.44,Cash,Premium,2024-11-06,3
+CUST00301,Alexander Moss,28,Female,Jaipur,Smartwatch,2,6154,28,8861.76,Net Banking,Regular,2024-01-16,5
+CUST00302,Mary Jones,21,Female,Bangalore,Tablet,1,24089,0,24089.0,UPI,Premium,2024-07-12,1
+CUST00303,Juan Anderson,59,Female,Hyderabad,Smartwatch,1,55571,29,39455.41,Credit Card,Regular,2024-05-08,1
+CUST00304,Joseph Villegas,30,Female,Hyderabad,Phone,5,10892,1,53915.4,Credit Card,Premium,2024-12-12,5
+CUST00305,Nicole Wolfe,54,Female,Kolkata,Camera,5,53505,11,238097.25,UPI,Premium,2024-11-20,1
+CUST00306,Tamara Haynes,52,Male,Pune,Phone,2,63523,29,90202.66,Debit Card,VIP,2024-10-11,3
+CUST00307,Maria Smith,49,Female,Chennai,Speaker,5,30031,7,139644.15,Net Banking,Regular,2024-03-19,1
+CUST00308,Mr. Justin Holt,54,Female,Chennai,Camera,3,34801,7,97094.79,Cash,VIP,2025-04-28,2
+CUST00309,Travis Walker,36,Male,Pune,Printer,4,71326,24,216831.03999999998,Debit Card,Regular,2024-11-12,5
+CUST00310,Jeremy Ward,25,Female,Pune,Printer,4,28358,18,93014.24,Net Banking,VIP,2024-11-28,2
+CUST00311,Amanda Watson,18,Male,Chennai,Tablet,1,78861,8,72552.12,Credit Card,Premium,2024-07-21,5
+CUST00312,Anthony Cunningham,42,Female,Pune,Phone,3,30775,22,72013.5,Credit Card,Regular,2024-08-23,2
+CUST00313,Michael Hampton,57,Male,Pune,Smartwatch,2,40466,8,74457.44,Cash,Premium,2024-08-20,2
+CUST00314,Jose Banks,18,Male,Bangalore,Smartwatch,1,39742,22,30998.760000000002,Debit Card,VIP,2024-03-15,4
+CUST00315,Robert Sparks,36,Female,Pune,Phone,5,54450,30,190575.0,UPI,Regular,2024-08-11,3
+CUST00316,Michael Bradford,26,Male,Pune,Speaker,3,54146,16,136447.91999999998,UPI,Regular,2024-07-15,2
+CUST00317,James Richardson,49,Female,Kolkata,Headphones,3,38907,2,114386.58,UPI,Regular,2025-03-09,1
+CUST00318,Brandon Gilbert,40,Male,Chennai,Laptop,5,73330,21,289653.5,Debit Card,Regular,2024-12-10,1
+CUST00319,Jacqueline Lewis,38,Male,Bangalore,Phone,5,30341,14,130466.3,Net Banking,VIP,2024-10-24,5
+CUST00320,Caroline Gross,18,Female,Hyderabad,Laptop,2,778,2,1524.88,UPI,Regular,2024-10-28,1
+CUST00321,Jesse Marshall,45,Female,Chennai,Laptop,4,41574,2,162970.08,Credit Card,Premium,2025-03-17,5
+CUST00322,Tyler Henderson,26,Female,Jaipur,Headphones,4,41134,22,128338.08,Net Banking,VIP,2024-11-15,2
+CUST00323,Meredith Baker,47,Male,Hyderabad,Phone,5,26860,1,132957.0,UPI,Premium,2024-07-21,1
+CUST00324,Michael Jefferson,59,Male,Hyderabad,Camera,2,51133,27,74654.18,Credit Card,Premium,2024-02-21,3
+CUST00325,Christina Williams,19,Male,Hyderabad,Smartwatch,3,30344,22,71004.95999999999,Net Banking,Premium,2024-03-12,1
+CUST00326,Kenneth Swanson,24,Male,Chennai,Printer,5,6463,12,28437.2,Cash,Premium,2024-10-17,4
+CUST00327,Andrea Jenkins,33,Female,Pune,Phone,2,19191,8,35311.44,Debit Card,Premium,2024-01-28,1
+CUST00328,Danny Hale,21,Male,Jaipur,Laptop,4,48075,22,149994.0,Credit Card,Regular,2025-04-18,5
+CUST00329,Maria Meadows,48,Female,Chennai,Phone,1,4310,12,3792.8,Debit Card,VIP,2025-03-30,1
+CUST00330,Bailey Blackwell,55,Female,Jaipur,Tablet,1,59824,25,44868.0,Net Banking,VIP,2024-04-23,4
+CUST00331,Jenna Butler,38,Male,Pune,Printer,5,62708,8,288456.8,Credit Card,VIP,2025-04-27,4
+CUST00332,Caleb Williams,55,Male,Chennai,Speaker,4,48487,26,143521.52,Credit Card,Regular,2024-06-03,4
+CUST00333,Mark Walker,37,Male,Mumbai,Headphones,3,8507,16,21437.64,Credit Card,VIP,2024-06-02,5
+CUST00334,James Nelson,50,Female,Jaipur,Headphones,1,45476,24,34561.76,Debit Card,VIP,2024-02-19,2
+CUST00335,Sarah Meyers,53,Female,Hyderabad,Printer,2,62978,14,108322.16,Cash,VIP,2024-07-26,1
+CUST00336,Jennifer Olson,27,Female,Kolkata,Printer,3,64008,0,192024.0,UPI,VIP,2025-04-01,4
+CUST00337,Walter Flores,55,Female,Mumbai,Camera,4,51946,8,191161.28,UPI,Premium,2024-06-20,3
+CUST00338,Rebecca Clark,52,Male,Jaipur,Printer,3,15425,28,33318.0,Net Banking,Premium,2024-02-08,4
+CUST00339,Lynn Williams,44,Female,Hyderabad,Tablet,3,33890,9,92519.7,Credit Card,VIP,2025-01-14,3
+CUST00340,Zachary Logan,60,Male,Chennai,Speaker,1,37181,22,29001.18,Credit Card,VIP,2025-05-14,5
+CUST00341,Christopher Hines,38,Male,Jaipur,Printer,3,26753,16,67417.56,Debit Card,VIP,2024-05-02,3
+CUST00342,Andre Potter,59,Female,Bangalore,Phone,3,30805,23,71159.55,Cash,Premium,2024-05-07,5
+CUST00343,Nicholas Bell,41,Female,Jaipur,Tablet,3,12860,26,28549.2,Debit Card,Premium,2024-05-25,4
+CUST00344,Eric Mack,50,Male,Mumbai,Smartwatch,4,10629,18,34863.12,Credit Card,Premium,2024-09-06,2
+CUST00345,Timothy Melendez,47,Male,Delhi,Camera,1,7718,23,5942.86,Credit Card,Premium,2025-04-13,4
+CUST00346,Paul Jacobs,43,Female,Chennai,Headphones,3,21399,28,46221.84,Credit Card,VIP,2024-05-29,4
+CUST00347,Heather Hall,19,Female,Jaipur,Tablet,4,5189,21,16397.239999999998,UPI,Premium,2024-09-09,2
+CUST00348,Desiree Johnson,40,Male,Pune,Laptop,5,42584,11,189498.8,Net Banking,VIP,2024-10-19,1
+CUST00349,Lisa Marquez,20,Male,Mumbai,Phone,2,64363,24,97831.76,Debit Card,Premium,2024-04-09,1
+CUST00350,Mariah Henry,57,Male,Chennai,Camera,3,33670,3,97979.7,UPI,VIP,2024-03-26,2
+CUST00351,Larry Padilla,37,Male,Bangalore,Tablet,1,45576,7,42385.68,Credit Card,Regular,2024-12-27,2
+CUST00352,Lisa Lane,37,Male,Pune,Laptop,4,56297,16,189157.91999999998,Debit Card,Regular,2024-02-09,2
+CUST00353,Rhonda Smith,18,Male,Bangalore,Headphones,5,31093,7,144582.45,Credit Card,VIP,2024-02-09,2
+CUST00354,Jerome Smith,46,Female,Hyderabad,Tablet,4,71935,21,227314.6,Debit Card,Premium,2024-05-25,1
+CUST00355,Donna Flores,18,Male,Hyderabad,Phone,3,29206,25,65713.5,UPI,Premium,2024-08-17,5
+CUST00356,Jennifer Thompson,55,Female,Delhi,Tablet,1,25456,21,20110.239999999998,Debit Card,VIP,2024-07-03,3
+CUST00357,Jennifer King,24,Male,Jaipur,Phone,1,22965,17,19060.95,UPI,Regular,2024-10-16,1
+CUST00358,Matthew Edwards,55,Female,Pune,Tablet,2,64175,23,98829.5,Debit Card,Regular,2024-09-06,5
+CUST00359,Michael Miller,47,Male,Delhi,Phone,5,51812,20,207248.0,Credit Card,VIP,2024-05-12,5
+CUST00360,Theresa Torres,29,Male,Mumbai,Phone,2,43640,28,62841.6,Credit Card,VIP,2024-10-16,1
+CUST00361,Jacob Owens,21,Female,Bangalore,Phone,2,66207,23,101958.78,Debit Card,Premium,2024-01-22,4
+CUST00362,Valerie Lam,31,Female,Jaipur,Camera,3,39756,30,83487.6,Credit Card,VIP,2024-09-17,5
+CUST00363,Sherri Smith,30,Female,Hyderabad,Smartwatch,3,3553,20,8527.2,Credit Card,Regular,2024-07-30,1
+CUST00364,Lisa Leach,41,Female,Pune,Speaker,4,41603,14,143114.32,Credit Card,VIP,2024-02-04,2
+CUST00365,Danielle Kaiser,37,Female,Bangalore,Tablet,5,24771,3,120139.35,Credit Card,VIP,2025-04-26,2
+CUST00366,Troy Andrews,49,Female,Hyderabad,Speaker,1,16354,19,13246.74,UPI,Regular,2024-04-16,2
+CUST00367,Jeff Hogan,41,Female,Pune,Speaker,5,63678,19,257895.9,Debit Card,VIP,2024-04-12,4
+CUST00368,Denise Aguilar,37,Male,Pune,Tablet,3,1222,2,3592.68,Net Banking,Premium,2025-04-11,1
+CUST00369,Bryan Fox,27,Male,Hyderabad,Tablet,4,21287,8,78336.16,Net Banking,VIP,2024-05-05,5
+CUST00370,Joshua Rivera,38,Male,Mumbai,Phone,5,42673,30,149355.5,Net Banking,Premium,2025-02-16,1
+CUST00371,Donald Hampton,22,Male,Jaipur,Tablet,1,36746,14,31601.56,Cash,Premium,2024-12-23,4
+CUST00372,Eileen Simmons,46,Male,Delhi,Tablet,1,48033,19,38906.729999999996,UPI,Regular,2025-04-23,1
+CUST00373,Nicholas Salazar,35,Female,Pune,Phone,4,43594,30,122063.2,Debit Card,Regular,2024-03-22,5
+CUST00374,Kevin Brown,40,Female,Pune,Printer,3,53352,4,153653.76,UPI,Regular,2025-04-28,5
+CUST00375,William Payne,57,Male,Delhi,Camera,3,63686,7,177683.94,UPI,Regular,2025-03-29,4
+CUST00376,Veronica Palmer,58,Male,Mumbai,Camera,4,47560,29,135070.4,Credit Card,Premium,2024-01-12,4
+CUST00377,Kent Lee,47,Female,Jaipur,Headphones,2,20239,24,30763.28,Cash,VIP,2024-08-11,5
+CUST00378,Kristopher Grant,56,Male,Jaipur,Tablet,1,57895,16,48631.8,Cash,Premium,2024-12-17,3
+CUST00379,Heather Huerta,49,Male,Mumbai,Laptop,1,66031,27,48202.630000000005,Debit Card,Regular,2025-01-28,5
+CUST00380,John Williams,55,Female,Kolkata,Laptop,2,42455,22,66229.8,Debit Card,Regular,2025-04-15,2
+CUST00381,Frederick Hartman,58,Male,Bangalore,Camera,4,31477,6,118353.52,Cash,Regular,2024-04-15,3
+CUST00382,Michelle Hunt,59,Male,Mumbai,Smartwatch,5,4293,7,19962.45,Credit Card,VIP,2024-12-07,4
+CUST00383,Kelly Mccarty,49,Male,Delhi,Laptop,2,63988,4,122856.96,Cash,Premium,2024-02-15,3
+CUST00384,Gary Haney,32,Female,Hyderabad,Phone,1,41209,21,32555.11,Cash,VIP,2024-05-10,3
+CUST00385,Kristina Shah,52,Female,Kolkata,Camera,1,38380,11,34158.2,UPI,VIP,2024-02-24,2
+CUST00386,Katherine Brown,59,Male,Hyderabad,Tablet,4,18838,18,61788.64,UPI,Premium,2024-03-17,3
+CUST00387,Megan Watson,43,Female,Mumbai,Speaker,2,33141,19,53688.42,Net Banking,Premium,2025-04-06,4
+CUST00388,Tyrone Williams,36,Male,Jaipur,Printer,1,1219,12,1072.72,Debit Card,VIP,2024-03-04,2
+CUST00389,Jimmy Lawrence,32,Male,Jaipur,Tablet,4,57026,19,184764.24,Net Banking,VIP,2024-11-08,1
+CUST00390,Craig Rogers,60,Female,Mumbai,Phone,4,29827,18,97832.56,Cash,Regular,2024-04-23,1
+CUST00391,Antonio Ramos,51,Female,Delhi,Speaker,1,46228,6,43454.32,Net Banking,VIP,2024-07-13,1
+CUST00392,Elijah Guzman,49,Female,Chennai,Headphones,4,23305,22,72711.6,UPI,VIP,2024-01-14,1
+CUST00393,Robert Richardson,54,Male,Bangalore,Headphones,2,61481,6,115584.28,UPI,Regular,2024-08-13,5
+CUST00394,Natalie Rangel,25,Male,Jaipur,Smartwatch,1,32338,26,23930.120000000003,UPI,VIP,2025-05-05,3
+CUST00395,Joshua Lee,53,Male,Mumbai,Tablet,2,22288,18,36552.32,UPI,Premium,2024-11-23,5
+CUST00396,Joshua Garcia,39,Female,Hyderabad,Camera,1,55903,19,45281.43,Debit Card,VIP,2024-07-10,4
+CUST00397,Gerald Jackson,19,Female,Chennai,Speaker,5,42214,27,154081.1,Debit Card,VIP,2024-09-21,3
+CUST00398,Kayla Walsh,51,Male,Hyderabad,Laptop,5,32205,20,128820.0,UPI,Premium,2024-02-12,3
+CUST00399,Johnny Pineda,55,Male,Delhi,Smartwatch,3,61035,24,139159.8,UPI,Premium,2024-04-24,2
+CUST00400,Michelle Palmer,55,Female,Chennai,Camera,2,75068,11,133621.04,UPI,VIP,2024-08-08,4
+CUST00401,Melissa Mendoza,56,Female,Jaipur,Camera,1,58104,30,40672.8,Net Banking,Regular,2024-06-20,1
+CUST00402,Bradley Riggs,41,Male,Jaipur,Phone,1,18643,2,18270.14,Net Banking,VIP,2024-06-17,5
+CUST00403,Jessica Wilson,32,Female,Hyderabad,Speaker,1,29936,3,29037.92,Credit Card,Premium,2024-03-16,2
+CUST00404,Ann Hill,31,Female,Mumbai,Laptop,5,75385,27,275155.25,Credit Card,VIP,2024-01-29,4
+CUST00405,Jennifer Howell,60,Female,Kolkata,Printer,3,44289,21,104964.93,Net Banking,Regular,2024-11-02,5
+CUST00406,John Wagner,33,Female,Bangalore,Phone,5,41110,18,168551.0,UPI,Premium,2024-02-21,2
+CUST00407,Michael Stephens,28,Male,Mumbai,Laptop,3,72063,8,198893.88,UPI,Regular,2024-12-13,5
+CUST00408,Leslie Walker,60,Female,Bangalore,Camera,4,15861,1,62809.56,Credit Card,Regular,2024-04-12,5
+CUST00409,Sabrina Hancock,49,Male,Kolkata,Phone,5,56924,20,227696.0,Credit Card,VIP,2024-02-04,5
+CUST00410,John Rosario,49,Male,Hyderabad,Speaker,5,27795,2,136195.5,Net Banking,Premium,2024-07-20,5
+CUST00411,Gregory Phillips,35,Female,Pune,Phone,2,67687,29,96115.54000000001,Cash,VIP,2024-05-14,3
+CUST00412,William Hanna,22,Female,Bangalore,Smartwatch,2,51461,20,82337.6,Net Banking,VIP,2024-07-14,5
+CUST00413,Carmen Brown,20,Male,Kolkata,Laptop,3,44096,29,93924.48000000001,Cash,VIP,2025-03-26,5
+CUST00414,Laurie Sharp,50,Female,Delhi,Speaker,1,78735,2,77160.3,Credit Card,VIP,2025-03-20,2
+CUST00415,Gregory Colon,47,Male,Bangalore,Printer,1,17572,2,17220.56,Credit Card,Regular,2024-06-28,4
+CUST00416,Michelle Dixon,41,Female,Hyderabad,Phone,1,16692,21,13186.68,Net Banking,Premium,2024-11-04,1
+CUST00417,Jerry Padilla,56,Female,Chennai,Smartwatch,5,79619,30,278666.5,Debit Card,Regular,2024-11-17,1
+CUST00418,Alexis Bray,22,Male,Chennai,Phone,4,44774,24,136112.96,Debit Card,Premium,2024-01-10,5
+CUST00419,Brandon Hatfield,32,Female,Delhi,Headphones,2,36591,17,60741.06,Debit Card,Premium,2024-02-02,1
+CUST00420,Emily Ellis,58,Male,Mumbai,Camera,3,12034,2,35379.96,UPI,Premium,2024-08-19,5
+CUST00421,Kenneth Patel,56,Female,Pune,Tablet,1,54377,5,51658.15,UPI,VIP,2025-03-24,3
+CUST00422,Katherine Lynch,40,Female,Delhi,Camera,1,37968,15,32272.8,Cash,Premium,2024-07-13,3
+CUST00423,Heather Nicholson,39,Female,Mumbai,Printer,5,44882,2,219921.8,UPI,VIP,2024-12-04,4
+CUST00424,Jennifer Lynch,40,Female,Pune,Tablet,1,40053,30,28037.1,Cash,Premium,2024-07-05,2
+CUST00425,Faith Gomez,28,Female,Delhi,Camera,5,20945,24,79591.0,Debit Card,Regular,2024-08-08,2
+CUST00426,Kyle King,57,Male,Chennai,Camera,1,3652,10,3286.8,UPI,Regular,2025-02-03,2
+CUST00427,Stanley Morales,46,Female,Jaipur,Camera,5,52221,11,232383.45,Debit Card,Regular,2024-01-15,4
+CUST00428,Stacey Macdonald,26,Male,Pune,Laptop,3,38954,28,84140.64,Net Banking,VIP,2024-12-24,2
+CUST00429,Amanda Lester,60,Male,Bangalore,Laptop,1,29944,16,25152.96,Net Banking,VIP,2025-03-05,1
+CUST00430,Jacob Rios,43,Female,Mumbai,Printer,2,79011,28,113775.84,Debit Card,Regular,2024-05-07,3
+CUST00431,Nicholas Anderson,36,Female,Kolkata,Headphones,3,2578,10,6960.6,Debit Card,VIP,2024-10-30,2
+CUST00432,Charles Sanchez,51,Male,Bangalore,Phone,2,46997,24,71435.44,Credit Card,Premium,2025-03-26,4
+CUST00433,Aaron Sanchez,33,Male,Jaipur,Laptop,5,37771,9,171858.05,Credit Card,VIP,2024-02-21,5
+CUST00434,Kelly Gilbert,54,Male,Delhi,Smartwatch,2,55299,15,94008.3,Credit Card,VIP,2024-03-15,2
+CUST00435,Lisa Scott,40,Male,Chennai,Speaker,5,69871,27,255029.15,UPI,Regular,2024-09-13,3
+CUST00436,Ana Moore,38,Female,Kolkata,Phone,3,46582,19,113194.26,Debit Card,Premium,2025-04-08,4
+CUST00437,Daniel Flowers,57,Female,Kolkata,Tablet,1,34429,15,29264.65,Cash,Regular,2025-03-01,4
+CUST00438,Chad Good,51,Male,Jaipur,Camera,3,30182,28,65193.119999999995,UPI,Regular,2024-01-24,5
+CUST00439,Alicia Mahoney,42,Female,Hyderabad,Phone,2,53087,3,102988.78,Cash,VIP,2024-12-23,3
+CUST00440,Ian Romero,29,Female,Mumbai,Speaker,2,65348,8,120240.32,UPI,VIP,2025-02-19,2
+CUST00441,Ronald Nguyen,49,Female,Mumbai,Smartwatch,5,60779,5,288700.25,Net Banking,Premium,2024-01-06,1
+CUST00442,Jose Villarreal,31,Male,Bangalore,Tablet,3,61436,3,178778.76,Debit Card,Regular,2025-01-03,4
+CUST00443,Barry Todd,59,Male,Hyderabad,Phone,1,9534,2,9343.32,Debit Card,Premium,2024-10-08,1
+CUST00444,Keith Sullivan,35,Male,Mumbai,Tablet,1,28606,15,24315.1,Net Banking,Regular,2025-01-30,3
+CUST00445,Justin Hensley,35,Male,Bangalore,Camera,2,10057,24,15286.64,UPI,Regular,2024-06-13,1
+CUST00446,Elizabeth Gordon,39,Female,Pune,Printer,1,22260,23,17140.2,UPI,VIP,2025-05-04,3
+CUST00447,Nicole Wilson,36,Male,Jaipur,Laptop,2,41533,28,59807.520000000004,UPI,Regular,2024-07-15,3
+CUST00448,Suzanne Coleman,52,Male,Jaipur,Laptop,3,79807,24,181959.96,UPI,VIP,2025-02-07,1
+CUST00449,Blake Collins,50,Male,Hyderabad,Laptop,5,34499,30,120746.5,Credit Card,Premium,2024-08-06,5
+CUST00450,Jennifer Whitaker,46,Female,Hyderabad,Speaker,3,13661,18,33606.06,Cash,VIP,2025-01-24,4
+CUST00451,Brittany Green,22,Male,Bangalore,Camera,2,53306,14,91686.32,Net Banking,Regular,2025-03-03,2
+CUST00452,Marcus Pierce,52,Male,Pune,Smartwatch,5,25346,1,125462.7,Cash,VIP,2025-03-18,4
+CUST00453,Patricia Sanders,44,Male,Delhi,Printer,1,59685,22,46554.3,Cash,Regular,2025-02-04,5
+CUST00454,David Moreno,26,Male,Jaipur,Laptop,3,22386,17,55741.14,Net Banking,Regular,2024-10-28,1
+CUST00455,David Morris,52,Male,Pune,Tablet,3,6093,22,14257.619999999999,Credit Card,VIP,2025-03-23,3
+CUST00456,Tiffany Henderson,26,Female,Hyderabad,Printer,5,28286,16,118801.2,Credit Card,Premium,2024-07-29,5
+CUST00457,Charles Kelley,38,Female,Mumbai,Printer,5,68958,4,330998.4,UPI,Premium,2025-01-19,4
+CUST00458,Lisa Owens,51,Female,Jaipur,Camera,5,53509,11,238115.05,Cash,Regular,2025-02-24,1
+CUST00459,Christopher Bishop,27,Male,Kolkata,Smartwatch,1,49186,23,37873.22,Debit Card,Premium,2024-08-29,3
+CUST00460,Sara Fitzpatrick,24,Female,Delhi,Printer,5,26102,24,99187.6,Net Banking,Premium,2024-03-06,3
+CUST00461,Megan Mullins,31,Female,Kolkata,Printer,2,37422,23,57629.880000000005,UPI,Regular,2024-10-13,4
+CUST00462,James Herring,60,Male,Mumbai,Smartwatch,4,78535,27,229322.2,Debit Card,VIP,2024-02-14,3
+CUST00463,Kevin Keith,52,Male,Jaipur,Laptop,4,22861,27,66754.12,UPI,VIP,2025-01-02,2
+CUST00464,Megan Green,28,Male,Mumbai,Phone,2,9267,23,14271.18,Net Banking,Premium,2024-02-12,2
+CUST00465,Nancy Brown,35,Male,Bangalore,Laptop,1,60443,14,51980.979999999996,Debit Card,Premium,2024-10-20,3
+CUST00466,Tammy Arnold,38,Female,Delhi,Headphones,4,59543,24,181010.72,UPI,Regular,2024-12-30,3
+CUST00467,Nicole Hernandez,36,Female,Jaipur,Phone,4,17762,24,53996.479999999996,Debit Card,Regular,2024-09-17,2
+CUST00468,Patrick Hernandez,49,Female,Bangalore,Laptop,1,56454,16,47421.36,UPI,VIP,2024-06-28,4
+CUST00469,John Bean,19,Female,Pune,Camera,5,17097,15,72662.25,Cash,Regular,2025-02-07,5
+CUST00470,Nancy Gomez,41,Male,Jaipur,Camera,5,51163,19,207210.15,Cash,Regular,2025-05-13,3
+CUST00471,Theresa West,40,Female,Mumbai,Speaker,5,12260,28,44136.0,Net Banking,VIP,2025-04-28,4
+CUST00472,Preston Harrison,32,Male,Jaipur,Laptop,2,55587,17,92274.42,Cash,VIP,2024-02-01,5
+CUST00473,Javier Anderson,52,Female,Delhi,Headphones,2,37237,6,70005.56,UPI,Premium,2024-12-16,3
+CUST00474,Michelle Russell,54,Male,Bangalore,Speaker,3,33504,2,98501.76,Cash,VIP,2024-05-25,1
+CUST00475,Daniel Wilson,45,Female,Pune,Phone,5,78188,29,277567.4,Net Banking,Premium,2025-04-14,1
+CUST00476,Sarah Graham,53,Male,Delhi,Printer,3,22284,4,64177.92,UPI,VIP,2025-01-13,2
+CUST00477,Jacqueline Peterson,55,Female,Bangalore,Printer,2,34739,5,66004.1,Credit Card,Regular,2024-02-04,3
+CUST00478,Andrea Ayers,45,Male,Bangalore,Smartwatch,4,47952,22,149610.24,Net Banking,VIP,2025-04-26,5
+CUST00479,Richard Preston,53,Male,Mumbai,Speaker,3,49540,19,120382.2,Net Banking,Regular,2024-03-13,3
+CUST00480,Mary Rodriguez,33,Female,Mumbai,Smartwatch,1,5939,14,5107.54,Cash,Regular,2024-01-30,5
+CUST00481,Cheryl Miller,25,Male,Mumbai,Smartwatch,1,13567,17,11260.61,Cash,Premium,2024-10-22,2
+CUST00482,Stephen Ford,56,Female,Jaipur,Printer,5,30171,20,120684.0,Cash,Premium,2024-01-17,1
+CUST00483,Katherine Vazquez,20,Female,Mumbai,Phone,2,49463,22,77162.28,Net Banking,Premium,2024-09-02,1
+CUST00484,Trevor Kim,34,Female,Chennai,Smartwatch,5,24143,20,96572.0,Cash,VIP,2024-05-07,3
+CUST00485,Samantha Bentley,55,Male,Bangalore,Phone,1,32737,21,25862.23,Credit Card,VIP,2024-12-01,2
+CUST00486,Melanie Wall,46,Female,Delhi,Phone,5,39116,7,181889.4,Debit Card,Regular,2024-08-25,2
+CUST00487,Jessica Payne,50,Male,Kolkata,Camera,4,12593,7,46845.96,Cash,VIP,2024-12-02,1
+CUST00488,Dr. Amy Soto,42,Female,Kolkata,Phone,5,5475,4,26280.0,UPI,Regular,2024-07-08,5
+CUST00489,David Nguyen,37,Male,Pune,Speaker,1,12233,19,9908.73,Debit Card,Regular,2024-10-04,2
+CUST00490,Kathryn Walker,24,Female,Delhi,Speaker,2,57794,14,99405.68,Debit Card,VIP,2024-04-04,1
+CUST00491,Courtney Jones,59,Female,Kolkata,Printer,4,37365,8,137503.2,UPI,Premium,2025-04-26,1
+CUST00492,Miguel Travis,57,Female,Chennai,Smartwatch,1,47871,7,44520.03,Credit Card,Premium,2024-05-06,5
+CUST00493,Phyllis Oliver,34,Male,Pune,Printer,5,40993,13,178319.55,Net Banking,VIP,2024-05-01,1
+CUST00494,Tammy Norton,27,Male,Pune,Laptop,1,17879,3,17342.63,Net Banking,VIP,2024-10-28,1
+CUST00495,Tyler Reeves,41,Male,Bangalore,Speaker,2,1149,15,1953.3,Credit Card,VIP,2025-04-08,4
+CUST00496,Tiffany Mendez,59,Female,Mumbai,Headphones,1,74470,17,61810.1,UPI,VIP,2024-07-27,3
+CUST00497,Richard Haas,28,Female,Mumbai,Laptop,4,75572,21,238807.52,Debit Card,VIP,2024-03-04,5
+CUST00498,Michael Davis,18,Male,Hyderabad,Headphones,2,1851,8,3405.84,Cash,Premium,2025-01-25,1
+CUST00499,Sarah Riley,31,Male,Mumbai,Smartwatch,2,69025,28,99396.0,Debit Card,VIP,2024-06-05,2
+CUST00500,Rebecca Andrews,60,Female,Bangalore,Headphones,5,17134,18,70249.4,Cash,VIP,2024-10-31,3
+CUST00501,Lauren Ward,45,Male,Kolkata,Printer,5,11722,5,55679.5,Credit Card,Premium,2024-02-28,2
+CUST00502,Michael Fisher,41,Female,Hyderabad,Laptop,2,34519,21,54540.020000000004,Cash,Premium,2024-02-02,4
+CUST00503,Sean Silva,38,Male,Chennai,Printer,4,9445,5,35891.0,Net Banking,Regular,2024-09-12,4
+CUST00504,Chelsea Flores,18,Female,Mumbai,Headphones,2,7708,20,12332.8,Net Banking,VIP,2024-01-19,5
+CUST00505,Roberto Goodwin,19,Female,Kolkata,Camera,4,44221,10,159195.6,Debit Card,Regular,2024-01-09,3
+CUST00506,Jeremy Gray,47,Female,Chennai,Speaker,3,57983,20,139159.2,Credit Card,VIP,2024-03-04,4
+CUST00507,Dustin Huerta,48,Male,Pune,Phone,3,4723,11,12610.41,Credit Card,Premium,2025-01-08,1
+CUST00508,Karen Rodriguez DVM,26,Female,Delhi,Tablet,4,1377,3,5342.76,Credit Card,Regular,2024-11-05,1
+CUST00509,Robin Newton,27,Male,Chennai,Tablet,3,7650,28,16524.0,Cash,Premium,2024-06-07,1
+CUST00510,Blake Cross,25,Female,Jaipur,Camera,2,54244,7,100893.84,Cash,VIP,2024-10-22,2
+CUST00511,Angela Romero,48,Female,Pune,Speaker,4,54817,30,153487.6,Debit Card,Premium,2024-02-01,5
+CUST00512,Maria Glass,55,Male,Delhi,Tablet,2,53134,10,95641.2,Net Banking,Premium,2025-03-19,1
+CUST00513,James Turner,42,Male,Chennai,Phone,3,71726,9,195811.98,Net Banking,VIP,2025-05-05,5
+CUST00514,Michele Bates,35,Male,Delhi,Smartwatch,1,2630,26,1946.2,Credit Card,Regular,2024-01-25,4
+CUST00515,James Johnston,57,Male,Jaipur,Headphones,5,43361,1,214636.95,Net Banking,Premium,2024-06-22,4
+CUST00516,Clarence Anderson,23,Female,Hyderabad,Printer,1,7758,23,5973.66,Debit Card,Regular,2024-08-23,1
+CUST00517,Scott Floyd,20,Male,Mumbai,Printer,3,13724,28,29643.84,Credit Card,VIP,2024-09-18,5
+CUST00518,Regina Jordan,59,Male,Chennai,Laptop,4,15469,9,56307.16,Net Banking,Premium,2024-01-14,2
+CUST00519,Jessica Welch,39,Male,Hyderabad,Tablet,3,10192,19,24766.56,Net Banking,Premium,2024-07-28,5
+CUST00520,Rebecca Morales,24,Female,Jaipur,Printer,1,14451,14,12427.86,Credit Card,Premium,2024-06-22,3
+CUST00521,Gregory Berry,60,Male,Delhi,Speaker,2,69562,24,105734.23999999999,Cash,Regular,2025-05-11,5
+CUST00522,Tracy Martin,21,Male,Hyderabad,Camera,5,75237,22,293424.3,Debit Card,Premium,2024-03-12,1
+CUST00523,Kaitlyn Thompson,27,Female,Hyderabad,Phone,4,49133,3,190636.04,Debit Card,VIP,2024-08-22,5
+CUST00524,Steven Campbell,37,Male,Mumbai,Headphones,1,5033,25,3774.75,Debit Card,VIP,2025-04-20,2
+CUST00525,Mitchell Smith MD,42,Female,Delhi,Speaker,2,34294,21,54184.520000000004,UPI,Regular,2024-02-10,4
+CUST00526,Stephanie Walker,20,Male,Kolkata,Smartwatch,1,45099,20,36079.2,Debit Card,VIP,2024-10-09,4
+CUST00527,Samantha Aguirre,53,Female,Delhi,Laptop,4,58639,25,175917.0,Net Banking,VIP,2024-12-09,2
+CUST00528,Sarah Williams,39,Male,Hyderabad,Headphones,1,44878,0,44878.0,Credit Card,VIP,2024-02-03,4
+CUST00529,Natalie Vega,57,Female,Mumbai,Tablet,5,13458,9,61233.9,Cash,VIP,2024-12-07,3
+CUST00530,Caitlin Smith,36,Male,Chennai,Phone,5,63190,21,249600.5,Credit Card,Regular,2024-03-01,2
+CUST00531,Danielle Campbell,41,Female,Delhi,Tablet,4,51854,2,203267.68,Net Banking,Regular,2024-03-09,3
+CUST00532,Judy Avery,34,Female,Chennai,Camera,2,1717,11,3056.26,Net Banking,Premium,2024-05-21,1
+CUST00533,Stephen Singleton,44,Male,Delhi,Speaker,4,11219,6,42183.44,Credit Card,Premium,2024-11-25,5
+CUST00534,Jerry Osborn,45,Female,Chennai,Headphones,3,58407,29,124406.91,Net Banking,Premium,2025-05-05,5
+CUST00535,Alice Martin,39,Male,Pune,Smartwatch,3,4725,5,13466.25,Debit Card,Regular,2024-03-08,3
+CUST00536,Brooke Fields,40,Female,Pune,Printer,1,51880,18,42541.6,Net Banking,Premium,2025-01-13,5
+CUST00537,Amber White,21,Male,Kolkata,Tablet,3,1253,27,2744.07,Debit Card,Premium,2024-06-05,3
+CUST00538,Melissa Martin,18,Female,Jaipur,Tablet,3,66512,27,145661.28,Cash,Regular,2024-07-31,2
+CUST00539,Kelly Nguyen,34,Male,Bangalore,Camera,3,2306,27,5050.14,UPI,Premium,2024-02-07,2
+CUST00540,Elizabeth Williamson,48,Male,Delhi,Tablet,1,51761,4,49690.56,Credit Card,VIP,2024-02-28,4
+CUST00541,Wendy Hoffman,25,Male,Kolkata,Smartwatch,3,48751,28,105302.16,UPI,VIP,2024-03-23,1
+CUST00542,Richard Jones,46,Female,Pune,Printer,2,64076,21,101240.08,UPI,Regular,2024-09-12,5
+CUST00543,April Best,53,Male,Jaipur,Speaker,3,47574,8,131304.24,Cash,VIP,2025-03-16,1
+CUST00544,Steven Wilson,19,Male,Kolkata,Headphones,3,11448,8,31596.48,Net Banking,Regular,2025-03-16,4
+CUST00545,James Carson,37,Female,Bangalore,Smartwatch,5,57276,16,240559.2,UPI,VIP,2024-08-29,2
+CUST00546,Christina Schneider,48,Male,Jaipur,Speaker,5,70466,13,306527.1,Credit Card,VIP,2024-11-26,4
+CUST00547,Michael Maldonado,21,Male,Chennai,Laptop,2,64871,11,115470.38,Cash,Premium,2025-04-03,5
+CUST00548,Lisa Webb,42,Female,Jaipur,Camera,4,51608,10,185788.8,Debit Card,Premium,2024-04-02,3
+CUST00549,Kristin Black,57,Male,Jaipur,Camera,5,69772,8,320951.2,Cash,Regular,2025-01-25,4
+CUST00550,David Pearson,29,Female,Kolkata,Camera,3,2377,20,5704.8,Net Banking,VIP,2024-10-07,5
+CUST00551,Thomas Bell,29,Female,Delhi,Speaker,3,63473,5,180898.05,Debit Card,Premium,2024-12-21,1
+CUST00552,Mrs. Danielle Ellis,32,Female,Bangalore,Speaker,4,69091,28,198982.08000000002,UPI,VIP,2024-03-12,3
+CUST00553,Jamie Smith,36,Male,Kolkata,Headphones,2,57326,8,105479.84,Net Banking,Regular,2025-02-15,3
+CUST00554,Judith Rodriguez,31,Female,Bangalore,Camera,2,15873,26,23492.04,Debit Card,VIP,2024-04-06,4
+CUST00555,Linda Brown,33,Female,Chennai,Laptop,2,69801,4,134017.92,Credit Card,VIP,2024-11-13,5
+CUST00556,Randy Johnson,50,Male,Mumbai,Phone,5,40049,0,200245.0,UPI,Premium,2024-03-12,5
+CUST00557,Courtney Morgan,55,Female,Pune,Printer,2,16762,20,26819.2,Debit Card,Regular,2024-06-12,1
+CUST00558,Benjamin Morgan,24,Female,Pune,Laptop,4,15643,19,50683.32,Credit Card,Regular,2025-05-13,4
+CUST00559,Tony Davis,35,Female,Pune,Printer,5,69948,22,272797.2,UPI,VIP,2024-02-14,1
+CUST00560,Sean Foster,23,Female,Hyderabad,Headphones,3,11881,20,28514.4,Debit Card,Regular,2025-02-07,5
+CUST00561,Kenneth Nelson,52,Female,Jaipur,Headphones,5,41130,2,201537.0,Net Banking,VIP,2024-08-30,1
+CUST00562,Billy Wilson,50,Male,Jaipur,Speaker,2,72039,16,121025.52,UPI,VIP,2025-04-10,5
+CUST00563,Darrell Jones,28,Male,Hyderabad,Camera,2,16425,26,24309.0,Net Banking,Premium,2025-02-04,1
+CUST00564,Thomas Reynolds,57,Female,Hyderabad,Laptop,1,65767,30,46036.9,Debit Card,Regular,2024-07-31,1
+CUST00565,Linda Summers,50,Female,Pune,Speaker,3,6634,9,18110.82,Net Banking,VIP,2024-06-09,2
+CUST00566,Christina Jones,26,Female,Jaipur,Laptop,2,65629,12,115507.04000000001,Cash,Regular,2024-08-20,3
+CUST00567,Kristen Bray,29,Male,Chennai,Speaker,4,78275,27,228563.0,Debit Card,VIP,2024-07-05,1
+CUST00568,Steven Turner,25,Female,Jaipur,Printer,4,63894,8,235129.91999999998,Net Banking,Regular,2024-04-07,2
+CUST00569,Amy Mcclain,52,Female,Mumbai,Tablet,2,38144,7,70947.84,UPI,VIP,2024-07-14,5
+CUST00570,Allison Wood,33,Male,Chennai,Smartwatch,1,14257,28,10265.04,Debit Card,Regular,2024-05-11,3
+CUST00571,Matthew Davis,23,Male,Jaipur,Printer,1,9384,6,8820.96,UPI,VIP,2024-07-18,5
+CUST00572,Melissa Archer,27,Male,Hyderabad,Phone,3,7008,12,18501.12,Debit Card,VIP,2024-02-22,1
+CUST00573,Amy Delacruz,29,Male,Jaipur,Tablet,4,2986,27,8719.119999999999,Cash,VIP,2024-08-25,2
+CUST00574,Taylor Wilson,43,Female,Delhi,Tablet,2,77724,2,152339.04,Cash,Premium,2024-02-07,1
+CUST00575,Nancy Young,39,Female,Bangalore,Printer,4,68530,0,274120.0,UPI,Regular,2024-02-17,3
+CUST00576,Austin Crawford,24,Male,Kolkata,Laptop,4,54659,2,214263.28,Cash,Premium,2024-01-22,2
+CUST00577,Kathleen Espinoza,48,Male,Chennai,Printer,2,49633,26,73456.84,Cash,Regular,2024-08-18,3
+CUST00578,Breanna Rodriguez,59,Male,Jaipur,Tablet,4,40796,27,119124.32,Credit Card,Regular,2024-11-18,5
+CUST00579,Ronald Mcintosh,49,Female,Pune,Tablet,1,56029,14,48184.94,Cash,VIP,2024-09-25,5
+CUST00580,Justin Green,23,Female,Chennai,Printer,3,43713,25,98354.25,Cash,VIP,2024-02-27,4
+CUST00581,James Mills,45,Male,Bangalore,Laptop,4,69180,22,215841.6,UPI,VIP,2024-05-03,2
+CUST00582,Richard Hernandez,58,Female,Chennai,Smartwatch,2,43185,12,76005.6,Net Banking,VIP,2025-01-19,4
+CUST00583,Sue Gonzalez,56,Male,Pune,Phone,4,65325,14,224718.0,Net Banking,VIP,2024-03-06,1
+CUST00584,Julie Taylor,49,Male,Kolkata,Tablet,3,55526,23,128265.06,UPI,Premium,2024-12-13,1
+CUST00585,John Gamble,56,Female,Mumbai,Phone,4,51891,16,174353.76,Net Banking,VIP,2025-02-24,1
+CUST00586,Kaitlyn Taylor,28,Male,Bangalore,Camera,1,43542,25,32656.5,Debit Card,Regular,2025-03-27,3
+CUST00587,Jim Harris,45,Male,Hyderabad,Camera,5,4149,28,14936.4,Cash,VIP,2024-10-18,2
+CUST00588,Russell Middleton,44,Male,Hyderabad,Tablet,4,26165,10,94194.0,Net Banking,VIP,2024-03-12,4
+CUST00589,Joseph Salazar Jr.,49,Male,Jaipur,Printer,3,62204,3,181013.64,Net Banking,Regular,2024-05-20,3
+CUST00590,Diana Fox,60,Male,Jaipur,Speaker,4,50588,19,163905.12,Net Banking,Regular,2024-01-12,3
+CUST00591,Nicholas Wise,21,Male,Jaipur,Tablet,4,41023,21,129632.68,Cash,Premium,2025-03-24,4
+CUST00592,Eric Rodriguez,21,Male,Kolkata,Camera,5,16427,11,73100.15,Net Banking,Premium,2025-03-19,2
+CUST00593,Seth Hughes,56,Male,Pune,Headphones,5,16075,19,65103.75,Credit Card,Premium,2025-02-26,4
+CUST00594,Heidi Brown,28,Male,Kolkata,Camera,3,58058,18,142822.68,Debit Card,Premium,2024-12-24,3
+CUST00595,Robert Thomas,22,Female,Chennai,Smartwatch,2,2993,29,4250.0599999999995,Credit Card,Premium,2024-11-17,5
+CUST00596,Cindy Thomas,27,Female,Kolkata,Printer,5,46163,26,170803.1,Cash,VIP,2024-03-19,4
+CUST00597,Erica Hart,51,Female,Bangalore,Smartwatch,1,22590,28,16264.8,UPI,Regular,2025-04-20,4
+CUST00598,Penny Baker,42,Male,Pune,Smartwatch,3,58366,23,134825.46,Cash,Premium,2024-12-14,2
+CUST00599,Stacey Price,33,Female,Jaipur,Laptop,2,73850,22,115206.0,UPI,VIP,2025-02-11,3
+CUST00600,Jasmine Mccoy,20,Female,Chennai,Laptop,3,8626,7,24066.54,UPI,Regular,2024-08-20,3
+CUST00601,Duane Cervantes,53,Female,Pune,Printer,5,51169,18,209792.9,Cash,Premium,2024-10-11,3
+CUST00602,Stephanie Moore,48,Female,Kolkata,Tablet,3,79765,7,222544.35,Credit Card,Premium,2025-03-24,1
+CUST00603,Timothy Nixon,50,Male,Delhi,Headphones,5,60663,1,300281.85,Net Banking,Regular,2024-01-26,1
+CUST00604,Antonio Perez,29,Female,Bangalore,Speaker,3,5480,7,15289.2,Credit Card,VIP,2025-02-22,2
+CUST00605,Michelle Villa,39,Female,Pune,Printer,4,26485,9,96405.4,Credit Card,Premium,2025-01-08,2
+CUST00606,Dr. Eileen Lewis,56,Male,Bangalore,Phone,4,29077,19,94209.48,Net Banking,Premium,2025-04-23,5
+CUST00607,Mark Evans,36,Male,Delhi,Speaker,4,77017,23,237212.36,Cash,VIP,2024-08-05,5
+CUST00608,Kristen Reilly,26,Male,Hyderabad,Camera,1,9263,19,7503.03,Net Banking,Regular,2024-01-20,3
+CUST00609,Michael Hansen,53,Female,Hyderabad,Printer,1,1951,3,1892.47,Debit Card,Premium,2024-06-16,3
+CUST00610,Kimberly Adams,37,Female,Delhi,Speaker,5,54855,19,222162.75,Cash,Premium,2024-05-05,5
+CUST00611,April Sharp,42,Female,Hyderabad,Headphones,5,44259,25,165971.25,Net Banking,Regular,2024-06-08,3
+CUST00612,Danielle Wood,46,Male,Mumbai,Tablet,3,67785,16,170818.2,Cash,Premium,2024-02-16,1
+CUST00613,Allen Wilkins,39,Female,Bangalore,Printer,2,51512,22,80358.72,Debit Card,VIP,2024-12-05,5
+CUST00614,Phillip Riley,56,Female,Chennai,Speaker,1,23166,4,22239.36,Debit Card,Regular,2025-03-07,2
+CUST00615,Kathleen Figueroa,52,Female,Pune,Printer,4,51741,1,204894.36,Cash,VIP,2025-01-07,1
+CUST00616,Jason Roberts,52,Female,Kolkata,Camera,4,73294,30,205223.2,Cash,Premium,2024-05-21,2
+CUST00617,Patricia Mason,39,Female,Delhi,Printer,1,66165,16,55578.6,Debit Card,Premium,2024-03-25,5
+CUST00618,Luis Holland,41,Male,Mumbai,Laptop,4,17997,15,61189.8,Credit Card,VIP,2025-01-20,2
+CUST00619,Jeffrey Willis,31,Female,Mumbai,Phone,5,77649,3,376597.65,Credit Card,Regular,2024-08-21,2
+CUST00620,Christopher Taylor,29,Female,Jaipur,Headphones,4,62151,22,193911.12,UPI,VIP,2024-08-25,3
+CUST00621,Norman Collins,55,Female,Kolkata,Smartwatch,5,56891,8,261698.6,Net Banking,Premium,2024-10-28,3
+CUST00622,Richard Pennington,48,Male,Chennai,Printer,3,11330,3,32970.3,Net Banking,Regular,2024-09-01,5
+CUST00623,Richard Snow,50,Female,Pune,Speaker,3,27385,3,79690.35,Net Banking,Premium,2024-12-23,1
+CUST00624,Kyle Rogers,57,Female,Kolkata,Laptop,3,11782,25,26509.5,Credit Card,VIP,2025-05-02,5
+CUST00625,Donna Hamilton,32,Male,Delhi,Headphones,4,61506,19,199279.44,Net Banking,Premium,2025-04-04,5
+CUST00626,Danielle Berry,23,Male,Delhi,Laptop,5,5423,22,21149.7,Cash,VIP,2025-01-15,3
+CUST00627,Katie Wilson,34,Male,Jaipur,Tablet,2,43544,6,81862.72,Net Banking,Regular,2024-11-02,3
+CUST00628,Ivan Hobbs,44,Male,Hyderabad,Camera,5,10184,6,47864.8,Cash,Regular,2024-03-25,1
+CUST00629,Robert Ellis,53,Male,Kolkata,Phone,3,4271,10,11531.7,Cash,Premium,2024-09-14,2
+CUST00630,Michaela Porter,48,Female,Pune,Printer,4,76758,30,214922.4,Cash,Regular,2024-08-24,5
+CUST00631,Gabriel Adams,21,Male,Chennai,Printer,2,16930,2,33182.8,Cash,Premium,2024-01-10,1
+CUST00632,Cindy Johnson,39,Female,Chennai,Laptop,1,79224,9,72093.84,Debit Card,Premium,2024-04-30,3
+CUST00633,Charlene Lowe,32,Female,Hyderabad,Speaker,2,39726,19,64356.12,Credit Card,Regular,2024-11-11,5
+CUST00634,Daniel Russell,58,Female,Kolkata,Headphones,4,38234,13,133054.32,Net Banking,VIP,2024-01-31,3
+CUST00635,Cody Romero,22,Female,Delhi,Speaker,3,956,26,2122.32,Debit Card,Regular,2024-04-29,1
+CUST00636,Andrea Choi,19,Female,Jaipur,Camera,2,52152,6,98045.76,Credit Card,VIP,2025-05-13,4
+CUST00637,Mr. Charles Mcdonald,25,Female,Bangalore,Phone,2,73818,0,147636.0,Debit Card,Regular,2024-07-26,5
+CUST00638,Jared Jimenez,28,Male,Jaipur,Headphones,1,73409,6,69004.46,Credit Card,Premium,2024-09-27,1
+CUST00639,Heather Long,42,Female,Bangalore,Laptop,2,77097,12,135690.72,Credit Card,Regular,2025-03-02,2
+CUST00640,Megan Romero,27,Male,Hyderabad,Printer,2,59685,23,91914.9,Net Banking,VIP,2024-11-08,3
+CUST00641,Mary Smith,40,Female,Pune,Tablet,5,74876,6,351917.2,Credit Card,Premium,2024-03-10,4
+CUST00642,Sally Sellers,36,Male,Mumbai,Printer,3,61691,1,183222.27,Credit Card,VIP,2025-02-22,1
+CUST00643,Lauren Garner,54,Female,Chennai,Laptop,2,29744,19,48185.28,Credit Card,VIP,2024-02-13,5
+CUST00644,Clinton Lawrence,24,Male,Jaipur,Phone,3,5287,24,12054.36,UPI,Premium,2024-11-11,3
+CUST00645,Marie Wall,20,Female,Mumbai,Headphones,3,33886,25,76243.5,UPI,Regular,2024-04-08,3
+CUST00646,Melissa Phillips,36,Female,Pune,Tablet,4,39350,9,143234.0,Credit Card,VIP,2024-10-27,3
+CUST00647,Danielle Keller,36,Male,Mumbai,Laptop,4,16205,13,56393.4,Credit Card,Regular,2024-08-16,2
+CUST00648,Regina Hardin,34,Female,Chennai,Headphones,4,37152,15,126316.8,Debit Card,Premium,2024-05-09,5
+CUST00649,Keith Perez,48,Female,Hyderabad,Speaker,2,69807,0,139614.0,Cash,VIP,2025-01-05,3
+CUST00650,Gabriel Rogers,51,Female,Jaipur,Printer,3,68328,30,143488.8,Credit Card,Premium,2024-04-07,1
+CUST00651,Michelle Burnett,52,Male,Chennai,Camera,3,6103,18,15013.380000000001,Credit Card,Premium,2024-08-08,4
+CUST00652,Michelle Anderson,28,Female,Mumbai,Speaker,5,18281,15,77694.25,Net Banking,Regular,2024-02-20,4
+CUST00653,Jacob Castro,19,Male,Hyderabad,Speaker,4,59128,11,210495.68,Cash,VIP,2024-12-25,3
+CUST00654,Jack Stephens MD,32,Female,Bangalore,Tablet,2,30738,5,58402.2,Cash,Regular,2024-11-15,3
+CUST00655,Steven Carter,57,Male,Kolkata,Speaker,4,2313,14,7956.72,Debit Card,VIP,2024-12-06,3
+CUST00656,Michael Miller,60,Male,Chennai,Phone,2,41361,19,67004.82,Debit Card,VIP,2024-02-14,3
+CUST00657,Rebecca Matthews,44,Female,Pune,Speaker,1,36387,28,26198.64,UPI,Regular,2024-05-04,3
+CUST00658,Tyler Jarvis,39,Female,Jaipur,Laptop,4,53635,7,199522.2,Net Banking,VIP,2024-03-03,5
+CUST00659,Amber Miller,50,Female,Bangalore,Smartwatch,2,24153,3,46856.82,UPI,VIP,2024-07-19,2
+CUST00660,Carlos Crawford,30,Female,Delhi,Headphones,1,76830,1,76061.7,UPI,Premium,2024-01-04,5
+CUST00661,Anthony Jones,54,Male,Pune,Headphones,3,7667,13,20010.87,Debit Card,Regular,2024-02-24,5
+CUST00662,Robert Lopez,58,Female,Jaipur,Tablet,5,39092,6,183732.4,UPI,Regular,2024-09-01,5
+CUST00663,Connor Vasquez,24,Male,Bangalore,Printer,1,68409,26,50622.66,Debit Card,Premium,2024-04-25,4
+CUST00664,Joshua Delgado,19,Male,Pune,Smartwatch,4,20049,14,68968.56,Net Banking,VIP,2024-05-03,5
+CUST00665,Michael Miller,42,Female,Pune,Camera,2,22001,24,33441.520000000004,Net Banking,VIP,2025-04-06,4
+CUST00666,Antonio Huber,46,Male,Kolkata,Smartwatch,4,79464,16,266999.04,Credit Card,VIP,2025-01-09,2
+CUST00667,Natalie Chavez,18,Male,Pune,Phone,4,44753,25,134259.0,UPI,Premium,2024-05-26,5
+CUST00668,Brandon Bennett,55,Female,Kolkata,Tablet,4,2506,29,7117.04,Cash,Premium,2025-05-03,3
+CUST00669,Dawn Smith,33,Female,Chennai,Tablet,2,23695,11,42177.1,Net Banking,Premium,2024-12-21,5
+CUST00670,Mark Brown,30,Female,Hyderabad,Speaker,3,34005,22,79571.7,Debit Card,Premium,2025-03-11,5
+CUST00671,Melissa Adams,22,Female,Jaipur,Laptop,5,21155,18,86735.5,Net Banking,VIP,2025-05-15,3
+CUST00672,Laurie Williams,39,Male,Delhi,Smartwatch,2,65989,28,95024.16,UPI,VIP,2025-03-26,3
+CUST00673,Sara Conner DVM,21,Female,Mumbai,Phone,4,71568,20,229017.6,Debit Card,Regular,2024-09-25,3
+CUST00674,Laura Perez,39,Female,Pune,Speaker,2,21037,5,39970.3,UPI,VIP,2024-06-06,4
+CUST00675,Michelle York,59,Male,Pune,Smartwatch,1,8598,4,8254.08,UPI,VIP,2024-02-06,4
+CUST00676,Tiffany Thomas,51,Female,Jaipur,Printer,4,3537,25,10611.0,UPI,VIP,2024-07-25,1
+CUST00677,Trevor Terrell,38,Female,Mumbai,Speaker,4,57273,25,171819.0,Debit Card,VIP,2024-05-03,2
+CUST00678,Lauren Mccoy,35,Female,Kolkata,Tablet,5,19625,4,94200.0,Debit Card,VIP,2024-06-05,2
+CUST00679,Alexander Hampton,60,Male,Pune,Printer,1,76604,19,62049.24,Net Banking,Premium,2024-06-10,3
+CUST00680,Barbara Reese,51,Female,Pune,Smartwatch,5,62469,2,306098.1,Net Banking,VIP,2025-01-27,4
+CUST00681,Brandon Banks,36,Female,Mumbai,Speaker,2,21068,4,40450.56,Cash,Premium,2024-09-18,4
+CUST00682,Kathryn Chung,59,Female,Hyderabad,Tablet,4,18781,18,61601.68,Cash,VIP,2025-01-31,2
+CUST00683,Mrs. Breanna Cooper,25,Female,Chennai,Phone,5,71823,30,251380.5,Cash,Premium,2025-03-09,3
+CUST00684,Ashley Powell,20,Female,Hyderabad,Smartwatch,4,75333,19,244078.91999999998,Cash,VIP,2024-03-25,2
+CUST00685,Jordan Watkins,44,Female,Bangalore,Camera,1,18117,0,18117.0,Credit Card,Premium,2024-07-15,3
+CUST00686,Jodi Wells,42,Female,Hyderabad,Laptop,5,14391,29,51088.05,Credit Card,Premium,2024-07-15,1
+CUST00687,Daniel Arnold,58,Male,Mumbai,Headphones,5,28393,21,112152.35,UPI,Premium,2024-11-07,2
+CUST00688,Andre French,35,Male,Bangalore,Headphones,4,53500,17,177620.0,Cash,Premium,2024-08-29,5
+CUST00689,Stacy Mendez,38,Female,Jaipur,Phone,1,34037,28,24506.64,Debit Card,VIP,2025-04-01,3
+CUST00690,Joan Jackson,44,Male,Hyderabad,Printer,3,23106,12,60999.84,Net Banking,Regular,2024-03-17,2
+CUST00691,Matthew Jones MD,33,Male,Chennai,Headphones,1,39511,28,28447.92,Credit Card,Regular,2024-08-11,2
+CUST00692,Christopher West,48,Male,Bangalore,Speaker,3,33455,12,88321.2,Debit Card,VIP,2024-11-17,1
+CUST00693,Margaret Sanchez,34,Female,Chennai,Speaker,4,23448,23,72219.84,Credit Card,Regular,2025-02-05,2
+CUST00694,Alisha Parker,29,Female,Chennai,Tablet,5,40022,9,182100.1,Debit Card,Regular,2025-01-22,2
+CUST00695,John Walker,53,Male,Jaipur,Phone,1,36150,9,32896.5,Credit Card,Premium,2024-08-24,4
+CUST00696,Jeremy Mullins,33,Female,Mumbai,Tablet,4,21734,17,72156.88,Net Banking,Regular,2024-11-15,1
+CUST00697,James Howard,47,Male,Delhi,Camera,1,60411,17,50141.13,Debit Card,Premium,2024-11-26,2
+CUST00698,Jeffrey Griffin,20,Female,Jaipur,Tablet,4,39449,7,146750.28,UPI,Premium,2024-05-21,1
+CUST00699,Andrew Herrera,31,Male,Mumbai,Camera,2,16514,29,23449.879999999997,Net Banking,VIP,2024-11-19,4
+CUST00700,Sara Wagner MD,59,Male,Hyderabad,Speaker,2,47377,6,89068.76,UPI,Regular,2025-03-21,5
+CUST00701,Joshua Shaw,35,Male,Hyderabad,Printer,1,30422,25,22816.5,UPI,Premium,2024-07-20,4
+CUST00702,Nicholas Campbell,41,Female,Mumbai,Camera,5,62705,2,307254.5,Cash,VIP,2025-02-06,5
+CUST00703,Justin Byrd,39,Male,Mumbai,Phone,1,52591,23,40495.07,UPI,VIP,2024-07-09,5
+CUST00704,Matthew Armstrong,56,Female,Delhi,Speaker,4,29385,10,105786.0,UPI,Premium,2024-07-20,3
+CUST00705,Daniel Kerr,54,Male,Delhi,Phone,3,42963,7,119866.77,UPI,VIP,2024-07-26,3
+CUST00706,Daryl Weiss,20,Female,Hyderabad,Camera,1,46374,3,44982.78,Net Banking,Regular,2024-05-24,1
+CUST00707,Michael Manning,48,Female,Jaipur,Smartwatch,2,53832,18,88284.48,Credit Card,Premium,2024-02-26,2
+CUST00708,Darren Nolan,49,Male,Mumbai,Speaker,1,73527,13,63968.49,Net Banking,Premium,2025-02-08,5
+CUST00709,Aaron Miller,18,Female,Bangalore,Smartwatch,3,50771,19,123373.53,UPI,Regular,2025-05-07,4
+CUST00710,Paul Fowler,53,Female,Delhi,Camera,4,41092,11,146287.52,Cash,Premium,2024-03-19,3
+CUST00711,Mr. Trevor Davidson,53,Male,Hyderabad,Speaker,4,27166,13,94537.68,Credit Card,Regular,2024-09-06,4
+CUST00712,Rose Chavez,38,Male,Mumbai,Headphones,4,33914,27,99028.88,UPI,VIP,2024-10-06,5
+CUST00713,Tanner Garcia,26,Female,Pune,Smartwatch,4,48539,6,182506.64,Cash,Premium,2025-01-10,2
+CUST00714,Sally Garza,54,Female,Jaipur,Phone,1,11728,4,11258.88,Credit Card,VIP,2025-03-28,4
+CUST00715,Holly Weaver,27,Female,Delhi,Phone,2,36989,16,62141.520000000004,UPI,VIP,2024-01-18,1
+CUST00716,William Fisher,53,Male,Hyderabad,Printer,5,26766,15,113755.5,Net Banking,Regular,2025-05-07,5
+CUST00717,Carla Johnson,57,Female,Mumbai,Phone,2,77949,16,130954.32,Debit Card,Regular,2024-04-27,5
+CUST00718,Dylan Hopkins,53,Female,Hyderabad,Laptop,2,72222,21,114110.76,Net Banking,Premium,2024-07-12,2
+CUST00719,Pedro Compton,28,Female,Bangalore,Printer,4,65410,9,238092.4,Net Banking,Regular,2024-09-09,1
+CUST00720,Kaylee Newton,37,Female,Kolkata,Laptop,4,61250,18,200900.0,Debit Card,VIP,2025-03-26,3
+CUST00721,Amanda Edwards,20,Female,Pune,Laptop,4,51348,17,170475.36,Debit Card,VIP,2025-05-07,5
+CUST00722,Amanda Martin,42,Female,Pune,Headphones,3,15648,14,40371.84,Credit Card,Regular,2024-03-13,2
+CUST00723,Angelica Howard,44,Female,Mumbai,Printer,2,44176,14,75982.72,Cash,Regular,2024-05-25,2
+CUST00724,Jose Lyons,39,Female,Mumbai,Tablet,5,10244,13,44561.4,Cash,Premium,2024-12-27,1
+CUST00725,Stephanie Mckinney,56,Male,Hyderabad,Tablet,4,22095,10,79542.0,Debit Card,Regular,2024-01-23,2
+CUST00726,Brian Lewis,38,Female,Kolkata,Smartwatch,3,38523,23,88988.13,UPI,Regular,2024-06-19,1
+CUST00727,Michael Carpenter,27,Male,Pune,Printer,3,79116,1,234974.52,Net Banking,Regular,2025-01-04,2
+CUST00728,Robert Carlson,41,Female,Bangalore,Headphones,3,61052,22,142861.68,Credit Card,Regular,2024-10-18,1
+CUST00729,Nicholas Fisher,36,Male,Kolkata,Smartwatch,2,38392,13,66802.08,Debit Card,VIP,2025-02-02,3
+CUST00730,Kim Howard,21,Male,Pune,Tablet,1,47468,26,35126.32,Cash,VIP,2024-12-05,1
+CUST00731,Matthew Nichols,30,Male,Hyderabad,Smartwatch,1,7662,5,7278.9,Net Banking,Premium,2024-11-29,1
+CUST00732,Lauren Preston,19,Male,Hyderabad,Printer,3,22027,13,57490.47,Credit Card,VIP,2024-09-10,4
+CUST00733,Susan Watkins,29,Female,Hyderabad,Headphones,5,25932,30,90762.0,Net Banking,VIP,2024-09-29,3
+CUST00734,Melissa Harris,25,Male,Kolkata,Printer,5,53882,3,261327.7,Cash,Regular,2025-04-19,5
+CUST00735,Donald Smith,47,Male,Jaipur,Speaker,3,19301,23,44585.31,Cash,Regular,2024-03-25,1
+CUST00736,Julia Schwartz,35,Female,Jaipur,Speaker,2,2389,15,4061.3,Debit Card,VIP,2025-01-22,1
+CUST00737,Barbara Flores,54,Male,Bangalore,Phone,1,23944,0,23944.0,Net Banking,VIP,2025-01-12,4
+CUST00738,Michael Walker,59,Male,Mumbai,Headphones,1,72153,26,53393.22,Credit Card,VIP,2024-06-26,4
+CUST00739,Joseph Taylor,37,Female,Pune,Camera,5,31004,29,110064.2,Cash,Premium,2025-05-04,1
+CUST00740,Wesley Little,27,Male,Bangalore,Smartwatch,1,32867,15,27936.95,Cash,Regular,2024-11-14,1
+CUST00741,Sylvia Kane,45,Male,Chennai,Headphones,2,17326,20,27721.6,Cash,Regular,2024-07-14,5
+CUST00742,George Riggs,45,Male,Kolkata,Phone,2,42730,18,70077.2,Debit Card,Premium,2025-05-06,5
+CUST00743,Alexandria Wright,21,Female,Chennai,Tablet,1,18663,9,16983.33,Credit Card,Premium,2024-10-30,4
+CUST00744,William Robinson,36,Male,Jaipur,Printer,4,77541,8,285350.88,Cash,Premium,2024-02-25,3
+CUST00745,Donna Hammond,23,Male,Mumbai,Tablet,2,1363,23,2099.02,Credit Card,Regular,2024-10-19,3
+CUST00746,Edward Vaughn,49,Female,Bangalore,Smartwatch,4,76127,24,231426.08000000002,Debit Card,VIP,2024-01-09,2
+CUST00747,Cathy Burgess,60,Male,Kolkata,Tablet,2,13967,30,19553.8,Cash,VIP,2024-06-29,1
+CUST00748,Jonathan Hall,59,Male,Kolkata,Phone,2,73654,28,106061.76000000001,UPI,Premium,2024-02-17,5
+CUST00749,Brandon Hughes,32,Female,Delhi,Camera,5,57521,15,244464.25,Debit Card,VIP,2024-02-24,5
+CUST00750,Peter Anderson,34,Male,Pune,Camera,3,77172,29,164376.36,Cash,Premium,2024-12-21,1
+CUST00751,Virginia Davis,30,Female,Chennai,Phone,5,22606,2,110769.4,Net Banking,Premium,2024-08-04,4
+CUST00752,Lisa Barker,19,Male,Kolkata,Laptop,3,10643,5,30332.55,UPI,Premium,2025-02-17,3
+CUST00753,William Gilmore,29,Male,Jaipur,Smartwatch,4,17840,29,50665.6,Credit Card,Regular,2024-06-04,5
+CUST00754,Sarah Stanley,36,Male,Kolkata,Speaker,5,79952,20,319808.0,UPI,Regular,2024-04-02,5
+CUST00755,Amy Zimmerman,22,Male,Jaipur,Printer,2,70935,22,110658.6,Debit Card,Premium,2025-02-25,3
+CUST00756,Travis Rogers,29,Male,Hyderabad,Speaker,1,39929,2,39130.42,Debit Card,Regular,2025-02-27,5
+CUST00757,Kenneth Mckinney,25,Female,Pune,Laptop,3,18116,23,41847.96,UPI,VIP,2024-05-22,3
+CUST00758,Aaron Acevedo,22,Female,Mumbai,Tablet,1,72409,7,67340.37,Debit Card,Regular,2024-08-03,1
+CUST00759,Peter Johnson,25,Female,Mumbai,Phone,2,32275,2,63259.0,Cash,Premium,2025-05-03,3
+CUST00760,Larry Brewer,44,Female,Mumbai,Speaker,5,30649,25,114933.75,Cash,Regular,2024-07-20,3
+CUST00761,Elaine Wu,18,Female,Pune,Smartwatch,3,76971,30,161639.1,Credit Card,VIP,2024-02-23,4
+CUST00762,Michael Wallace,31,Female,Hyderabad,Printer,4,52348,20,167513.6,Cash,Premium,2024-04-27,4
+CUST00763,Gerald Mccarthy,60,Female,Delhi,Headphones,1,72524,1,71798.76,Debit Card,VIP,2024-02-09,2
+CUST00764,Kelly Tran,47,Female,Bangalore,Headphones,2,70740,22,110354.4,Credit Card,Premium,2024-06-17,3
+CUST00765,Terry Mcpherson,20,Female,Jaipur,Phone,4,27385,11,97490.6,Credit Card,Regular,2024-08-06,1
+CUST00766,Brian Schmidt,22,Male,Kolkata,Smartwatch,4,52280,0,209120.0,Net Banking,Regular,2024-05-07,5
+CUST00767,Deanna Ortiz,54,Female,Kolkata,Headphones,3,56243,22,131608.62,Credit Card,Premium,2024-09-28,5
+CUST00768,Jonathan Li,45,Female,Hyderabad,Tablet,3,77285,3,224899.35,Cash,VIP,2024-02-01,4
+CUST00769,Jesse Christensen,33,Female,Jaipur,Camera,3,23807,13,62136.270000000004,Net Banking,VIP,2024-09-06,2
+CUST00770,Sarah Doyle,49,Male,Hyderabad,Laptop,2,11769,25,17653.5,Debit Card,Premium,2024-10-22,2
+CUST00771,Ryan Bender DDS,41,Male,Chennai,Speaker,5,38323,16,160956.6,UPI,Regular,2024-10-05,1
+CUST00772,Kelly Burgess,54,Female,Hyderabad,Speaker,5,19736,7,91772.4,Net Banking,Premium,2024-07-25,3
+CUST00773,Kenneth Cowan,28,Female,Kolkata,Camera,3,77734,23,179565.54,UPI,VIP,2025-01-26,4
+CUST00774,Connor Douglas,33,Female,Kolkata,Tablet,5,20692,15,87941.0,Net Banking,VIP,2025-03-08,2
+CUST00775,Heather Kim,41,Male,Jaipur,Tablet,1,13660,9,12430.6,Net Banking,Regular,2024-08-01,2
+CUST00776,Michelle Frederick,22,Female,Mumbai,Smartwatch,1,34756,17,28847.48,UPI,VIP,2025-01-23,3
+CUST00777,Christine Gomez,28,Female,Hyderabad,Smartwatch,3,75399,18,185481.54,UPI,Regular,2024-12-05,1
+CUST00778,Jordan Castro,25,Male,Hyderabad,Laptop,5,39543,24,150263.4,Net Banking,Premium,2024-09-22,3
+CUST00779,Edward Pearson,25,Male,Pune,Headphones,2,33310,24,50631.2,Debit Card,Regular,2024-05-27,5
+CUST00780,Oscar Mcintyre,28,Female,Delhi,Tablet,3,11272,4,32463.36,Cash,VIP,2025-04-21,1
+CUST00781,Christopher Howard,50,Female,Kolkata,Headphones,5,28632,27,104506.8,Credit Card,VIP,2025-03-24,3
+CUST00782,Thomas Combs,32,Male,Delhi,Speaker,1,52399,8,48207.08,Credit Card,Premium,2024-11-08,4
+CUST00783,Jesse Diaz,38,Female,Bangalore,Tablet,4,36538,29,103767.92,UPI,Regular,2025-02-08,5
+CUST00784,Darius Miller,24,Female,Kolkata,Printer,1,68870,14,59228.2,UPI,VIP,2024-04-29,4
+CUST00785,Christina Houston,41,Male,Bangalore,Smartwatch,3,59635,11,159225.45,Credit Card,VIP,2024-06-12,3
+CUST00786,Victoria Barker,27,Male,Hyderabad,Phone,4,72874,23,224451.91999999998,Credit Card,Premium,2024-03-23,3
+CUST00787,Joseph Wilson,18,Female,Kolkata,Tablet,4,36621,9,133300.44,Debit Card,Premium,2024-12-19,4
+CUST00788,Jeffrey Hayes,58,Male,Delhi,Camera,4,11707,10,42145.2,UPI,Premium,2024-08-11,2
+CUST00789,Lori Robertson,52,Male,Mumbai,Laptop,1,29340,5,27873.0,UPI,Premium,2024-05-24,5
+CUST00790,Robert Perkins,45,Female,Bangalore,Headphones,3,17449,22,40830.66,UPI,Regular,2024-02-09,5
+CUST00791,Karen Proctor,43,Male,Hyderabad,Laptop,3,20052,15,51132.6,Debit Card,VIP,2025-02-17,4
+CUST00792,Donald Jones,32,Female,Mumbai,Headphones,3,25174,8,69480.24,Debit Card,Premium,2025-03-05,3
+CUST00793,Travis Ray,37,Male,Pune,Laptop,5,40401,0,202005.0,Net Banking,Regular,2024-10-30,1
+CUST00794,William Everett,52,Female,Pune,Speaker,5,18560,27,67744.0,Debit Card,Premium,2024-12-11,1
+CUST00795,Anita Donaldson,25,Male,Pune,Phone,4,31587,3,122557.56,Cash,Regular,2024-08-03,4
+CUST00796,Deborah Smith,52,Female,Kolkata,Speaker,3,20656,11,55151.520000000004,UPI,Premium,2024-04-17,1
+CUST00797,Kimberly Lopez,31,Male,Chennai,Smartwatch,4,56405,18,185008.4,Debit Card,Premium,2024-10-20,5
+CUST00798,Teresa Mckinney,49,Male,Jaipur,Speaker,4,5691,5,21625.8,UPI,Premium,2024-09-17,5
+CUST00799,Jonathan Hopkins,57,Female,Jaipur,Laptop,2,74583,5,141707.7,Debit Card,Premium,2024-04-24,1
+CUST00800,Elizabeth Long,31,Female,Hyderabad,Tablet,4,49445,19,160201.8,Net Banking,VIP,2024-07-22,1
+CUST00801,Kevin Stewart,56,Female,Pune,Laptop,5,57051,0,285255.0,UPI,Premium,2024-09-06,1
+CUST00802,Adam Arias,54,Male,Jaipur,Headphones,4,66980,21,211656.8,Debit Card,Regular,2025-01-21,4
+CUST00803,Jennifer Morris,46,Female,Kolkata,Phone,3,3735,22,8739.9,UPI,Premium,2024-03-10,1
+CUST00804,Jennifer Holmes,28,Female,Kolkata,Speaker,3,25993,8,71740.68,UPI,VIP,2024-08-19,4
+CUST00805,Brady Brown,19,Female,Bangalore,Headphones,3,21997,16,55432.44,UPI,Premium,2025-02-10,2
+CUST00806,Kevin Hunter,37,Male,Hyderabad,Smartwatch,4,50977,16,171282.72,Credit Card,VIP,2024-08-10,3
+CUST00807,Karen Nelson,37,Male,Bangalore,Camera,4,19369,16,65079.84,Net Banking,Regular,2024-08-16,5
+CUST00808,Kevin Mitchell,60,Female,Chennai,Smartwatch,4,7563,7,28134.36,Credit Card,VIP,2024-08-11,5
+CUST00809,Kristen Gray,33,Male,Jaipur,Headphones,1,37165,13,32333.55,Credit Card,Regular,2024-04-27,1
+CUST00810,Ashley Fuentes,59,Male,Chennai,Camera,5,38230,19,154831.5,Debit Card,Regular,2024-08-19,3
+CUST00811,Andrew Carter,34,Female,Kolkata,Smartwatch,5,54952,13,239041.2,Debit Card,VIP,2025-03-17,5
+CUST00812,Brianna Long,59,Female,Mumbai,Headphones,3,78198,2,229902.12,Cash,Regular,2024-03-17,4
+CUST00813,Gary Garcia,27,Male,Hyderabad,Headphones,5,48002,10,216009.0,Credit Card,Regular,2024-07-13,1
+CUST00814,Emily Lee,30,Male,Delhi,Smartwatch,2,44496,5,84542.4,UPI,Regular,2024-03-21,5
+CUST00815,Miguel Peters,29,Male,Pune,Tablet,3,19676,29,41909.880000000005,Credit Card,VIP,2024-12-16,4
+CUST00816,Eddie Schmidt,37,Male,Kolkata,Headphones,5,41525,8,191015.0,Cash,VIP,2024-06-25,1
+CUST00817,Courtney Briggs,58,Male,Jaipur,Speaker,5,54138,20,216552.0,UPI,Premium,2024-11-26,1
+CUST00818,Kari Sloan,51,Male,Mumbai,Camera,3,11991,15,30577.05,Cash,VIP,2024-11-06,4
+CUST00819,Joshua Rojas,25,Male,Pune,Laptop,1,34211,15,29079.35,Debit Card,VIP,2025-01-30,5
+CUST00820,Benjamin Marshall,29,Female,Delhi,Phone,1,73398,18,60186.36,UPI,Regular,2024-08-13,2
+CUST00821,Erika Johnson,60,Male,Hyderabad,Printer,2,42187,2,82686.52,UPI,Regular,2025-02-26,4
+CUST00822,Adam Conley,24,Male,Jaipur,Camera,4,39098,23,120421.84,Cash,Premium,2024-01-10,4
+CUST00823,David Farrell,34,Female,Bangalore,Laptop,3,61172,21,144977.64,Credit Card,Regular,2024-08-16,2
+CUST00824,Christian Clark,49,Male,Chennai,Printer,1,28458,1,28173.42,Credit Card,VIP,2024-03-23,1
+CUST00825,Bethany Holden,46,Male,Hyderabad,Tablet,5,73238,20,292952.0,Credit Card,Regular,2025-01-08,4
+CUST00826,Hannah Johnson,34,Male,Bangalore,Phone,5,49200,27,179580.0,Net Banking,VIP,2024-04-26,3
+CUST00827,Emily Smith,51,Male,Pune,Camera,3,21198,7,59142.42,Cash,Regular,2024-06-17,5
+CUST00828,Tracey Huang,44,Female,Chennai,Printer,5,57703,29,204845.65,Credit Card,VIP,2025-03-06,5
+CUST00829,Susan Valdez,39,Male,Kolkata,Tablet,4,15700,21,49612.0,Net Banking,Regular,2024-03-08,3
+CUST00830,Antonio Lynn,57,Female,Bangalore,Laptop,4,36903,18,121041.84,Net Banking,Regular,2024-02-19,5
+CUST00831,Zachary Simmons,34,Male,Pune,Camera,5,13225,17,54883.75,Cash,VIP,2024-01-27,5
+CUST00832,Kyle Steele,38,Female,Bangalore,Phone,5,54491,14,234311.3,Credit Card,Premium,2025-03-01,4
+CUST00833,Sarah Carson,20,Male,Delhi,Printer,2,23936,14,41169.92,Cash,Regular,2025-04-30,1
+CUST00834,Anthony Ellis,51,Female,Mumbai,Camera,3,41539,21,98447.43,UPI,Regular,2024-07-23,2
+CUST00835,Sarah Carpenter,60,Male,Chennai,Headphones,2,17603,14,30277.16,Cash,VIP,2025-02-27,3
+CUST00836,Bryan Jones,54,Male,Hyderabad,Smartwatch,1,22943,28,16518.96,UPI,VIP,2025-03-27,3
+CUST00837,Michael Hanson,30,Male,Kolkata,Phone,4,18102,3,70235.76,Cash,VIP,2024-12-01,3
+CUST00838,Caleb Diaz,43,Female,Mumbai,Camera,2,19804,7,36835.44,Net Banking,Regular,2024-04-12,2
+CUST00839,Deanna Mcdaniel,25,Male,Jaipur,Printer,2,70545,6,132624.6,Net Banking,Premium,2024-05-30,4
+CUST00840,Alexandra Castillo,54,Female,Mumbai,Laptop,2,6324,8,11636.16,UPI,Premium,2024-08-16,5
+CUST00841,Carol Dixon,30,Female,Kolkata,Tablet,4,77285,12,272043.2,UPI,Premium,2024-02-26,2
+CUST00842,Stephanie Manning DDS,25,Female,Delhi,Headphones,4,43325,2,169834.0,Credit Card,Regular,2024-09-26,1
+CUST00843,Karen Williams,43,Female,Jaipur,Printer,1,6480,26,4795.2,Net Banking,Premium,2024-09-26,3
+CUST00844,Wendy Davenport,49,Male,Jaipur,Phone,5,45305,22,176689.5,Net Banking,VIP,2024-05-25,5
+CUST00845,Stephanie Bates PhD,58,Female,Hyderabad,Printer,3,69360,13,181029.6,Net Banking,Regular,2024-03-23,2
+CUST00846,Austin Cardenas,55,Female,Chennai,Tablet,4,49380,20,158016.0,Credit Card,Regular,2024-05-11,3
+CUST00847,Shelby Baker,36,Female,Chennai,Speaker,2,70495,13,122661.3,Credit Card,Regular,2024-07-24,3
+CUST00848,Adam Moreno,55,Male,Chennai,Phone,5,20214,18,82877.4,UPI,Regular,2025-04-15,2
+CUST00849,Anthony Dorsey,52,Female,Kolkata,Smartwatch,2,35872,9,65287.04,Cash,Regular,2024-03-08,4
+CUST00850,Amanda Garrison,41,Female,Mumbai,Phone,1,72362,11,64402.18,Cash,VIP,2024-09-18,4
+CUST00851,Michelle Miller,38,Female,Bangalore,Camera,5,67311,6,316361.7,Cash,VIP,2024-01-30,4
+CUST00852,Jason Knight,52,Female,Pune,Tablet,1,37881,7,35229.33,Debit Card,Premium,2024-03-16,1
+CUST00853,Pamela Clark,28,Male,Delhi,Laptop,5,40448,27,147635.2,Cash,Regular,2024-04-20,4
+CUST00854,James Reid,39,Female,Chennai,Smartwatch,2,70290,18,115275.6,Cash,Premium,2024-11-13,3
+CUST00855,Jason Price,44,Female,Hyderabad,Laptop,1,5802,21,4583.58,Credit Card,VIP,2024-08-07,1
+CUST00856,Samuel Farmer,50,Male,Delhi,Printer,5,49280,1,243936.0,Net Banking,Premium,2024-04-21,3
+CUST00857,Carlos Baker,35,Female,Jaipur,Phone,4,64616,7,240371.52,Net Banking,Premium,2024-03-02,1
+CUST00858,David Hayes,24,Male,Bangalore,Smartwatch,3,39684,14,102384.72,Credit Card,VIP,2024-01-13,4
+CUST00859,Valerie Lewis,49,Female,Kolkata,Headphones,2,12998,11,23136.44,Credit Card,Premium,2025-03-10,5
+CUST00860,John Bennett,36,Male,Kolkata,Headphones,1,16358,24,12432.08,Net Banking,Premium,2024-10-04,3
+CUST00861,Elizabeth Hampton,32,Male,Kolkata,Tablet,3,16948,16,42708.96,UPI,Premium,2024-03-23,4
+CUST00862,Rebecca Yoder,59,Male,Mumbai,Speaker,2,76985,13,133953.9,Credit Card,Premium,2024-10-31,5
+CUST00863,Kristin Cross,30,Female,Mumbai,Speaker,1,42094,9,38305.54,Credit Card,Regular,2024-10-12,5
+CUST00864,Charles Smith,46,Female,Delhi,Laptop,1,16294,18,13361.08,Cash,Premium,2025-05-13,3
+CUST00865,Karen Harper,24,Male,Jaipur,Speaker,3,66889,7,186620.31,Net Banking,VIP,2024-02-12,5
+CUST00866,Ronald Powell,28,Male,Kolkata,Printer,5,78041,19,316066.05,UPI,Regular,2024-09-16,5
+CUST00867,Tony Hanna,37,Female,Mumbai,Printer,1,34631,28,24934.32,Debit Card,VIP,2025-04-02,5
+CUST00868,Sarah Moore,59,Male,Kolkata,Phone,4,64319,10,231548.4,Cash,Premium,2024-05-11,1
+CUST00869,Amanda Waters,53,Female,Chennai,Printer,4,1648,9,5998.72,Cash,Premium,2024-08-01,2
+CUST00870,Kelly Hernandez,39,Female,Delhi,Headphones,3,30543,24,69638.04000000001,Cash,VIP,2024-08-27,3
+CUST00871,Joe Herring,26,Male,Bangalore,Laptop,5,13836,5,65721.0,Debit Card,VIP,2025-03-30,5
+CUST00872,Glen Jackson,51,Female,Bangalore,Camera,1,41747,17,34650.01,Cash,VIP,2024-01-23,5
+CUST00873,Derek Tucker,41,Female,Pune,Speaker,5,21398,17,88801.7,Cash,VIP,2024-04-17,1
+CUST00874,Molly Douglas DVM,26,Male,Jaipur,Printer,2,18755,23,28882.7,Cash,VIP,2024-12-18,3
+CUST00875,Elizabeth Owens,52,Female,Jaipur,Phone,1,27465,2,26915.7,Credit Card,Regular,2024-04-20,5
+CUST00876,Robert Allen,51,Female,Chennai,Phone,2,2043,3,3963.42,Net Banking,VIP,2025-01-22,5
+CUST00877,Pamela Hughes,46,Female,Bangalore,Speaker,3,16956,22,39677.04,UPI,Premium,2024-05-19,4
+CUST00878,Danny Lopez,47,Female,Chennai,Camera,5,78855,9,358790.25,Cash,VIP,2024-08-06,2
+CUST00879,Christopher Wilson,33,Female,Chennai,Speaker,1,39284,15,33391.4,UPI,VIP,2024-07-22,4
+CUST00880,Randall Mitchell,48,Male,Bangalore,Printer,1,75848,23,58402.96,Net Banking,VIP,2024-07-31,4
+CUST00881,Lauren Underwood,56,Male,Jaipur,Camera,2,68983,23,106233.82,Net Banking,Premium,2024-01-24,3
+CUST00882,Christopher Huff,22,Male,Hyderabad,Smartwatch,5,59624,7,277251.6,Credit Card,Premium,2025-01-22,5
+CUST00883,Jennifer Garcia,46,Female,Jaipur,Smartwatch,4,23796,5,90424.8,Debit Card,VIP,2024-01-12,4
+CUST00884,Jillian Sutton,55,Female,Delhi,Phone,1,24182,8,22247.44,Credit Card,VIP,2025-01-24,5
+CUST00885,Alexis Carson,60,Male,Mumbai,Camera,3,76852,14,198278.16,Debit Card,VIP,2024-04-12,4
+CUST00886,Jacqueline Hensley,39,Male,Mumbai,Printer,3,31070,9,84821.1,Debit Card,Premium,2024-05-16,3
+CUST00887,Lindsey Young,56,Male,Delhi,Tablet,2,36766,30,51472.4,Credit Card,Regular,2024-02-26,4
+CUST00888,Amanda Dickson,59,Female,Pune,Laptop,4,61547,17,204336.04,Net Banking,Regular,2025-04-14,1
+CUST00889,Beverly Scott,34,Male,Delhi,Headphones,1,59150,8,54418.0,UPI,VIP,2025-05-02,1
+CUST00890,Brandon Pierce,59,Female,Kolkata,Laptop,1,14757,4,14166.72,Net Banking,Regular,2024-02-24,1
+CUST00891,Steven Richards,60,Female,Bangalore,Laptop,4,17567,16,59025.12,UPI,Regular,2025-05-01,5
+CUST00892,Jennifer Mueller,18,Female,Kolkata,Printer,4,5184,10,18662.4,Credit Card,Premium,2024-10-05,2
+CUST00893,Andrew Gregory,57,Male,Mumbai,Headphones,4,15810,26,46797.6,UPI,Premium,2024-03-27,5
+CUST00894,Lisa Dunn,58,Male,Jaipur,Laptop,5,74136,25,278010.0,Cash,VIP,2024-07-09,1
+CUST00895,Lori Bentley,42,Male,Jaipur,Smartwatch,1,2473,11,2200.9700000000003,Debit Card,Regular,2024-08-19,1
+CUST00896,Jacob Wilson,50,Female,Chennai,Headphones,3,72517,28,156636.72,UPI,Premium,2025-01-30,1
+CUST00897,Ashley Smith,29,Male,Bangalore,Printer,4,18851,4,72387.84,Net Banking,VIP,2025-01-18,3
+CUST00898,Richard Patton,28,Male,Mumbai,Smartwatch,3,66172,26,146901.84,UPI,VIP,2024-11-13,1
+CUST00899,Loretta Simmons,21,Female,Pune,Headphones,5,53235,1,263513.25,Debit Card,Regular,2024-03-03,3
+CUST00900,Victoria Anderson,22,Male,Pune,Phone,3,62515,2,183794.1,Cash,VIP,2024-10-14,1
+CUST00901,Cynthia Cortez,25,Male,Chennai,Smartwatch,5,69668,13,303055.8,Debit Card,Regular,2024-12-07,3
+CUST00902,Luis Craig,59,Female,Hyderabad,Speaker,1,3898,4,3742.08,Credit Card,VIP,2024-01-02,2
+CUST00903,Kathy Cruz,45,Male,Hyderabad,Camera,2,33455,10,60219.0,Credit Card,Premium,2024-08-16,2
+CUST00904,Melissa Heath,51,Female,Kolkata,Laptop,1,49044,10,44139.6,Credit Card,Premium,2024-09-02,4
+CUST00905,John Schultz,38,Male,Hyderabad,Tablet,2,16171,0,32342.0,Debit Card,VIP,2024-03-13,3
+CUST00906,Terry Mitchell,52,Female,Mumbai,Headphones,5,47376,22,184766.4,Cash,Regular,2024-06-11,5
+CUST00907,Hector Mendez,47,Female,Jaipur,Phone,4,11586,8,42636.48,Cash,VIP,2024-03-27,2
+CUST00908,Gavin Browning,59,Female,Jaipur,Smartwatch,4,46107,28,132788.16,UPI,Regular,2024-10-30,5
+CUST00909,Eric Dean,44,Male,Delhi,Camera,4,8342,16,28029.12,Net Banking,Premium,2025-03-06,3
+CUST00910,Catherine Thomas,53,Male,Kolkata,Smartwatch,3,10088,1,29961.36,Net Banking,Regular,2024-05-18,4
+CUST00911,James Wright,25,Male,Chennai,Tablet,2,1293,20,2068.8,Credit Card,VIP,2024-04-28,4
+CUST00912,Kevin Mason,29,Female,Chennai,Camera,5,27547,15,117074.75,Credit Card,Premium,2024-09-30,1
+CUST00913,Andrew Boyd DDS,50,Female,Jaipur,Camera,3,22884,1,67965.48,Debit Card,Premium,2024-10-26,2
+CUST00914,Douglas Williams,50,Female,Mumbai,Phone,2,60894,15,103519.8,Cash,VIP,2024-05-25,5
+CUST00915,Christine Pace,26,Female,Delhi,Laptop,4,74603,26,220824.88,Net Banking,Premium,2024-12-18,3
+CUST00916,Danielle Holloway,28,Female,Hyderabad,Tablet,2,32977,19,53422.74,Debit Card,Regular,2024-08-24,1
+CUST00917,Becky Fowler,44,Male,Bangalore,Smartwatch,1,26228,20,20982.4,Net Banking,Regular,2025-01-04,1
+CUST00918,Megan Campbell,38,Male,Kolkata,Headphones,1,15910,16,13364.4,Net Banking,Regular,2025-01-04,1
+CUST00919,Gregory Murray,23,Female,Mumbai,Laptop,1,22963,20,18370.4,Debit Card,VIP,2024-05-12,1
+CUST00920,Sean Nelson,23,Female,Delhi,Phone,5,12748,9,58003.4,Cash,VIP,2025-01-30,4
+CUST00921,Kaitlyn Montoya,59,Female,Mumbai,Camera,2,17217,17,28580.22,Cash,Premium,2024-05-24,3
+CUST00922,Christine Mcdonald,25,Male,Bangalore,Tablet,4,60947,20,195030.4,Credit Card,Regular,2024-05-30,1
+CUST00923,Carla Pittman,45,Female,Chennai,Printer,3,18348,1,54493.56,Credit Card,VIP,2024-11-04,3
+CUST00924,Janet Allen,34,Male,Bangalore,Headphones,3,74823,12,197532.72,Cash,Premium,2024-03-21,4
+CUST00925,Maria Long,47,Male,Chennai,Printer,5,62227,7,289355.55,UPI,Premium,2024-01-03,4
+CUST00926,John Brock,37,Female,Pune,Headphones,2,63069,25,94603.5,Net Banking,VIP,2024-05-17,4
+CUST00927,Cesar Vargas,42,Female,Delhi,Headphones,5,40186,25,150697.5,Cash,VIP,2024-07-10,2
+CUST00928,Amanda Patterson,60,Female,Hyderabad,Laptop,5,23905,16,100401.0,UPI,Regular,2024-04-03,3
+CUST00929,Michelle Hernandez,44,Female,Kolkata,Speaker,5,65614,9,298543.7,Credit Card,Premium,2025-05-04,2
+CUST00930,James Jones,37,Male,Mumbai,Printer,4,61046,28,175812.47999999998,UPI,Regular,2024-10-14,4
+CUST00931,Nicholas Owens,46,Female,Pune,Laptop,5,11459,28,41252.4,Net Banking,VIP,2025-05-14,1
+CUST00932,Jennifer Pierce,19,Female,Chennai,Camera,4,28009,11,99712.04000000001,Credit Card,VIP,2024-03-13,5
+CUST00933,Deborah Smith,46,Male,Kolkata,Laptop,3,39873,9,108853.29000000001,Net Banking,VIP,2024-05-08,3
+CUST00934,Heather Brown DVM,34,Male,Kolkata,Phone,4,33576,9,122216.64,Credit Card,Premium,2024-11-25,2
+CUST00935,Candace Mclean,59,Female,Delhi,Tablet,2,49111,6,92328.68,Net Banking,Regular,2024-08-08,5
+CUST00936,Matthew Cunningham,49,Female,Jaipur,Printer,3,59882,3,174256.62,UPI,VIP,2024-08-25,2
+CUST00937,Mark Webb,49,Female,Bangalore,Printer,4,16748,14,57613.12,Net Banking,Regular,2025-05-12,1
+CUST00938,Hannah Thompson,50,Female,Mumbai,Headphones,2,36519,7,67925.34,Debit Card,Premium,2024-10-24,3
+CUST00939,Julie Ramos,55,Male,Jaipur,Printer,1,54159,1,53617.41,Credit Card,Premium,2024-04-27,3
+CUST00940,Patrick Montgomery,50,Female,Delhi,Laptop,1,43841,6,41210.54,Credit Card,VIP,2024-12-08,3
+CUST00941,Lauren Morris,23,Male,Mumbai,Printer,4,4841,21,15297.56,Credit Card,Regular,2025-01-18,5
+CUST00942,Kathy Lee,35,Male,Jaipur,Tablet,2,50626,10,91126.8,Debit Card,Premium,2024-12-21,1
+CUST00943,John Morris,48,Male,Bangalore,Camera,3,4295,21,10179.15,Credit Card,Premium,2024-08-20,2
+CUST00944,Sarah Flores,34,Male,Pune,Printer,1,9611,24,7304.360000000001,Net Banking,VIP,2024-05-14,3
+CUST00945,Cynthia Klein,40,Male,Jaipur,Speaker,4,2604,8,9582.72,Debit Card,VIP,2024-06-12,3
+CUST00946,William Ramos,45,Male,Pune,Laptop,3,41453,26,92025.66,Debit Card,VIP,2024-08-13,2
+CUST00947,William Wright,50,Female,Delhi,Phone,3,11055,19,26863.65,Cash,Regular,2025-02-05,2
+CUST00948,Kristin Stout,26,Female,Kolkata,Camera,2,35661,27,52065.06,Net Banking,Regular,2024-07-24,1
+CUST00949,Brittany Rodriguez,18,Female,Kolkata,Smartwatch,3,54489,15,138946.95,Debit Card,VIP,2024-02-14,2
+CUST00950,Nathan Porter,33,Male,Jaipur,Printer,4,3768,25,11304.0,Credit Card,Premium,2024-08-22,5
+CUST00951,Sally King,56,Male,Bangalore,Laptop,1,25245,2,24740.1,Net Banking,VIP,2024-08-28,2
+CUST00952,Michael Hall,35,Male,Bangalore,Tablet,3,66487,19,161563.41,Debit Card,Premium,2025-05-15,1
+CUST00953,Julia Stevenson,51,Female,Chennai,Smartwatch,4,25895,26,76649.2,Credit Card,VIP,2024-11-03,2
+CUST00954,William Bailey,44,Male,Mumbai,Smartwatch,1,35616,21,28136.64,Net Banking,VIP,2024-07-31,3
+CUST00955,Robert Rodriguez,46,Female,Mumbai,Smartwatch,5,62647,13,272514.45,Credit Card,Premium,2024-01-06,4
+CUST00956,Tammy Collins,39,Female,Mumbai,Tablet,1,39235,22,30603.3,Net Banking,VIP,2025-02-04,2
+CUST00957,Yolanda Thomas,57,Female,Mumbai,Smartwatch,1,51260,5,48697.0,Debit Card,Premium,2024-01-29,3
+CUST00958,Jessica Vega,42,Male,Mumbai,Speaker,5,24497,13,106561.95,UPI,Premium,2025-01-02,2
+CUST00959,Steven Diaz,33,Male,Bangalore,Laptop,2,73258,23,112817.32,UPI,Regular,2024-04-01,1
+CUST00960,Robert Shields,45,Female,Delhi,Camera,2,57598,16,96764.64,Net Banking,Premium,2024-11-20,1
+CUST00961,Alyssa Cook,60,Female,Hyderabad,Phone,4,57220,2,224302.4,UPI,VIP,2024-06-24,5
+CUST00962,Meghan Bailey,31,Male,Delhi,Printer,2,6527,4,12531.84,Cash,Premium,2024-02-29,4
+CUST00963,Kimberly Graham,52,Female,Kolkata,Smartwatch,4,55841,19,180924.84,Debit Card,Regular,2024-04-05,5
+CUST00964,Erin Foley,52,Female,Pune,Phone,2,69749,16,117178.32,UPI,Premium,2024-02-14,4
+CUST00965,Emily Cooke,53,Male,Mumbai,Printer,3,52955,6,149333.1,Credit Card,Regular,2024-06-14,1
+CUST00966,Preston Guerrero,20,Male,Hyderabad,Printer,3,70719,14,182455.02,Net Banking,VIP,2024-07-03,4
+CUST00967,Jason Kent,27,Male,Delhi,Phone,5,63606,4,305308.8,Net Banking,VIP,2024-02-02,3
+CUST00968,Karen Collins,21,Female,Hyderabad,Headphones,5,68805,19,278660.25,Cash,Premium,2024-04-17,2
+CUST00969,Jonathon Oneal,55,Male,Pune,Printer,1,28715,1,28427.85,Credit Card,Premium,2025-01-22,1
+CUST00970,Erika Kelly,42,Male,Delhi,Camera,2,53864,8,99109.76,UPI,Regular,2024-06-11,1
+CUST00971,Maria Garcia,53,Male,Jaipur,Laptop,2,20998,15,35696.6,Debit Card,Regular,2024-02-07,5
+CUST00972,Timothy Sanchez,20,Male,Delhi,Headphones,4,78220,20,250304.0,Debit Card,VIP,2024-02-09,2
+CUST00973,John Henson,27,Male,Jaipur,Smartwatch,4,67475,26,199726.0,Credit Card,VIP,2024-05-21,3
+CUST00974,Gina Yates,18,Male,Pune,Laptop,2,63410,14,109065.2,Debit Card,Regular,2025-01-25,3
+CUST00975,Joe Fitzgerald,40,Male,Jaipur,Camera,5,61461,3,298085.85,Net Banking,VIP,2024-09-30,2
+CUST00976,Katherine Moore,36,Female,Kolkata,Phone,3,13621,1,40454.37,Credit Card,Premium,2024-08-05,2
+CUST00977,Kelly Evans,58,Male,Kolkata,Camera,4,22158,26,65587.68,Net Banking,VIP,2024-12-16,1
+CUST00978,Danny Jones DDS,47,Female,Bangalore,Laptop,5,68997,13,300136.95,Cash,Regular,2024-10-26,3
+CUST00979,Stuart Olson,39,Male,Chennai,Printer,2,16341,29,23204.22,Cash,VIP,2025-03-06,5
+CUST00980,Richard Lyons,42,Male,Mumbai,Laptop,2,56737,21,89644.45999999999,Net Banking,Regular,2024-08-27,3
+CUST00981,Maria Velazquez,43,Male,Mumbai,Headphones,1,79160,20,63328.0,UPI,VIP,2025-03-18,2
+CUST00982,Derrick Thornton,52,Male,Chennai,Smartwatch,2,68648,8,126312.32,Cash,Regular,2025-02-13,1
+CUST00983,Martin Berg,36,Male,Bangalore,Headphones,4,39053,27,114034.76000000001,Credit Card,VIP,2024-02-12,2
+CUST00984,Michael Pearson,49,Female,Kolkata,Laptop,1,63716,21,50335.64,Debit Card,Premium,2025-04-25,3
+CUST00985,James Cooper,59,Female,Jaipur,Tablet,2,34058,3,66072.52,Net Banking,Regular,2024-08-07,3
+CUST00986,Vickie Becker,19,Female,Delhi,Laptop,1,66270,22,51690.6,UPI,VIP,2024-04-20,2
+CUST00987,Jason Fernandez,52,Female,Kolkata,Phone,2,61357,28,88354.08,Debit Card,Premium,2024-06-20,3
+CUST00988,Jonathan Simpson,38,Male,Chennai,Smartwatch,5,77483,19,313806.15,Cash,Premium,2025-01-30,1
+CUST00989,Scott Miller,41,Male,Mumbai,Camera,4,30309,8,111537.12,UPI,Regular,2024-01-16,1
+CUST00990,Alex Melton,56,Male,Pune,Camera,4,20979,27,61258.68,Cash,Regular,2024-11-11,2
+CUST00991,Judy Harper,24,Female,Mumbai,Phone,2,60764,4,116666.88,Debit Card,Regular,2024-03-05,2
+CUST00992,Tiffany Dawson,28,Female,Delhi,Printer,5,39671,7,184470.15,Credit Card,Premium,2025-05-12,5
+CUST00993,Christopher Adkins,28,Female,Pune,Smartwatch,4,26471,27,77295.32,Debit Card,VIP,2025-01-05,1
+CUST00994,William Garcia,27,Female,Delhi,Laptop,4,21173,12,74528.95999999999,Debit Card,Regular,2025-03-02,2
+CUST00995,Veronica Jones,54,Male,Pune,Smartwatch,4,56739,30,158869.2,Cash,Regular,2025-05-15,1
+CUST00996,Michael Henry,19,Male,Chennai,Printer,1,69299,17,57518.17,UPI,Regular,2025-02-22,2
+CUST00997,Brent Hill,53,Male,Pune,Headphones,3,34686,18,85327.56,Debit Card,VIP,2024-04-20,3
+CUST00998,Debra Jones,18,Female,Pune,Speaker,3,65332,4,188156.16,UPI,Premium,2024-01-03,4
+CUST00999,Stephen Hamilton,23,Male,Kolkata,Printer,4,17484,29,49654.56,Net Banking,Premium,2025-05-02,5
+CUST01000,Gregory Miller,18,Male,Mumbai,Headphones,5,77642,11,345506.9,Debit Card,VIP,2024-06-03,5
+CUST01001,Randy Coleman,25,Male,Bangalore,Phone,1,75347,2,73840.06,UPI,VIP,2024-03-24,4
+CUST01002,Jeffrey Navarro,29,Male,Hyderabad,Speaker,3,38145,5,108713.25,Debit Card,Regular,2024-03-06,4
+CUST01003,Dr. Douglas Powell,56,Female,Bangalore,Laptop,5,74062,17,307357.3,Net Banking,VIP,2024-05-17,2
+CUST01004,Madeline Jackson,19,Female,Kolkata,Laptop,5,6653,8,30603.8,Net Banking,VIP,2024-04-19,3
+CUST01005,Diane Anderson,49,Female,Delhi,Phone,2,64719,6,121671.72,UPI,VIP,2024-06-26,3
+CUST01006,Ashley Cooper,18,Male,Delhi,Printer,3,38730,8,106894.8,Net Banking,Regular,2024-10-16,2
+CUST01007,Jacob Holmes,18,Male,Mumbai,Smartwatch,1,67922,5,64525.9,Debit Card,VIP,2024-11-18,3
+CUST01008,Brandi Smith,23,Male,Pune,Phone,2,39422,30,55190.8,Credit Card,Regular,2025-02-13,2
+CUST01009,Lisa Huff,44,Male,Jaipur,Speaker,3,75047,3,218386.77,Credit Card,Regular,2025-02-27,4
+CUST01010,Frances Castillo,27,Male,Jaipur,Camera,3,3569,4,10278.72,Net Banking,VIP,2025-05-08,4
+CUST01011,Darrell Perez,50,Male,Hyderabad,Headphones,1,46786,4,44914.56,Cash,Premium,2024-01-29,2
+CUST01012,Tiffany Walker,57,Male,Delhi,Laptop,3,14658,26,32540.760000000002,Credit Card,VIP,2024-10-12,2
+CUST01013,William Rice,52,Female,Jaipur,Printer,4,62720,22,195686.4,UPI,Regular,2024-08-03,2
+CUST01014,Lance Dudley,26,Female,Kolkata,Headphones,2,53186,24,80842.72,UPI,VIP,2024-04-12,3
+CUST01015,Jennifer Bernard,48,Female,Mumbai,Phone,3,56226,4,161930.88,Credit Card,Regular,2024-08-11,4
+CUST01016,Angela Lopez,26,Male,Bangalore,Speaker,2,54052,15,91888.4,Net Banking,Regular,2024-03-06,1
+CUST01017,Lawrence Morgan,46,Male,Bangalore,Laptop,3,53557,9,146210.61,Cash,Premium,2024-06-14,1
+CUST01018,Maria Barnett,47,Female,Mumbai,Headphones,3,63383,15,161626.65,Debit Card,VIP,2024-12-24,1
+CUST01019,George Green,48,Female,Mumbai,Phone,3,42663,5,121589.55,Credit Card,Premium,2024-08-14,3
+CUST01020,Catherine Hall,23,Female,Delhi,Printer,4,33861,26,100228.56,Cash,VIP,2024-11-30,2
+CUST01021,Dr. Christopher Wade,39,Female,Hyderabad,Phone,4,21174,11,75379.44,Credit Card,Regular,2025-03-31,1
+CUST01022,Michelle Gonzalez,28,Female,Bangalore,Printer,1,58116,27,42424.68,Cash,Regular,2025-02-22,4
+CUST01023,Robert Hart,35,Male,Pune,Laptop,1,18090,12,15919.2,Net Banking,Regular,2025-05-06,5
+CUST01024,Regina Rose,20,Female,Chennai,Tablet,1,40542,8,37298.64,Cash,Premium,2024-10-18,2
+CUST01025,Krystal Velez,59,Female,Pune,Laptop,4,11804,22,36828.479999999996,Net Banking,VIP,2024-01-13,3
+CUST01026,Christopher Harris,48,Male,Bangalore,Tablet,5,23124,5,109839.0,UPI,Regular,2025-03-26,4
+CUST01027,Kimberly Flores,25,Male,Chennai,Headphones,2,11058,13,19240.92,Net Banking,Regular,2024-03-02,3
+CUST01028,Heather Mccann,57,Female,Kolkata,Laptop,4,13992,19,45334.08,Cash,VIP,2024-01-24,2
+CUST01029,Michael Gutierrez,25,Male,Pune,Phone,5,46646,5,221568.5,Credit Card,Regular,2024-02-21,5
+CUST01030,Paul Jimenez,31,Male,Delhi,Phone,3,28399,25,63897.75,Net Banking,Premium,2024-02-16,1
+CUST01031,Tracy Hayden,33,Male,Hyderabad,Tablet,1,15790,24,12000.4,UPI,VIP,2024-01-15,5
+CUST01032,Mary Davidson,20,Female,Chennai,Laptop,1,17227,11,15332.03,UPI,Regular,2024-02-28,1
+CUST01033,Jesus Campbell,44,Female,Kolkata,Laptop,2,63073,30,88302.2,Debit Card,VIP,2024-02-14,4
+CUST01034,Katherine Gordon,42,Male,Kolkata,Headphones,1,9403,3,9120.91,Cash,Regular,2024-04-30,2
+CUST01035,Monica Rodriguez,56,Male,Kolkata,Speaker,5,33352,26,123402.4,Cash,Regular,2024-08-25,3
+CUST01036,Donna Glover,24,Male,Kolkata,Printer,3,77404,10,208990.8,UPI,VIP,2024-08-23,2
+CUST01037,Tom Robinson,51,Female,Kolkata,Camera,4,74495,13,259242.6,Net Banking,Premium,2024-08-08,1
+CUST01038,Randy Burke II,38,Male,Delhi,Smartwatch,2,58070,5,110333.0,Net Banking,VIP,2025-01-12,1
+CUST01039,Crystal Vazquez,37,Male,Hyderabad,Printer,3,63604,17,158373.96,UPI,VIP,2024-03-29,3
+CUST01040,Michele Wright,45,Male,Pune,Speaker,1,77714,5,73828.3,UPI,VIP,2024-12-06,3
+CUST01041,Kelly Kramer,40,Male,Hyderabad,Speaker,4,42197,1,167100.12,Net Banking,VIP,2024-03-11,3
+CUST01042,William Compton,57,Female,Pune,Laptop,2,5539,14,9527.08,Credit Card,Premium,2024-07-05,1
+CUST01043,Kristen Daniel,31,Female,Kolkata,Phone,4,66789,1,264484.44,Net Banking,Premium,2024-02-18,4
+CUST01044,George Bowen,26,Female,Kolkata,Tablet,5,67644,20,270576.0,Net Banking,Regular,2025-05-04,3
+CUST01045,Mary Phillips,46,Male,Mumbai,Phone,1,45329,25,33996.75,Debit Card,VIP,2024-05-28,4
+CUST01046,Michael Jones,43,Male,Delhi,Tablet,5,71792,20,287168.0,Net Banking,Premium,2024-12-11,1
+CUST01047,Deborah Hall,56,Male,Kolkata,Headphones,3,49102,19,119317.86,UPI,Premium,2024-11-21,4
+CUST01048,John Mckinney,50,Female,Delhi,Tablet,4,74770,16,251227.2,Cash,VIP,2024-12-19,5
+CUST01049,Brett Burnett,59,Male,Delhi,Camera,3,9021,23,20838.510000000002,UPI,Regular,2024-12-26,4
+CUST01050,Shawn Smith,58,Female,Mumbai,Smartwatch,1,18589,13,16172.43,Debit Card,Premium,2024-07-10,5
+CUST01051,Mrs. Cheryl Cruz,28,Female,Mumbai,Phone,3,60875,25,136968.75,Credit Card,VIP,2025-04-01,4
+CUST01052,John Simon,30,Female,Kolkata,Smartwatch,1,34747,13,30229.89,Cash,Regular,2024-07-15,4
+CUST01053,Eugene Leonard,35,Female,Hyderabad,Laptop,5,29434,9,133924.7,Debit Card,VIP,2024-11-21,5
+CUST01054,Patrick Cantrell,41,Female,Delhi,Smartwatch,4,45626,11,162428.56,Credit Card,Premium,2024-01-06,1
+CUST01055,Angela Cisneros,56,Male,Bangalore,Laptop,4,57332,26,169702.72,Debit Card,Regular,2025-04-04,2
+CUST01056,Julie Velazquez,27,Female,Bangalore,Speaker,1,79763,30,55834.1,Credit Card,Premium,2024-07-04,3
+CUST01057,Brenda Green,53,Female,Mumbai,Tablet,1,3790,21,2994.1,Cash,Regular,2024-05-16,4
+CUST01058,Eric Chang,33,Male,Mumbai,Tablet,4,30531,2,119681.52,UPI,VIP,2024-05-06,3
+CUST01059,Melissa Moore,54,Male,Jaipur,Tablet,3,38275,29,81525.75,Net Banking,Premium,2024-11-26,3
+CUST01060,Lauren Snyder,46,Female,Mumbai,Camera,2,72813,6,136888.44,Net Banking,Premium,2024-09-09,4
+CUST01061,Melinda Garrett,20,Male,Mumbai,Printer,3,77872,22,182220.48,Net Banking,VIP,2024-06-26,1
+CUST01062,Desiree Roberts,36,Male,Bangalore,Headphones,1,6699,7,6230.07,Cash,VIP,2025-02-07,4
+CUST01063,Lori Malone,25,Male,Mumbai,Camera,3,28584,18,70316.64,Net Banking,Regular,2025-01-22,5
+CUST01064,Rachael Shaw,59,Male,Kolkata,Phone,4,16508,14,56787.520000000004,UPI,VIP,2024-07-06,1
+CUST01065,Allen Potter,26,Female,Kolkata,Headphones,4,49303,16,165658.08000000002,Debit Card,Regular,2024-05-08,5
+CUST01066,Heidi Lowery,25,Female,Jaipur,Phone,1,1924,12,1693.12,Debit Card,Regular,2024-01-31,3
+CUST01067,Leslie Miller,23,Female,Bangalore,Headphones,4,21671,29,61545.64,Cash,Regular,2024-07-07,5
+CUST01068,Deborah Jefferson,59,Female,Chennai,Speaker,1,76706,9,69802.46,UPI,Premium,2024-07-02,1
+CUST01069,Lee Morgan,24,Male,Bangalore,Smartwatch,5,44806,15,190425.5,Cash,VIP,2024-01-15,1
+CUST01070,Cindy Sandoval,31,Female,Hyderabad,Headphones,1,78637,16,66055.08,Credit Card,Regular,2024-03-07,1
+CUST01071,James Browning,53,Male,Hyderabad,Camera,5,6087,29,21608.85,UPI,VIP,2025-01-08,1
+CUST01072,Joseph Smith,25,Male,Jaipur,Phone,3,35437,12,93553.68,UPI,Regular,2025-03-11,5
+CUST01073,Samuel Snyder,58,Male,Kolkata,Camera,1,42956,17,35653.479999999996,Cash,Regular,2024-11-21,2
+CUST01074,Evelyn Dixon,43,Male,Chennai,Phone,1,38871,14,33429.06,Cash,Regular,2025-03-14,3
+CUST01075,Brenda Allen,34,Female,Pune,Laptop,4,41949,3,162762.12,Cash,VIP,2024-11-23,4
+CUST01076,Alexandra Nelson,21,Female,Pune,Smartwatch,3,45005,8,124213.8,Credit Card,VIP,2025-04-04,4
+CUST01077,Jerry Hobbs,53,Male,Mumbai,Phone,4,37389,13,130113.72,UPI,Regular,2024-05-22,2
+CUST01078,Eddie Christian,53,Male,Delhi,Smartwatch,1,10813,28,7785.360000000001,UPI,Regular,2024-04-04,5
+CUST01079,Pamela Smith,46,Male,Delhi,Headphones,5,32631,10,146839.5,Credit Card,Regular,2024-06-21,4
+CUST01080,Dennis Cummings,59,Female,Delhi,Phone,2,58869,16,98899.92,Net Banking,Regular,2025-04-14,2
+CUST01081,Kevin Smith,41,Female,Mumbai,Laptop,1,58601,15,49810.85,Net Banking,VIP,2024-12-10,2
+CUST01082,John Davis,36,Female,Kolkata,Smartwatch,3,8139,26,18068.58,Debit Card,Premium,2024-10-19,5
+CUST01083,Mr. Thomas Jordan,36,Male,Bangalore,Smartwatch,1,79060,9,71944.6,UPI,Premium,2025-02-09,2
+CUST01084,James Roberson,59,Female,Mumbai,Phone,3,25547,7,71276.13,Debit Card,Premium,2025-04-12,2
+CUST01085,Jeffrey Ashley,24,Female,Mumbai,Smartwatch,1,22088,18,18112.16,Credit Card,Regular,2025-04-03,1
+CUST01086,Michael Stone DDS,46,Female,Chennai,Tablet,4,75611,0,302444.0,Net Banking,VIP,2024-03-03,2
+CUST01087,Adam Barnes,32,Female,Chennai,Headphones,2,57357,2,112419.72,Credit Card,Regular,2024-06-27,2
+CUST01088,Kathryn Perry,33,Male,Mumbai,Phone,2,30135,6,56653.8,Credit Card,Premium,2024-11-09,5
+CUST01089,Ashley Rubio,51,Male,Hyderabad,Speaker,5,37072,6,174238.4,UPI,VIP,2024-09-25,4
+CUST01090,Sarah Melendez,28,Male,Bangalore,Phone,1,52988,29,37621.479999999996,UPI,Premium,2024-06-14,1
+CUST01091,Michael Taylor,49,Male,Kolkata,Speaker,2,7018,26,10386.64,Credit Card,Premium,2024-11-11,4
+CUST01092,Robert Benjamin,56,Female,Chennai,Smartwatch,4,74669,4,286728.96,Credit Card,VIP,2024-10-07,3
+CUST01093,Edwin Price,56,Male,Chennai,Camera,5,9063,6,42596.1,Net Banking,Regular,2024-08-13,3
+CUST01094,Alexandra Robertson,40,Male,Hyderabad,Headphones,2,4295,0,8590.0,UPI,VIP,2025-03-07,5
+CUST01095,Joshua Walton,58,Female,Jaipur,Camera,3,41496,10,112039.2,Net Banking,Regular,2024-03-06,2
+CUST01096,Maria Mcdaniel,48,Female,Jaipur,Laptop,4,77973,13,271346.04,Credit Card,Regular,2025-02-15,5
+CUST01097,Vincent Howard,29,Male,Mumbai,Speaker,5,23597,10,106186.5,Cash,Regular,2024-03-05,1
+CUST01098,Rebecca Martinez,20,Female,Bangalore,Headphones,1,59823,16,50251.32,Cash,VIP,2024-08-09,3
+CUST01099,Seth Santos,31,Male,Mumbai,Headphones,2,67064,20,107302.4,Cash,Regular,2024-11-22,2
+CUST01100,Robin Ross,48,Female,Hyderabad,Smartwatch,3,45566,16,114826.32,Credit Card,Premium,2025-04-28,2
+CUST01101,Nathan Mccarty,34,Female,Mumbai,Camera,5,72392,29,256991.6,Net Banking,VIP,2024-09-17,1
+CUST01102,David Green,60,Female,Kolkata,Camera,1,51231,5,48669.45,Credit Card,VIP,2025-03-17,2
+CUST01103,Anne Gutierrez DDS,59,Female,Pune,Laptop,5,59435,0,297175.0,Debit Card,VIP,2025-03-24,5
+CUST01104,Frank Jones,20,Male,Delhi,Laptop,2,25867,3,50181.98,Debit Card,Premium,2024-10-05,4
+CUST01105,Tyrone Lara,45,Male,Hyderabad,Camera,1,19682,11,17516.98,Net Banking,Premium,2024-10-22,4
+CUST01106,Frank Stewart,56,Female,Kolkata,Tablet,2,37237,25,55855.5,Debit Card,Regular,2025-02-15,3
+CUST01107,Danielle Miller,49,Female,Kolkata,Laptop,2,43380,25,65070.0,Cash,VIP,2025-05-04,3
+CUST01108,Cindy Cortez,49,Female,Jaipur,Tablet,3,16722,11,44647.74,Cash,Regular,2024-07-14,5
+CUST01109,Kelly Garcia,39,Male,Hyderabad,Tablet,1,29179,14,25093.94,Debit Card,Premium,2024-11-19,2
+CUST01110,Lisa Wolf,27,Male,Bangalore,Laptop,1,73157,29,51941.47,Net Banking,Regular,2024-08-04,1
+CUST01111,Michael Patel,50,Female,Delhi,Tablet,4,65293,15,221996.2,Net Banking,VIP,2024-09-26,5
+CUST01112,Steven Ramirez,38,Male,Hyderabad,Smartwatch,4,8844,11,31484.64,Net Banking,Premium,2024-01-14,1
+CUST01113,Brianna West,53,Female,Delhi,Speaker,4,24151,28,69554.88,Net Banking,Premium,2024-04-17,3
+CUST01114,Mariah Stone,21,Female,Jaipur,Speaker,1,15765,14,13557.9,Credit Card,Premium,2025-04-21,3
+CUST01115,Todd Bailey,21,Female,Chennai,Tablet,5,3771,27,13764.15,UPI,Regular,2024-06-29,1
+CUST01116,Joseph Shaw,35,Male,Delhi,Tablet,1,2357,28,1697.04,Debit Card,VIP,2024-01-11,4
+CUST01117,Pamela Hicks,41,Female,Delhi,Camera,3,73748,15,188057.4,Cash,VIP,2024-11-30,1
+CUST01118,Melissa Byrd,58,Male,Delhi,Smartwatch,2,47833,20,76532.8,Cash,Regular,2024-05-27,2
+CUST01119,Jonathan Morrison,26,Female,Pune,Phone,4,19174,20,61356.8,Debit Card,Premium,2024-02-06,5
+CUST01120,Kari Bridges,23,Male,Kolkata,Laptop,3,78957,25,177653.25,Net Banking,VIP,2024-10-31,1
+CUST01121,Lydia Mitchell,22,Female,Mumbai,Phone,3,39732,26,88205.04000000001,Credit Card,Regular,2025-01-28,2
+CUST01122,Laura Mitchell,58,Male,Bangalore,Tablet,4,32426,5,123218.8,UPI,Premium,2024-07-27,1
+CUST01123,Colin Payne,42,Female,Mumbai,Camera,5,30088,16,126369.6,Cash,Regular,2025-01-21,5
+CUST01124,Shannon Conway,57,Female,Pune,Tablet,4,68190,26,201842.4,UPI,Premium,2024-10-09,4
+CUST01125,John Byrd,20,Female,Hyderabad,Camera,3,52378,27,114707.82,Debit Card,VIP,2025-04-27,3
+CUST01126,Lori Randall,32,Male,Chennai,Phone,1,39565,14,34025.9,Credit Card,VIP,2025-04-23,5
+CUST01127,Paula Hall,28,Female,Mumbai,Printer,2,58759,13,102240.66,Debit Card,Regular,2024-12-13,5
+CUST01128,Brittany Harding,47,Female,Mumbai,Smartwatch,4,77749,14,267456.56,Net Banking,Regular,2024-07-27,1
+CUST01129,Danielle Davis,43,Female,Mumbai,Camera,1,69383,11,61750.87,Credit Card,Regular,2024-03-07,1
+CUST01130,Charles Dominguez,22,Female,Chennai,Smartwatch,2,17421,1,34493.58,Net Banking,VIP,2024-05-20,5
+CUST01131,Robert Thomas,24,Female,Kolkata,Tablet,3,60469,21,143311.53,Credit Card,VIP,2024-01-04,3
+CUST01132,Anna Gomez,37,Male,Kolkata,Headphones,4,41476,15,141018.4,Credit Card,VIP,2025-02-07,3
+CUST01133,David Ramirez,36,Female,Mumbai,Speaker,4,19763,5,75099.4,UPI,Premium,2024-12-15,4
+CUST01134,James Johnson,44,Male,Jaipur,Phone,1,22337,21,17646.23,UPI,Premium,2024-04-25,3
+CUST01135,Robert Brown,39,Female,Delhi,Printer,2,17746,5,33717.4,Net Banking,Premium,2025-04-18,2
+CUST01136,Jessica Young,32,Female,Mumbai,Tablet,2,56854,5,108022.6,Net Banking,VIP,2024-01-24,5
+CUST01137,Candace Rodriguez,39,Female,Kolkata,Tablet,2,50064,17,83106.24,Cash,VIP,2025-04-02,3
+CUST01138,Matthew Hughes,37,Male,Chennai,Smartwatch,5,51627,25,193601.25,UPI,Regular,2025-01-15,1
+CUST01139,Samantha Stevens,38,Female,Mumbai,Camera,2,27527,24,41841.04,Credit Card,Regular,2025-02-16,5
+CUST01140,Robert Turner,30,Male,Hyderabad,Phone,1,32928,25,24696.0,Net Banking,Premium,2024-01-15,3
+CUST01141,Christopher Wheeler,43,Female,Hyderabad,Headphones,4,25168,0,100672.0,Net Banking,Premium,2024-11-18,4
+CUST01142,David Smith,40,Female,Chennai,Smartwatch,1,34910,12,30720.8,Cash,VIP,2024-03-14,1
+CUST01143,Paul Moore,39,Female,Delhi,Headphones,3,74955,24,170897.4,Credit Card,Premium,2024-06-13,2
+CUST01144,Kathryn Saunders,53,Female,Chennai,Laptop,4,78940,10,284184.0,UPI,VIP,2024-02-09,3
+CUST01145,Michael White,25,Male,Delhi,Camera,1,15180,19,12295.8,Credit Card,VIP,2024-03-15,2
+CUST01146,Caitlin Gallegos,36,Male,Jaipur,Camera,5,35518,28,127864.8,Cash,Regular,2024-08-08,5
+CUST01147,Aaron Patterson,34,Female,Chennai,Headphones,2,79851,15,135746.7,Debit Card,VIP,2024-07-18,3
+CUST01148,Jill Gordon,44,Male,Jaipur,Camera,2,13242,10,23835.6,Cash,VIP,2024-11-02,5
+CUST01149,Robert Landry,49,Male,Delhi,Smartwatch,5,63444,29,225226.2,Debit Card,Regular,2024-11-17,4
+CUST01150,Tina Howell,29,Female,Mumbai,Laptop,3,3502,26,7774.4400000000005,Net Banking,Regular,2025-02-24,3
+CUST01151,Shelley Robles,25,Male,Chennai,Tablet,2,30328,29,43065.759999999995,Cash,VIP,2024-07-13,5
+CUST01152,Doris Brown,54,Male,Bangalore,Laptop,5,27205,20,108820.0,Cash,Premium,2025-05-10,2
+CUST01153,Joseph Garcia,57,Male,Chennai,Tablet,1,66472,0,66472.0,Cash,Premium,2024-12-09,5
+CUST01154,Thomas Miller,26,Male,Kolkata,Laptop,2,52257,10,94062.6,Debit Card,VIP,2024-03-05,5
+CUST01155,Nicole Keller,49,Male,Kolkata,Camera,4,3794,13,13203.119999999999,Net Banking,Premium,2024-08-24,3
+CUST01156,Richard Ortiz,35,Female,Delhi,Printer,3,76373,13,199333.53,UPI,Premium,2025-05-06,4
+CUST01157,Crystal Wolfe,49,Female,Pune,Printer,4,49090,20,157088.0,Credit Card,Premium,2025-02-22,1
+CUST01158,Lauren Goodman,60,Male,Delhi,Phone,3,12687,5,36157.95,Credit Card,Regular,2025-04-13,2
+CUST01159,Sandra Rose,35,Female,Pune,Phone,3,40690,24,92773.2,Cash,Premium,2024-11-27,1
+CUST01160,Thomas Merritt,22,Male,Hyderabad,Tablet,2,55236,21,87272.88,UPI,Premium,2024-09-07,2
+CUST01161,Susan Miller,26,Female,Jaipur,Phone,2,70399,0,140798.0,Debit Card,Premium,2024-02-06,3
+CUST01162,Joshua Clay,51,Male,Delhi,Headphones,5,66123,27,241348.95,Credit Card,Regular,2024-12-16,3
+CUST01163,Kristi Cunningham,47,Male,Delhi,Headphones,2,42295,19,68517.9,Cash,Premium,2024-11-22,4
+CUST01164,Audrey Tucker,50,Female,Hyderabad,Printer,2,68367,18,112121.88,Debit Card,Regular,2025-03-09,5
+CUST01165,Amy Davis,34,Male,Mumbai,Tablet,1,29503,21,23307.37,UPI,Premium,2024-08-03,2
+CUST01166,Brandy Perez,26,Female,Hyderabad,Printer,3,40062,24,91341.36,Net Banking,Regular,2024-11-21,3
+CUST01167,Sara Salas,28,Female,Chennai,Smartwatch,5,48958,26,181144.6,Cash,VIP,2024-08-07,1
+CUST01168,Matthew Clark,25,Male,Mumbai,Laptop,4,10681,18,35033.68,Debit Card,Regular,2025-03-31,2
+CUST01169,Alison Lopez,39,Male,Pune,Smartwatch,3,73459,30,154263.9,Cash,Regular,2024-08-24,1
+CUST01170,Debra Dawson,42,Female,Kolkata,Camera,4,44897,20,143670.4,Net Banking,VIP,2024-11-06,3
+CUST01171,Terry Schultz,47,Female,Pune,Camera,2,65616,20,104985.6,Net Banking,VIP,2024-09-22,3
+CUST01172,Samantha Miles,48,Female,Bangalore,Speaker,2,12464,24,18945.28,Cash,VIP,2025-02-05,5
+CUST01173,Barbara Medina,56,Male,Chennai,Tablet,1,52903,27,38619.19,Net Banking,VIP,2025-05-13,4
+CUST01174,Sara Kennedy,47,Male,Jaipur,Tablet,5,11867,13,51621.45,Cash,VIP,2024-09-15,4
+CUST01175,Cody York,44,Male,Kolkata,Headphones,1,52878,11,47061.42,Credit Card,Premium,2024-12-18,5
+CUST01176,Shawn Brown,55,Male,Mumbai,Headphones,2,2960,11,5268.8,Cash,Regular,2024-03-25,2
+CUST01177,Stacy Sanchez,20,Female,Chennai,Tablet,5,38805,21,153279.75,Cash,Premium,2024-08-28,3
+CUST01178,Nicole Rivera,19,Male,Delhi,Smartwatch,3,79700,11,212799.0,Debit Card,VIP,2024-04-04,3
+CUST01179,Stephen Howard,56,Female,Hyderabad,Tablet,1,79755,23,61411.35,Cash,Premium,2024-11-16,4
+CUST01180,Jerry Levine,52,Male,Bangalore,Laptop,4,37301,30,104442.8,Net Banking,Regular,2025-01-26,2
+CUST01181,Jennifer Logan,49,Female,Kolkata,Printer,5,19626,22,76541.4,Cash,VIP,2025-02-06,1
+CUST01182,Diane Mitchell,49,Female,Jaipur,Printer,2,9378,11,16692.84,Credit Card,Regular,2024-07-21,4
+CUST01183,Shannon Berger,50,Female,Hyderabad,Speaker,3,54948,9,150008.04,Cash,VIP,2025-02-05,3
+CUST01184,Shawn Fisher,24,Female,Chennai,Printer,2,66574,16,111844.32,UPI,Regular,2024-06-08,4
+CUST01185,David Hansen,27,Male,Mumbai,Speaker,2,5658,16,9505.44,Credit Card,VIP,2024-05-15,5
+CUST01186,Patricia Graham,59,Male,Hyderabad,Laptop,2,14156,3,27462.64,Credit Card,VIP,2024-01-03,2
+CUST01187,Teresa Williams,25,Male,Kolkata,Phone,1,78781,27,57510.130000000005,Net Banking,VIP,2024-07-14,2
+CUST01188,Pam Day,34,Female,Hyderabad,Tablet,3,67036,3,195074.76,UPI,Premium,2024-09-23,5
+CUST01189,Mrs. Angela Christian DVM,53,Male,Bangalore,Camera,2,71413,7,132828.18,Debit Card,Regular,2025-04-25,5
+CUST01190,Mark Pham,50,Female,Mumbai,Phone,3,66886,0,200658.0,UPI,Regular,2025-04-13,1
+CUST01191,Laura Hughes,40,Female,Jaipur,Headphones,2,73442,25,110163.0,Credit Card,Regular,2025-05-03,5
+CUST01192,Wayne Stanley,55,Female,Jaipur,Laptop,5,59182,24,224891.6,UPI,VIP,2024-09-13,3
+CUST01193,Pedro Wiley,50,Male,Chennai,Camera,4,607,2,2379.44,Net Banking,Regular,2025-03-16,3
+CUST01194,Lisa Williams,55,Male,Pune,Tablet,5,43561,16,182956.2,UPI,Premium,2024-03-01,5
+CUST01195,Kenneth Gardner,44,Female,Kolkata,Printer,2,18966,11,33759.479999999996,UPI,Regular,2024-04-14,3
+CUST01196,Janet Snyder,42,Male,Jaipur,Printer,3,45347,27,99309.93,Credit Card,Premium,2024-09-23,2
+CUST01197,Lucas Gibson,30,Female,Pune,Speaker,5,55893,27,204009.45,Net Banking,Regular,2024-10-25,5
+CUST01198,Megan Wolf,53,Male,Mumbai,Headphones,4,73520,6,276435.2,Debit Card,Premium,2024-02-13,1
+CUST01199,Michael Edwards,44,Male,Kolkata,Laptop,5,61140,6,287358.0,UPI,VIP,2025-05-07,1
+CUST01200,Jeanne Stephens,36,Male,Delhi,Smartwatch,5,70318,7,326978.7,Credit Card,Premium,2025-03-13,4
+CUST01201,James Stone,45,Male,Pune,Smartwatch,4,14852,3,57625.76,Credit Card,Regular,2024-03-20,3
+CUST01202,Dylan Benjamin,59,Male,Jaipur,Speaker,1,68394,7,63606.42,Cash,VIP,2024-10-20,5
+CUST01203,Kyle Osborn,55,Female,Pune,Tablet,2,78289,28,112736.16,Net Banking,Premium,2024-07-23,3
+CUST01204,Brittney Sanchez,30,Male,Jaipur,Smartwatch,4,70026,26,207276.96000000002,UPI,Premium,2024-05-23,5
+CUST01205,Nicholas Lewis,20,Female,Pune,Phone,1,41687,4,40019.52,Cash,Premium,2025-03-14,2
+CUST01206,James Ellis,38,Male,Chennai,Printer,5,16145,15,68616.25,Cash,VIP,2024-10-27,5
+CUST01207,Raymond Ellison,39,Female,Bangalore,Printer,2,19322,30,27050.8,Credit Card,Regular,2024-11-11,1
+CUST01208,Timothy Torres,36,Male,Pune,Speaker,3,25604,3,74507.64,Cash,Regular,2024-01-20,2
+CUST01209,Michelle Carr,34,Female,Bangalore,Printer,5,42082,0,210410.0,Net Banking,VIP,2025-02-10,5
+CUST01210,Omar Reynolds,27,Male,Chennai,Smartwatch,4,22789,14,78394.16,Cash,Regular,2025-04-01,2
+CUST01211,Natalie Robles,18,Female,Bangalore,Headphones,3,6325,14,16318.5,UPI,Premium,2024-06-04,2
+CUST01212,Leah Smith,21,Male,Kolkata,Phone,2,70676,8,130043.84,Credit Card,VIP,2024-07-02,2
+CUST01213,Natalie Mora,20,Female,Pune,Speaker,2,66474,1,131618.52,Credit Card,Premium,2024-09-29,1
+CUST01214,Christopher Ross,50,Male,Delhi,Speaker,2,56696,14,97517.12,Debit Card,Regular,2024-05-10,4
+CUST01215,Christine Robbins,45,Male,Kolkata,Speaker,1,19956,18,16363.92,Cash,Regular,2024-07-22,4
+CUST01216,Monique Edwards MD,55,Female,Hyderabad,Phone,3,21140,9,57712.2,Net Banking,Regular,2024-02-23,3
+CUST01217,Amy Smith,28,Female,Mumbai,Headphones,4,18975,20,60720.0,Credit Card,VIP,2024-10-29,3
+CUST01218,Lisa Smith,47,Female,Mumbai,Laptop,5,48943,25,183536.25,Debit Card,VIP,2024-10-27,4
+CUST01219,Nathaniel Fischer,52,Male,Chennai,Printer,4,17887,7,66539.64,Net Banking,Premium,2024-02-18,2
+CUST01220,Michael Mayer,18,Female,Jaipur,Printer,2,22688,30,31763.2,Net Banking,Premium,2025-04-21,4
+CUST01221,Veronica Cook,29,Male,Hyderabad,Printer,4,39231,21,123969.95999999999,Credit Card,VIP,2025-01-18,5
+CUST01222,Tyler Klein,30,Male,Bangalore,Printer,5,64420,5,305995.0,Credit Card,Regular,2024-12-21,3
+CUST01223,Omar Tran,23,Male,Mumbai,Speaker,3,24850,3,72313.5,Credit Card,Regular,2025-03-28,2
+CUST01224,Carolyn Bullock,56,Male,Jaipur,Headphones,5,78253,22,305186.7,Cash,VIP,2024-07-21,5
+CUST01225,Stephen Lopez,53,Male,Jaipur,Camera,2,36433,14,62664.76,Net Banking,Regular,2024-06-24,1
+CUST01226,Robert Crane,58,Female,Chennai,Tablet,2,65867,13,114608.58,Net Banking,Premium,2024-07-30,4
+CUST01227,Christina Boyd,36,Male,Kolkata,Camera,1,66852,4,64177.92,Credit Card,Premium,2024-11-27,2
+CUST01228,Charles Williams,27,Male,Chennai,Phone,3,32206,15,82125.3,Debit Card,Premium,2025-03-31,3
+CUST01229,Michael Flores,23,Male,Delhi,Tablet,4,45114,6,169628.64,Net Banking,VIP,2024-05-24,1
+CUST01230,Jessica Carr,33,Female,Bangalore,Speaker,3,36010,2,105869.4,Credit Card,Regular,2025-02-04,3
+CUST01231,Tracey Armstrong,44,Male,Bangalore,Printer,3,46519,30,97689.9,Cash,Regular,2025-04-08,1
+CUST01232,Brenda Webb,59,Male,Chennai,Printer,2,77779,1,154002.42,Credit Card,Premium,2024-01-06,1
+CUST01233,Briana Johnson,49,Male,Jaipur,Tablet,5,65987,7,306839.55,Net Banking,Regular,2024-04-20,3
+CUST01234,Jessica Rivera,21,Male,Pune,Tablet,2,50982,11,90747.95999999999,Debit Card,Regular,2025-05-01,2
+CUST01235,David Hill,40,Male,Kolkata,Phone,3,43245,25,97301.25,UPI,Regular,2024-12-19,1
+CUST01236,Robert Mitchell,53,Male,Bangalore,Speaker,2,20324,12,35770.24,UPI,Premium,2024-04-13,2
+CUST01237,Lauren Murphy,21,Female,Chennai,Headphones,2,21700,4,41664.0,Credit Card,Premium,2024-07-15,5
+CUST01238,Mary Wall,58,Female,Jaipur,Smartwatch,3,29751,11,79435.17,Cash,Premium,2024-12-28,2
+CUST01239,Brittany King,36,Female,Jaipur,Speaker,4,54290,18,178071.2,Net Banking,Regular,2024-10-06,4
+CUST01240,Phillip West,20,Male,Bangalore,Speaker,1,76483,12,67305.04000000001,Net Banking,Regular,2024-11-29,3
+CUST01241,Paul Rodriguez,58,Female,Pune,Laptop,2,48347,6,90892.36,Credit Card,Premium,2024-07-09,1
+CUST01242,Deanna Moore,38,Male,Jaipur,Camera,5,73661,6,346206.7,UPI,Premium,2024-08-21,1
+CUST01243,Philip Moran MD,49,Male,Chennai,Phone,1,69640,15,59194.0,Net Banking,VIP,2024-09-14,4
+CUST01244,Bruce Johnson,26,Male,Delhi,Tablet,1,60303,10,54272.7,Cash,Premium,2024-04-13,5
+CUST01245,Rachel Knight,45,Male,Pune,Camera,1,57710,22,45013.8,Credit Card,Regular,2025-04-19,4
+CUST01246,John Bean III,32,Male,Jaipur,Laptop,1,40324,0,40324.0,Cash,Premium,2024-03-13,1
+CUST01247,Teresa Jordan,18,Female,Jaipur,Camera,2,69018,26,102146.64,Debit Card,VIP,2024-12-28,1
+CUST01248,Heather Brown,57,Male,Hyderabad,Printer,2,41602,4,79875.84,Cash,VIP,2024-07-16,1
+CUST01249,Craig Wood,41,Female,Delhi,Camera,1,27615,24,20987.4,UPI,Premium,2024-03-24,4
+CUST01250,Shannon Smith,53,Female,Delhi,Printer,5,67148,16,282021.6,Credit Card,VIP,2024-08-11,5
+CUST01251,Daniel Andrews,21,Male,Chennai,Phone,4,48824,13,169907.52,Cash,Regular,2025-02-07,3
+CUST01252,Matthew Lee,24,Female,Delhi,Printer,1,38007,13,33066.09,Credit Card,Premium,2024-11-01,4
+CUST01253,Kevin Hoffman,30,Male,Jaipur,Phone,5,47183,11,209964.35,Credit Card,Regular,2025-03-15,1
+CUST01254,Crystal Perez,36,Male,Mumbai,Printer,4,35131,23,108203.48,Debit Card,VIP,2024-03-02,4
+CUST01255,Robert Greer,47,Female,Kolkata,Speaker,2,29706,5,56441.4,Debit Card,Regular,2024-06-08,5
+CUST01256,Mr. Michael Castro,24,Male,Delhi,Tablet,3,51212,25,115227.0,UPI,Premium,2024-12-12,3
+CUST01257,Sarah Smith,26,Female,Delhi,Tablet,4,4014,28,11560.32,Credit Card,VIP,2024-01-09,4
+CUST01258,Anthony Reed,32,Female,Chennai,Headphones,5,62796,23,241764.6,Credit Card,Regular,2024-04-07,5
+CUST01259,Melinda Johns,58,Female,Jaipur,Speaker,3,79028,8,218117.28,Cash,Premium,2024-07-13,5
+CUST01260,Mary Robertson,30,Male,Bangalore,Speaker,4,67299,11,239584.44,Credit Card,Regular,2024-10-24,4
+CUST01261,Thomas Owen,32,Male,Hyderabad,Smartwatch,5,40460,25,151725.0,Credit Card,VIP,2024-05-31,1
+CUST01262,Brittney Garcia,25,Female,Jaipur,Speaker,1,76275,11,67884.75,Cash,Premium,2024-10-19,2
+CUST01263,Bryan Santos,20,Female,Jaipur,Tablet,1,75894,4,72858.24,Net Banking,VIP,2024-10-02,2
+CUST01264,Brianna Cummings,52,Male,Jaipur,Printer,4,56021,19,181508.04,Credit Card,VIP,2024-02-25,2
+CUST01265,Michael Robertson,48,Male,Hyderabad,Printer,2,25741,26,38096.68,Debit Card,Premium,2024-01-25,5
+CUST01266,Kristen Moore,45,Male,Mumbai,Headphones,2,54731,22,85380.36,Cash,Premium,2024-04-28,2
+CUST01267,Julie Cooper,26,Male,Jaipur,Speaker,5,74871,0,374355.0,UPI,Premium,2024-10-05,3
+CUST01268,Mario Russell,43,Male,Hyderabad,Laptop,1,55071,17,45708.93,Cash,Premium,2025-02-26,2
+CUST01269,Tiffany Gilbert,50,Female,Kolkata,Tablet,1,51554,23,39696.58,Cash,Regular,2024-07-02,5
+CUST01270,Mark White,25,Female,Bangalore,Laptop,3,36560,7,102002.4,Cash,VIP,2024-06-15,5
+CUST01271,Anthony Martin,33,Female,Chennai,Phone,3,14446,3,42037.86,Credit Card,Premium,2024-06-11,3
+CUST01272,Michael Johnson,33,Male,Bangalore,Tablet,3,16292,17,40567.08,UPI,VIP,2024-02-18,4
+CUST01273,Stephanie Cruz,48,Female,Jaipur,Laptop,3,36286,14,93617.88,UPI,Regular,2025-04-17,1
+CUST01274,Janet Daniels,38,Female,Pune,Tablet,1,79393,7,73835.49,Debit Card,Regular,2024-09-02,3
+CUST01275,Jason Clark,35,Male,Delhi,Smartwatch,3,26778,25,60250.5,Credit Card,Premium,2024-04-19,3
+CUST01276,Jody Adams,40,Female,Bangalore,Headphones,5,69494,19,281450.7,Credit Card,VIP,2025-02-17,4
+CUST01277,Jacqueline Aguilar,54,Female,Chennai,Headphones,2,75700,29,107494.0,Net Banking,Premium,2024-12-13,2
+CUST01278,Lisa Perez,40,Male,Chennai,Speaker,4,21604,27,63083.68,Net Banking,VIP,2024-03-28,3
+CUST01279,Nicole Sellers,35,Female,Kolkata,Headphones,4,4927,20,15766.4,Net Banking,Regular,2025-04-01,5
+CUST01280,Christopher Perkins,59,Female,Mumbai,Camera,2,49874,20,79798.4,Credit Card,Regular,2025-03-21,3
+CUST01281,Xavier Olson,22,Female,Kolkata,Speaker,4,78921,3,306213.48,Net Banking,VIP,2024-04-04,1
+CUST01282,Kathy Potter,28,Male,Bangalore,Speaker,5,58552,6,275194.4,Cash,VIP,2025-04-17,5
+CUST01283,Janet White,27,Male,Bangalore,Tablet,2,73623,5,139883.7,Net Banking,VIP,2024-03-09,1
+CUST01284,Daniel Perry,37,Female,Delhi,Phone,1,76162,6,71592.28,Credit Card,VIP,2024-02-19,1
+CUST01285,Joel Peck,59,Male,Bangalore,Camera,1,11696,13,10175.52,Debit Card,Regular,2024-11-18,3
+CUST01286,Mary Reyes,26,Female,Pune,Phone,1,34349,7,31944.57,Credit Card,Premium,2024-01-27,1
+CUST01287,Daniel Shaw,38,Male,Delhi,Camera,5,42747,2,209460.3,Credit Card,Regular,2025-02-10,1
+CUST01288,Elizabeth Combs,56,Female,Pune,Camera,2,37222,25,55833.0,Credit Card,VIP,2024-07-24,2
+CUST01289,Travis Robinson,55,Male,Hyderabad,Tablet,1,14468,16,12153.119999999999,Cash,Regular,2024-07-03,3
+CUST01290,Dennis Barry,53,Female,Jaipur,Speaker,2,60098,9,109378.36,UPI,Premium,2024-05-07,3
+CUST01291,Jacqueline Wall,28,Male,Jaipur,Headphones,5,29847,30,104464.5,UPI,Premium,2024-07-05,1
+CUST01292,Gregory Marsh,60,Male,Jaipur,Tablet,1,39692,23,30562.84,Cash,Regular,2024-01-13,2
+CUST01293,Lindsay Myers,56,Female,Jaipur,Tablet,5,67191,12,295640.4,Debit Card,VIP,2025-04-05,4
+CUST01294,Richard Sanders,18,Male,Bangalore,Headphones,5,9619,14,41361.7,Cash,Regular,2024-06-01,4
+CUST01295,Sarah Hall,27,Male,Bangalore,Speaker,5,35316,0,176580.0,Credit Card,Regular,2024-01-22,1
+CUST01296,Andrew Smith,31,Female,Kolkata,Smartwatch,5,65822,0,329110.0,Net Banking,VIP,2024-02-25,3
+CUST01297,Thomas Smith,48,Male,Chennai,Printer,1,14180,22,11060.4,Credit Card,Regular,2024-10-22,5
+CUST01298,Robert Marshall,24,Male,Jaipur,Laptop,3,11451,29,24390.629999999997,Credit Card,Premium,2024-04-05,1
+CUST01299,Matthew Torres,21,Female,Hyderabad,Smartwatch,3,35358,22,82737.72,Credit Card,Regular,2024-10-23,5
+CUST01300,David Montgomery,25,Male,Pune,Tablet,1,53561,4,51418.56,Net Banking,Premium,2025-02-24,5
+CUST01301,Sarah Mclaughlin,52,Female,Hyderabad,Tablet,2,22616,30,31662.4,Debit Card,Premium,2024-03-20,4
+CUST01302,Monica Hughes,46,Female,Hyderabad,Phone,5,64803,18,265692.3,Cash,VIP,2025-03-24,1
+CUST01303,Maria Landry,49,Male,Mumbai,Smartwatch,3,33496,21,79385.52,Debit Card,Regular,2025-05-12,5
+CUST01304,Matthew Montgomery,49,Male,Kolkata,Speaker,5,11993,9,54568.15,Net Banking,Premium,2024-10-11,2
+CUST01305,Elizabeth Turner,33,Male,Jaipur,Camera,2,1070,0,2140.0,Credit Card,Regular,2025-05-05,5
+CUST01306,Larry Taylor,21,Male,Hyderabad,Speaker,1,66601,13,57942.87,Debit Card,Premium,2024-06-12,3
+CUST01307,Angela Morgan,51,Male,Bangalore,Laptop,4,74940,27,218824.8,Cash,Premium,2025-04-22,3
+CUST01308,David Swanson,35,Male,Delhi,Printer,5,42414,27,154811.1,Debit Card,Regular,2024-09-08,1
+CUST01309,Sarah Lester,23,Male,Pune,Phone,1,31987,26,23670.379999999997,Net Banking,Regular,2024-01-01,5
+CUST01310,Tammie Porter,39,Female,Pune,Smartwatch,2,27486,5,52223.4,UPI,VIP,2024-03-31,3
+CUST01311,Sheila Ward,53,Male,Kolkata,Headphones,3,43684,26,96978.48000000001,Debit Card,Regular,2024-05-02,4
+CUST01312,Sara Atkins,42,Female,Pune,Printer,4,50189,2,196740.88,Cash,Premium,2025-01-22,1
+CUST01313,Sarah Williams,41,Female,Kolkata,Printer,2,77023,23,118615.42,UPI,Premium,2024-02-29,5
+CUST01314,Cindy Page,26,Male,Mumbai,Phone,4,53688,27,156768.96,Credit Card,Regular,2024-05-02,2
+CUST01315,Lauren Wells,46,Male,Mumbai,Phone,4,32347,7,120330.84,Net Banking,Premium,2025-01-02,5
+CUST01316,Antonio Smith,60,Male,Bangalore,Headphones,2,36608,12,64430.08,UPI,Regular,2024-12-10,5
+CUST01317,Debra Coleman,57,Male,Mumbai,Laptop,2,69286,12,121943.36,UPI,Premium,2025-03-06,1
+CUST01318,Kevin Brooks,49,Female,Pune,Laptop,3,46195,8,127498.2,UPI,VIP,2025-02-08,4
+CUST01319,Julie Johns,49,Female,Pune,Printer,5,25731,22,100350.9,UPI,Premium,2024-11-17,3
+CUST01320,Eddie Carter,41,Male,Hyderabad,Headphones,1,20211,4,19402.56,Credit Card,Regular,2024-05-02,2
+CUST01321,Michelle Brown,36,Female,Jaipur,Headphones,2,31527,22,49182.12,Cash,VIP,2024-05-18,2
+CUST01322,Christine Kim,52,Male,Hyderabad,Headphones,4,56218,27,164156.56,Net Banking,VIP,2025-03-05,1
+CUST01323,Juan White,31,Male,Bangalore,Speaker,3,31485,18,77453.1,Net Banking,VIP,2025-03-07,3
+CUST01324,Mark Martin,50,Male,Hyderabad,Smartwatch,5,38949,3,188902.65,UPI,Premium,2024-09-29,3
+CUST01325,Nancy Horne,21,Male,Pune,Camera,2,35505,14,61068.6,Cash,Premium,2024-11-06,3
+CUST01326,Barbara Rodriguez,58,Female,Mumbai,Laptop,5,65363,6,307206.1,Debit Card,Premium,2025-04-10,1
+CUST01327,Samantha Long,21,Female,Mumbai,Phone,2,21863,30,30608.2,UPI,Premium,2025-02-12,4
+CUST01328,Karen Padilla,22,Male,Jaipur,Laptop,2,29425,17,48845.5,UPI,VIP,2024-01-26,1
+CUST01329,Alexander Burke,43,Female,Pune,Tablet,5,11987,1,59335.65,Cash,Regular,2024-11-04,3
+CUST01330,Nicholas Werner,43,Male,Pune,Phone,5,55845,18,228964.5,Net Banking,Premium,2024-12-05,5
+CUST01331,Joseph Lawson,21,Male,Pune,Printer,5,38303,19,155127.15,UPI,Premium,2024-12-28,5
+CUST01332,Valerie Frey,33,Female,Pune,Speaker,4,3176,30,8892.8,Debit Card,VIP,2024-05-26,5
+CUST01333,Michael Fuller,59,Male,Mumbai,Laptop,1,33338,16,28003.92,Cash,Premium,2024-08-20,1
+CUST01334,Nathan Goodwin,42,Female,Delhi,Headphones,1,20786,9,18915.26,Debit Card,Premium,2024-12-28,1
+CUST01335,Michael Beck,31,Male,Chennai,Headphones,1,71681,27,52327.130000000005,Net Banking,Regular,2024-02-07,3
+CUST01336,Gerald Duncan,44,Male,Chennai,Speaker,2,22362,16,37568.16,UPI,Premium,2025-01-10,4
+CUST01337,Jason Lawson,52,Male,Hyderabad,Headphones,5,47201,5,224204.75,UPI,Regular,2025-04-03,5
+CUST01338,Evan Becker,18,Male,Jaipur,Laptop,3,75911,13,198127.71,Net Banking,VIP,2024-01-27,2
+CUST01339,Janet Turner,19,Female,Chennai,Printer,4,50270,2,197058.4,Cash,Premium,2024-12-19,4
+CUST01340,Sarah Taylor,41,Female,Chennai,Camera,3,64602,19,156982.86,Debit Card,Regular,2024-08-11,2
+CUST01341,Kenneth Hansen,34,Male,Kolkata,Camera,5,23732,30,83062.0,Cash,Premium,2024-03-05,1
+CUST01342,Seth Nelson,22,Male,Kolkata,Headphones,4,42927,1,169990.92,Credit Card,Premium,2025-05-14,5
+CUST01343,Alex Hernandez,23,Female,Pune,Laptop,4,41096,8,151233.28,Net Banking,VIP,2024-01-26,2
+CUST01344,Matthew Mccall,50,Male,Hyderabad,Laptop,2,66791,22,104193.95999999999,Credit Card,Premium,2024-10-16,5
+CUST01345,Jesus Petersen,30,Female,Pune,Tablet,5,13203,3,64034.55,UPI,Premium,2024-09-25,4
+CUST01346,Hannah Anthony,28,Male,Hyderabad,Headphones,2,61658,13,107284.92,Cash,VIP,2024-04-22,2
+CUST01347,Alyssa Thomas,39,Female,Jaipur,Smartwatch,5,25017,24,95064.6,Net Banking,VIP,2025-04-23,5
+CUST01348,Ashley Williams,36,Female,Hyderabad,Headphones,4,26699,6,100388.24,Credit Card,Regular,2025-04-02,4
+CUST01349,Jennifer Adams,44,Female,Hyderabad,Tablet,4,70130,29,199169.2,Debit Card,Regular,2024-08-20,2
+CUST01350,Angela Ford,22,Female,Hyderabad,Printer,2,27880,21,44050.4,Debit Card,VIP,2024-03-20,5
+CUST01351,William Hernandez,27,Male,Mumbai,Printer,4,58468,13,203468.64,Credit Card,VIP,2024-10-05,1
+CUST01352,Steven Mcdonald,38,Female,Pune,Smartwatch,2,8759,25,13138.5,Credit Card,Regular,2024-03-18,1
+CUST01353,Alicia Sanchez,40,Female,Hyderabad,Speaker,4,35232,4,135290.88,Net Banking,VIP,2024-08-22,2
+CUST01354,Ricardo Sanchez,40,Female,Pune,Laptop,5,37356,19,151291.8,Debit Card,Regular,2024-01-02,3
+CUST01355,Tracey Fry,20,Female,Kolkata,Speaker,3,23848,11,63674.16,Credit Card,VIP,2024-08-05,1
+CUST01356,Melissa Johns,24,Female,Kolkata,Smartwatch,3,73646,17,183378.54,UPI,VIP,2024-02-14,2
+CUST01357,Gerald Bradley,48,Female,Hyderabad,Tablet,5,50192,18,205787.2,Debit Card,Premium,2025-02-09,1
+CUST01358,Stephanie Ellison,33,Male,Bangalore,Printer,1,47103,14,40508.58,Cash,Regular,2024-09-19,2
+CUST01359,Amy Aguilar,48,Female,Hyderabad,Printer,4,10393,7,38661.96,Credit Card,VIP,2025-03-30,1
+CUST01360,Katherine Cortez,52,Male,Jaipur,Smartwatch,2,72541,18,118967.24,Cash,Regular,2024-08-10,4
+CUST01361,Francis Stone,42,Female,Kolkata,Camera,4,63507,26,187980.72,Cash,Premium,2024-06-18,4
+CUST01362,Rebecca Davis,33,Female,Jaipur,Laptop,5,12731,6,59835.7,Debit Card,Regular,2024-05-14,1
+CUST01363,Dawn Campbell,47,Female,Bangalore,Phone,4,27994,19,90700.56,UPI,VIP,2025-05-06,3
+CUST01364,Beth Moore,26,Female,Bangalore,Laptop,5,21693,26,80264.1,Net Banking,Premium,2024-03-07,2
+CUST01365,Andrew Davenport,58,Male,Hyderabad,Smartwatch,4,77641,28,223606.08000000002,UPI,Premium,2025-04-06,3
+CUST01366,Denise Taylor,45,Female,Hyderabad,Speaker,1,45529,6,42797.26,Credit Card,VIP,2024-03-08,2
+CUST01367,Carla Sanders,41,Male,Bangalore,Camera,2,77516,17,128676.56,Cash,Regular,2024-10-31,5
+CUST01368,Christopher Robinson,29,Female,Chennai,Headphones,4,66861,19,216629.64,Cash,Regular,2025-01-27,1
+CUST01369,Stephanie Howard,26,Female,Bangalore,Laptop,2,53287,15,90587.9,Net Banking,VIP,2024-06-10,5
+CUST01370,Patrick Chase,20,Female,Hyderabad,Laptop,3,79244,23,183053.64,UPI,Premium,2024-06-10,3
+CUST01371,Mr. Robert Shaw,45,Male,Delhi,Printer,5,25553,18,104767.3,UPI,Regular,2025-04-15,2
+CUST01372,Samantha Williams,32,Male,Jaipur,Printer,4,1732,11,6165.92,Net Banking,VIP,2024-01-10,3
+CUST01373,Carolyn Hardy,24,Female,Delhi,Phone,1,31162,25,23371.5,Net Banking,Regular,2024-10-31,4
+CUST01374,Anthony Salas,32,Female,Delhi,Speaker,1,29070,8,26744.4,Debit Card,Premium,2024-02-03,5
+CUST01375,Susan Wood,35,Female,Pune,Camera,1,8887,7,8264.91,Debit Card,Premium,2024-03-13,1
+CUST01376,Timothy Lozano,29,Female,Hyderabad,Camera,5,6685,13,29079.75,Cash,Regular,2024-02-29,5
+CUST01377,Sheryl Pruitt,35,Female,Jaipur,Laptop,4,55707,5,211686.6,Credit Card,Regular,2025-01-05,3
+CUST01378,Savannah Wallace,22,Female,Chennai,Headphones,4,8513,30,23836.4,UPI,VIP,2025-01-06,4
+CUST01379,Charles Kelly,52,Male,Bangalore,Laptop,2,4954,0,9908.0,Credit Card,VIP,2024-09-15,1
+CUST01380,Sarah Stewart,21,Male,Chennai,Laptop,2,54061,17,89741.26,Credit Card,Premium,2024-09-04,4
+CUST01381,Frank Cantu,60,Female,Pune,Phone,1,43228,14,37176.08,Debit Card,VIP,2024-01-23,4
+CUST01382,Aaron Sutton,40,Female,Jaipur,Camera,1,48642,29,34535.82,Credit Card,Regular,2024-06-23,4
+CUST01383,Logan Williams,34,Male,Hyderabad,Camera,5,29496,1,146005.2,Net Banking,Regular,2025-02-18,2
+CUST01384,Sarah Figueroa,27,Female,Bangalore,Camera,1,58617,15,49824.45,Debit Card,Premium,2024-04-02,5
+CUST01385,Kevin Potter,52,Male,Pune,Laptop,1,20207,11,17984.23,Credit Card,Regular,2025-01-14,3
+CUST01386,Dr. Kathryn Harris,43,Female,Jaipur,Laptop,3,75262,0,225786.0,Debit Card,Premium,2024-07-09,3
+CUST01387,Katherine Schultz,28,Male,Mumbai,Camera,1,77498,6,72848.12,Net Banking,VIP,2025-05-03,2
+CUST01388,Alexandria Robbins,50,Female,Mumbai,Camera,2,8894,13,15475.56,Debit Card,Regular,2024-05-22,4
+CUST01389,Samantha Mendoza,27,Male,Hyderabad,Tablet,2,72692,27,106130.32,UPI,Premium,2024-11-23,2
+CUST01390,Patrick Jackson,37,Female,Bangalore,Headphones,3,16001,19,38882.43,Debit Card,Premium,2024-01-30,3
+CUST01391,Lori Maxwell,59,Male,Pune,Printer,3,35297,3,102714.27,Cash,VIP,2024-09-15,2
+CUST01392,Jamie Solomon,28,Female,Mumbai,Headphones,5,24173,29,85814.15,Debit Card,VIP,2024-11-26,5
+CUST01393,Michele Thomas,39,Female,Jaipur,Printer,3,36077,23,83337.87,Cash,Premium,2024-07-23,1
+CUST01394,Michael Long,57,Female,Bangalore,Tablet,2,69884,13,121598.16,Credit Card,Premium,2024-08-21,2
+CUST01395,Richard Ramsey,39,Female,Pune,Tablet,3,48039,12,126822.95999999999,Credit Card,Premium,2024-03-24,2
+CUST01396,Calvin Zavala,18,Female,Hyderabad,Tablet,1,75299,16,63251.16,Cash,Premium,2024-04-22,4
+CUST01397,Anthony Perez,39,Male,Pune,Headphones,5,64629,10,290830.5,UPI,Premium,2024-05-27,1
+CUST01398,Lindsay Morgan,59,Female,Mumbai,Headphones,2,40699,9,74072.18,UPI,VIP,2024-11-23,1
+CUST01399,Paul Mckee,55,Male,Hyderabad,Camera,4,43352,19,140460.48,UPI,Premium,2024-02-04,2
+CUST01400,Anna Gonzalez DDS,36,Male,Hyderabad,Printer,5,73229,26,270947.3,UPI,Premium,2024-04-27,1
+CUST01401,Jessica Bailey,50,Female,Kolkata,Camera,3,61498,0,184494.0,Debit Card,Regular,2024-05-04,5
+CUST01402,John Glover,58,Male,Pune,Speaker,4,3814,9,13882.96,Cash,VIP,2025-01-28,4
+CUST01403,Justin Robinson,30,Female,Jaipur,Laptop,2,66808,21,105556.64,Cash,VIP,2024-11-17,5
+CUST01404,Jamie Smith,52,Female,Pune,Speaker,5,64097,19,259592.85,UPI,Premium,2024-03-03,3
+CUST01405,Michael Palmer,55,Female,Mumbai,Speaker,3,14055,22,32888.7,Debit Card,VIP,2025-05-14,5
+CUST01406,Michael Brown,44,Female,Bangalore,Laptop,5,64521,21,254857.95,Debit Card,VIP,2025-01-14,4
+CUST01407,Angela Chang,19,Female,Jaipur,Phone,1,61355,3,59514.35,Net Banking,Regular,2024-03-26,1
+CUST01408,Nancy Lane,35,Male,Chennai,Tablet,4,54648,7,203290.56,UPI,VIP,2024-05-09,3
+CUST01409,Krystal Williams,39,Male,Mumbai,Phone,5,12577,29,44648.35,Cash,Premium,2025-01-18,3
+CUST01410,Wesley Jones,42,Male,Pune,Headphones,2,63462,24,96462.24,Cash,Premium,2024-09-25,3
+CUST01411,Heather Blackburn,20,Male,Mumbai,Phone,1,12404,11,11039.56,Net Banking,VIP,2024-06-03,5
+CUST01412,Willie Burton,42,Male,Mumbai,Smartwatch,1,15840,0,15840.0,Credit Card,Premium,2024-06-21,1
+CUST01413,Jessica Gates,35,Female,Chennai,Speaker,3,37730,6,106398.6,Debit Card,Premium,2024-10-09,1
+CUST01414,Shannon Lewis,48,Male,Bangalore,Headphones,3,29971,12,79123.44,Debit Card,Premium,2024-01-09,2
+CUST01415,Keith Lowe,34,Male,Jaipur,Smartwatch,5,55413,4,265982.4,Cash,Premium,2024-07-02,5
+CUST01416,Felicia Riggs,53,Male,Chennai,Printer,5,17939,13,78034.65,Credit Card,Regular,2025-03-22,4
+CUST01417,Kenneth Doyle,34,Male,Bangalore,Headphones,3,27972,28,60419.520000000004,Net Banking,Premium,2024-07-12,2
+CUST01418,Maria Jackson,37,Male,Bangalore,Tablet,5,38761,2,189928.9,Cash,Premium,2025-01-09,2
+CUST01419,Nicole Lee,26,Male,Kolkata,Smartwatch,5,26402,30,92407.0,Credit Card,VIP,2024-06-18,3
+CUST01420,Sharon Nguyen,20,Male,Jaipur,Speaker,4,12876,15,43778.4,Credit Card,VIP,2024-03-27,5
+CUST01421,Donald Jimenez,52,Female,Jaipur,Smartwatch,1,11815,15,10042.75,Debit Card,Premium,2024-08-10,3
+CUST01422,Richard Miller,48,Male,Chennai,Printer,4,53816,19,174363.84,Net Banking,VIP,2024-10-17,5
+CUST01423,Dr. Lisa Hanson DDS,27,Female,Bangalore,Printer,2,36595,25,54892.5,Credit Card,Regular,2024-06-06,4
+CUST01424,Amy Dudley,18,Male,Delhi,Tablet,2,21609,16,36303.12,Debit Card,Regular,2025-02-05,1
+CUST01425,James Mueller,52,Male,Pune,Headphones,1,64871,7,60330.03,Cash,Premium,2024-12-07,3
+CUST01426,Emily Smith,53,Male,Bangalore,Printer,4,34725,14,119454.0,UPI,Premium,2025-02-21,4
+CUST01427,Ronald Fisher,45,Male,Chennai,Headphones,1,26730,6,25126.2,Cash,Premium,2024-04-12,1
+CUST01428,Amy Hess,32,Male,Chennai,Phone,5,33850,6,159095.0,UPI,Premium,2024-12-12,1
+CUST01429,Marcus Quinn,60,Female,Kolkata,Printer,3,20157,12,53214.479999999996,Net Banking,Premium,2025-03-03,2
+CUST01430,Cynthia Walker,55,Male,Jaipur,Smartwatch,1,63142,20,50513.6,UPI,Regular,2024-04-16,5
+CUST01431,Cody Young,35,Male,Pune,Headphones,1,41807,25,31355.25,Net Banking,VIP,2024-10-25,5
+CUST01432,Amber Maxwell,41,Female,Chennai,Printer,2,17455,25,26182.5,UPI,Regular,2024-01-12,2
+CUST01433,Donald Willis,32,Female,Bangalore,Camera,1,72832,25,54624.0,UPI,Regular,2024-08-26,3
+CUST01434,Raven Berger,21,Male,Jaipur,Laptop,5,21092,25,79095.0,Debit Card,VIP,2025-02-23,4
+CUST01435,Nicole Burnett,53,Male,Delhi,Printer,2,7025,22,10959.0,Cash,VIP,2024-01-23,3
+CUST01436,Jamie Murray,26,Male,Pune,Phone,3,66068,29,140724.84,UPI,Premium,2024-06-07,1
+CUST01437,Michael Davis,31,Female,Kolkata,Speaker,4,56481,9,205590.84,Net Banking,Regular,2025-03-30,5
+CUST01438,Troy Fleming,27,Male,Jaipur,Headphones,3,64941,7,181185.39,Credit Card,Regular,2025-02-06,4
+CUST01439,Amanda Perez,27,Male,Kolkata,Smartwatch,2,52797,0,105594.0,UPI,VIP,2024-06-27,4
+CUST01440,Jamie Alvarez,22,Female,Mumbai,Headphones,1,16366,13,14238.42,Debit Card,Premium,2024-05-24,2
+CUST01441,Christopher Pittman,28,Female,Chennai,Tablet,2,36116,16,60674.88,UPI,VIP,2024-04-27,4
+CUST01442,Tyler Park,24,Male,Delhi,Speaker,5,62131,4,298228.8,Cash,Regular,2024-01-15,2
+CUST01443,Daniel Waller,24,Female,Pune,Laptop,3,72996,22,170810.64,UPI,VIP,2024-10-04,2
+CUST01444,Mr. Keith Blackburn,41,Male,Mumbai,Smartwatch,4,53872,15,183164.8,UPI,Regular,2025-03-02,3
+CUST01445,Kristin Jackson,35,Male,Delhi,Phone,5,57192,28,205891.2,Credit Card,Premium,2024-12-22,4
+CUST01446,Michele Cruz MD,60,Male,Bangalore,Smartwatch,3,71511,25,160899.75,UPI,VIP,2024-08-12,1
+CUST01447,William Hanson,44,Male,Kolkata,Headphones,5,30329,12,133447.6,UPI,Premium,2024-12-05,4
+CUST01448,Stephanie Hopkins,38,Female,Bangalore,Smartwatch,1,47385,20,37908.0,UPI,Regular,2024-08-26,5
+CUST01449,Anthony Walker,18,Male,Kolkata,Tablet,4,4288,14,14750.72,Debit Card,Regular,2024-02-28,1
+CUST01450,Ashley Gonzalez,49,Female,Bangalore,Speaker,3,78775,27,172517.25,Net Banking,Premium,2024-03-12,5
+CUST01451,Edward Gray,38,Male,Hyderabad,Printer,2,6981,1,13822.38,Credit Card,Premium,2024-03-11,1
+CUST01452,Rebecca Edwards,59,Male,Bangalore,Phone,3,3612,19,8777.16,UPI,Regular,2024-10-23,1
+CUST01453,Nancy Smith,38,Male,Jaipur,Speaker,3,38008,14,98060.64,Credit Card,Premium,2024-07-20,4
+CUST01454,Karen Gutierrez,56,Female,Kolkata,Printer,2,5937,28,8549.28,Credit Card,Regular,2024-03-16,3
+CUST01455,Thomas Donovan,57,Male,Mumbai,Speaker,2,22379,10,40282.2,Cash,VIP,2024-09-01,2
+CUST01456,Jessica Russo,46,Female,Chennai,Tablet,3,38301,26,85028.22,Net Banking,Regular,2025-02-28,3
+CUST01457,Shane Shaw,45,Male,Bangalore,Printer,5,34699,25,130121.25,Cash,Premium,2024-03-30,1
+CUST01458,Ryan Dominguez,39,Female,Pune,Phone,1,63205,13,54988.35,Debit Card,Premium,2024-10-04,1
+CUST01459,Alexa King,31,Female,Chennai,Smartwatch,1,49401,24,37544.76,UPI,Premium,2024-11-22,2
+CUST01460,Candice Jackson,30,Male,Jaipur,Phone,1,38696,24,29408.96,Credit Card,Premium,2024-07-04,3
+CUST01461,Amanda Brady,52,Male,Hyderabad,Phone,1,25805,2,25288.9,Debit Card,VIP,2024-01-06,2
+CUST01462,Jeffrey Maddox,39,Female,Bangalore,Laptop,2,43442,19,70376.04000000001,Cash,Premium,2024-10-05,5
+CUST01463,Michele Gregory,58,Male,Jaipur,Camera,4,72906,28,209969.28,Credit Card,Premium,2024-11-11,5
+CUST01464,Carolyn Leach,33,Female,Jaipur,Smartwatch,2,71825,18,117793.0,Cash,VIP,2024-03-10,2
+CUST01465,Jeffrey Lawson,29,Female,Hyderabad,Laptop,2,10073,8,18534.32,Debit Card,VIP,2024-10-17,4
+CUST01466,Robert Sanford,57,Female,Pune,Camera,3,79997,16,201592.44,Cash,Premium,2024-02-05,2
+CUST01467,Brent Randolph,27,Female,Mumbai,Phone,3,26689,3,77664.99,Debit Card,Premium,2024-11-26,2
+CUST01468,Jessica Boyd DVM,39,Female,Delhi,Laptop,4,16973,13,59066.04,Net Banking,Regular,2025-03-25,1
+CUST01469,Jessica Daugherty,40,Female,Pune,Headphones,3,24615,17,61291.35,UPI,Premium,2024-08-09,3
+CUST01470,Thomas Moore,60,Female,Kolkata,Tablet,5,18001,18,73804.1,Cash,Premium,2024-08-25,1
+CUST01471,Craig Santos,48,Male,Kolkata,Tablet,5,3509,10,15790.5,Cash,Regular,2024-07-01,3
+CUST01472,Katherine Mclaughlin,45,Female,Mumbai,Camera,3,23819,29,50734.47,Net Banking,Regular,2024-04-02,5
+CUST01473,Phillip Collins,39,Male,Delhi,Printer,3,12611,25,28374.75,Net Banking,Regular,2025-04-24,1
+CUST01474,Danielle Brewer,49,Female,Kolkata,Tablet,3,61728,12,162961.91999999998,Net Banking,VIP,2024-09-08,5
+CUST01475,Christine Arnold,53,Female,Mumbai,Speaker,2,10113,7,18810.18,Net Banking,Regular,2024-07-25,4
+CUST01476,Katrina Logan,58,Male,Kolkata,Headphones,5,53839,8,247659.4,UPI,VIP,2024-06-23,4
+CUST01477,Carolyn Ochoa,49,Male,Jaipur,Laptop,5,77721,21,306997.95,Cash,Regular,2025-05-02,3
+CUST01478,Johnathan Thomas,37,Female,Kolkata,Phone,2,29889,20,47822.4,Credit Card,VIP,2024-10-08,2
+CUST01479,Mark Phillips,21,Female,Jaipur,Laptop,3,24816,10,67003.2,UPI,VIP,2024-04-05,3
+CUST01480,Stacey Carlson,59,Male,Bangalore,Headphones,4,14550,3,56454.0,Credit Card,Regular,2024-02-03,4
+CUST01481,Christopher Wade,29,Male,Jaipur,Speaker,1,8081,26,5979.9400000000005,UPI,Premium,2025-01-06,5
+CUST01482,Frances Chang,52,Male,Bangalore,Printer,5,69960,14,300828.0,UPI,Premium,2025-02-11,5
+CUST01483,Nicholas Shepard,57,Female,Delhi,Tablet,5,41557,3,201551.45,Net Banking,Premium,2024-04-28,4
+CUST01484,Jeremy Gibson,29,Male,Hyderabad,Camera,3,35461,18,87234.06,Cash,Premium,2024-07-09,1
+CUST01485,Jenna Butler,59,Female,Kolkata,Speaker,1,13747,23,10585.19,Net Banking,VIP,2024-08-09,5
+CUST01486,Malik Bass,55,Male,Bangalore,Smartwatch,1,78269,11,69659.41,Credit Card,Premium,2024-09-22,5
+CUST01487,Megan Delgado,29,Male,Bangalore,Phone,3,74963,15,191155.65,Debit Card,Regular,2024-06-30,5
+CUST01488,Matthew Morales,19,Female,Kolkata,Smartwatch,5,55641,4,267076.8,Credit Card,Regular,2024-10-11,1
+CUST01489,Ellen Campbell,54,Female,Delhi,Laptop,5,41580,1,205821.0,Credit Card,Premium,2025-02-28,1
+CUST01490,Anthony Daniel,54,Male,Chennai,Laptop,4,18283,17,60699.56,Debit Card,VIP,2024-03-26,1
+CUST01491,Christina Zhang,31,Female,Chennai,Printer,2,71593,24,108821.36,Debit Card,VIP,2025-05-09,5
+CUST01492,Brandon Frey,40,Male,Hyderabad,Phone,4,38104,30,106691.2,Net Banking,VIP,2025-04-22,2
+CUST01493,Kristin Lewis,57,Male,Jaipur,Camera,2,26565,12,46754.4,UPI,Regular,2024-06-19,3
+CUST01494,Heather Juarez,28,Male,Hyderabad,Camera,3,22397,11,59799.99,Debit Card,VIP,2024-06-27,2
+CUST01495,Lauren Brooks,30,Female,Jaipur,Tablet,4,48663,15,165454.2,Cash,Regular,2024-09-22,5
+CUST01496,Jessica Bowers,26,Male,Kolkata,Speaker,1,55086,0,55086.0,Debit Card,Regular,2024-07-03,5
+CUST01497,Carla Raymond,46,Female,Mumbai,Camera,4,76285,23,234957.8,Debit Card,VIP,2024-12-31,1
+CUST01498,Alicia Bradley,20,Female,Bangalore,Laptop,2,37937,15,64492.9,Credit Card,Regular,2024-02-28,5
+CUST01499,Katie Jackson,57,Female,Delhi,Laptop,2,30486,3,59142.84,Cash,Premium,2024-04-15,4
+CUST01500,Jacob Bennett,58,Male,Mumbai,Printer,3,886,9,2418.78,Cash,Premium,2024-01-10,4
+CUST01501,Cody Taylor,22,Female,Hyderabad,Camera,5,511,21,2018.45,Cash,Regular,2025-02-09,3
+CUST01502,Cole Hunter,28,Male,Chennai,Phone,3,16960,20,40704.0,UPI,Premium,2025-04-18,1
+CUST01503,James Wilson,20,Female,Jaipur,Smartwatch,5,11181,21,44164.95,Credit Card,VIP,2025-04-17,3
+CUST01504,Harry Duncan,21,Female,Hyderabad,Laptop,3,31921,23,73737.51,UPI,VIP,2025-03-24,4
+CUST01505,Sara Davidson,42,Male,Kolkata,Phone,5,76552,20,306208.0,Cash,Premium,2024-10-23,2
+CUST01506,Samantha Russell,31,Male,Chennai,Printer,1,43730,8,40231.6,Cash,Regular,2024-04-16,5
+CUST01507,Jay Arnold,45,Male,Delhi,Smartwatch,2,70589,28,101648.16,Credit Card,VIP,2024-04-13,1
+CUST01508,Christopher Oneal,20,Female,Delhi,Tablet,1,72541,30,50778.7,Cash,VIP,2025-03-05,4
+CUST01509,Edward Martin,58,Female,Mumbai,Laptop,4,45775,22,142818.0,Cash,Regular,2025-01-11,3
+CUST01510,Zachary Kennedy,39,Female,Jaipur,Camera,4,3849,14,13240.56,Net Banking,Premium,2024-09-13,4
+CUST01511,Connor Powell,45,Male,Delhi,Laptop,1,66764,4,64093.44,Net Banking,Premium,2025-04-20,3
+CUST01512,Timothy Lin,56,Male,Kolkata,Smartwatch,4,79086,5,300526.8,Credit Card,Premium,2024-02-27,1
+CUST01513,Anthony Lee,60,Male,Mumbai,Smartwatch,4,15872,27,46346.240000000005,Net Banking,Premium,2024-03-20,5
+CUST01514,Michelle Soto,30,Female,Bangalore,Speaker,3,78825,30,165532.5,Cash,Regular,2024-12-22,3
+CUST01515,Collin Morgan,50,Male,Pune,Phone,5,48906,6,229858.2,Credit Card,Premium,2024-06-19,1
+CUST01516,Jennifer Todd,36,Male,Mumbai,Laptop,3,6852,25,15417.0,Credit Card,VIP,2024-10-30,3
+CUST01517,Janet Armstrong,48,Female,Pune,Phone,1,8058,13,7010.46,Cash,Premium,2024-06-28,2
+CUST01518,Kathryn Strickland,42,Male,Pune,Phone,2,11310,28,16286.4,Debit Card,Regular,2024-01-02,1
+CUST01519,Casey Bryan,50,Male,Pune,Camera,3,36318,11,96969.06,Debit Card,VIP,2024-05-26,2
+CUST01520,Dr. Melanie Leach,57,Male,Mumbai,Speaker,1,5597,7,5205.21,Net Banking,Premium,2024-10-10,5
+CUST01521,Perry Khan,28,Female,Hyderabad,Camera,5,11925,17,49488.75,Cash,Premium,2025-01-03,4
+CUST01522,Lisa Harmon,29,Female,Kolkata,Camera,1,40961,23,31539.97,UPI,Premium,2024-02-18,3
+CUST01523,Lindsay Villegas,49,Male,Bangalore,Camera,5,38519,17,159853.85,Net Banking,Premium,2024-05-02,2
+CUST01524,Lauren Ramos,38,Male,Jaipur,Printer,5,63597,19,257567.85,Net Banking,VIP,2024-05-05,1
+CUST01525,Antonio Weaver,53,Male,Jaipur,Camera,2,57610,6,108306.8,Cash,Premium,2025-02-10,5
+CUST01526,Daniel Brown,50,Male,Delhi,Laptop,3,66374,29,141376.62,Cash,Regular,2024-03-03,1
+CUST01527,David Mcknight,34,Male,Bangalore,Smartwatch,1,31431,9,28602.21,Cash,Regular,2024-02-17,3
+CUST01528,Natasha Chapman,55,Female,Mumbai,Tablet,5,9675,23,37248.75,Credit Card,Regular,2025-05-06,2
+CUST01529,Joshua Jordan,41,Female,Jaipur,Headphones,3,13534,25,30451.5,Net Banking,Premium,2025-01-03,2
+CUST01530,Mason Roth,45,Female,Mumbai,Phone,2,33661,13,58570.14,Cash,VIP,2025-01-23,2
+CUST01531,Jenny Diaz,47,Male,Pune,Phone,2,36980,1,73220.4,Cash,VIP,2024-11-07,1
+CUST01532,John Medina,35,Male,Hyderabad,Camera,2,6522,8,12000.48,Debit Card,Premium,2025-05-13,5
+CUST01533,Jessica Robertson,50,Male,Chennai,Headphones,5,7447,1,36862.65,Cash,Regular,2024-04-26,4
+CUST01534,John Young,32,Male,Delhi,Smartwatch,1,78196,28,56301.119999999995,Credit Card,Premium,2024-02-28,2
+CUST01535,Kelly Hunter,33,Male,Delhi,Smartwatch,2,6717,5,12762.3,Net Banking,VIP,2024-04-21,2
+CUST01536,Renee Osborne,23,Female,Jaipur,Printer,3,60484,26,134274.48,Debit Card,Premium,2024-07-05,1
+CUST01537,Christopher Morris,30,Female,Bangalore,Tablet,4,3165,24,9621.6,UPI,Premium,2025-03-17,5
+CUST01538,Destiny Smith,29,Male,Chennai,Camera,1,52538,22,40979.64,Credit Card,Regular,2024-01-10,1
+CUST01539,Tami Allen,23,Male,Kolkata,Laptop,4,31612,17,104951.84,Debit Card,VIP,2024-08-10,3
+CUST01540,Jonathan Castaneda,35,Male,Mumbai,Tablet,5,2453,3,11897.05,Debit Card,Premium,2025-04-03,1
+CUST01541,Melissa Garza,44,Female,Pune,Speaker,1,72658,13,63212.46,Cash,Premium,2025-01-31,2
+CUST01542,Sherri Randall,55,Male,Hyderabad,Camera,5,62789,5,298247.75,Debit Card,VIP,2025-01-26,5
+CUST01543,Denise Blackburn,38,Male,Pune,Speaker,2,28234,21,44609.72,Debit Card,Premium,2024-10-09,3
+CUST01544,Olivia Fleming,57,Male,Bangalore,Laptop,5,11443,13,49777.05,Credit Card,Regular,2024-01-02,2
+CUST01545,Sharon Bowman,45,Female,Mumbai,Speaker,3,2045,16,5153.4,Debit Card,Premium,2025-02-12,4
+CUST01546,Richard Woods,59,Female,Pune,Speaker,4,12387,1,49052.52,Net Banking,VIP,2024-06-20,1
+CUST01547,Linda Ayers,46,Male,Bangalore,Camera,4,56187,17,186540.84,Credit Card,Premium,2024-12-07,5
+CUST01548,Megan Dominguez,24,Male,Chennai,Printer,2,63402,25,95103.0,Credit Card,Premium,2024-08-07,5
+CUST01549,Katie Nichols,52,Male,Bangalore,Camera,1,35364,11,31473.96,Credit Card,VIP,2024-10-10,4
+CUST01550,Kara Roth,35,Female,Mumbai,Phone,1,77242,24,58703.92,Cash,VIP,2024-01-14,5
+CUST01551,Andrew Parker,19,Female,Mumbai,Smartwatch,5,68145,3,330503.25,Net Banking,Premium,2024-06-15,2
+CUST01552,Shannon Martin,19,Female,Hyderabad,Phone,4,49183,7,182960.76,Debit Card,Premium,2024-12-08,4
+CUST01553,Matthew Perez,55,Female,Chennai,Headphones,1,63960,17,53086.8,Net Banking,VIP,2024-12-30,2
+CUST01554,Sean Sanford,44,Male,Kolkata,Headphones,4,31910,17,105941.2,UPI,Regular,2025-01-02,5
+CUST01555,Brian Ramirez,41,Male,Bangalore,Tablet,1,6833,6,6423.02,Debit Card,Regular,2024-07-11,2
+CUST01556,Brenda Alvarado,43,Female,Chennai,Headphones,5,47519,13,206707.65,Net Banking,Regular,2025-02-23,5
+CUST01557,Ronald Glenn,53,Female,Hyderabad,Printer,1,28053,1,27772.47,UPI,VIP,2025-01-15,1
+CUST01558,Ryan Carroll,60,Male,Hyderabad,Tablet,2,50102,19,81165.24,Debit Card,Premium,2024-10-02,5
+CUST01559,Michael Moreno,37,Female,Bangalore,Headphones,1,43524,3,42218.28,Net Banking,Premium,2025-04-19,2
+CUST01560,Kayla James,23,Male,Hyderabad,Speaker,3,25844,14,66677.52,Debit Card,Regular,2025-04-21,4
+CUST01561,Chelsey Henry,35,Female,Chennai,Printer,5,14157,27,51673.05,Credit Card,VIP,2024-10-10,5
+CUST01562,Robert Smith,33,Female,Mumbai,Speaker,2,19017,25,28525.5,Cash,VIP,2025-02-06,2
+CUST01563,Riley Rodriguez,22,Male,Mumbai,Camera,5,49555,15,210608.75,UPI,Regular,2024-08-02,2
+CUST01564,Brandi Bray,24,Female,Jaipur,Laptop,5,46517,29,165135.35,Credit Card,VIP,2024-05-19,5
+CUST01565,Robert Campbell,60,Male,Bangalore,Camera,4,27238,29,77355.92,Cash,Regular,2024-08-20,4
+CUST01566,Amber Allen,47,Male,Pune,Tablet,1,4486,2,4396.28,Net Banking,Premium,2024-07-01,5
+CUST01567,Robert Diaz,37,Female,Bangalore,Speaker,4,42597,15,144829.8,Debit Card,Premium,2024-03-15,2
+CUST01568,Ashley Higgins,40,Female,Mumbai,Camera,1,18399,11,16375.11,Debit Card,Premium,2024-03-01,5
+CUST01569,Andrea Park,28,Female,Jaipur,Speaker,4,32247,3,125118.36,Debit Card,Regular,2024-02-25,3
+CUST01570,Robert Welch,31,Male,Jaipur,Printer,3,14377,7,40111.83,Net Banking,Premium,2024-02-16,2
+CUST01571,Richard Williams,39,Female,Kolkata,Smartwatch,1,33789,18,27706.98,Credit Card,Premium,2025-03-29,5
+CUST01572,Megan Kline,18,Female,Hyderabad,Camera,5,20570,29,73023.5,Cash,VIP,2025-03-24,2
+CUST01573,Samantha Brewer,47,Female,Hyderabad,Printer,1,13613,11,12115.57,Cash,VIP,2024-05-23,3
+CUST01574,Paul Walters,46,Male,Bangalore,Tablet,1,35397,29,25131.870000000003,Cash,Regular,2025-02-01,4
+CUST01575,Timothy Little,18,Female,Kolkata,Phone,3,77078,20,184987.2,UPI,Premium,2024-05-07,2
+CUST01576,Joseph Mckee,27,Female,Chennai,Headphones,3,26214,1,77855.58,Debit Card,VIP,2024-10-08,2
+CUST01577,Jonathan Howell,42,Male,Hyderabad,Phone,3,36683,4,105647.04,Net Banking,Premium,2025-03-21,4
+CUST01578,Steven Lane,40,Male,Mumbai,Camera,1,52685,9,47943.35,UPI,Regular,2024-12-24,5
+CUST01579,Elizabeth Thomas,59,Female,Kolkata,Speaker,5,32005,0,160025.0,UPI,VIP,2024-07-09,5
+CUST01580,Angela Williams,33,Male,Hyderabad,Printer,5,7520,21,29704.0,UPI,Regular,2024-07-12,5
+CUST01581,Curtis Rodgers,21,Male,Kolkata,Tablet,2,35447,17,58842.020000000004,Debit Card,Premium,2024-05-30,3
+CUST01582,Karen Keller,22,Female,Pune,Speaker,3,79744,26,177031.68,UPI,Regular,2024-02-07,3
+CUST01583,Mr. Mathew Morgan,51,Male,Mumbai,Laptop,2,66396,25,99594.0,Debit Card,Regular,2024-02-06,3
+CUST01584,Carol Frye,29,Male,Pune,Smartwatch,5,66644,9,303230.2,Cash,VIP,2024-07-01,3
+CUST01585,David Pace,54,Male,Chennai,Phone,5,21269,5,101027.75,Net Banking,Regular,2024-06-11,4
+CUST01586,Leslie Schroeder,55,Female,Kolkata,Speaker,4,65540,23,201863.2,Cash,Regular,2024-04-22,2
+CUST01587,Blake Mann,22,Female,Jaipur,Printer,3,46402,27,101620.38,Credit Card,Premium,2024-08-23,1
+CUST01588,Lisa Lee,22,Male,Mumbai,Speaker,3,31599,14,81525.42,Net Banking,Regular,2024-04-20,2
+CUST01589,Gary Moses,56,Male,Bangalore,Tablet,3,18039,2,53034.66,UPI,Premium,2025-02-25,2
+CUST01590,Scott Patterson,45,Female,Mumbai,Smartwatch,4,48500,1,192060.0,Net Banking,Regular,2024-12-30,5
+CUST01591,Jimmy Campbell,58,Female,Bangalore,Speaker,3,57461,5,163763.85,Net Banking,VIP,2024-10-17,2
+CUST01592,Emily Ford,25,Male,Chennai,Phone,2,41998,24,63836.96,UPI,Regular,2024-05-30,2
+CUST01593,Victoria Burke,25,Male,Jaipur,Smartwatch,5,63063,9,286936.65,Cash,Premium,2024-10-12,1
+CUST01594,Fred Hardin,25,Female,Chennai,Phone,5,32558,27,118836.7,Cash,Premium,2025-04-13,4
+CUST01595,Chad Williams,36,Male,Pune,Tablet,1,4845,13,4215.15,Debit Card,VIP,2024-02-07,2
+CUST01596,Sean Bauer,56,Male,Chennai,Laptop,1,28176,23,21695.52,UPI,Regular,2025-03-11,4
+CUST01597,Brett Scott,30,Male,Mumbai,Phone,1,34045,1,33704.55,Debit Card,VIP,2024-07-17,1
+CUST01598,Kimberly Brown,52,Female,Mumbai,Smartwatch,3,1178,21,2791.86,Credit Card,Regular,2025-02-17,2
+CUST01599,Julie Cook MD,38,Male,Delhi,Printer,4,36468,16,122532.48,Credit Card,VIP,2025-02-11,4
+CUST01600,Johnny Acosta,19,Female,Hyderabad,Tablet,3,47909,28,103483.44,UPI,VIP,2024-04-26,3
+CUST01601,Elizabeth Washington,54,Male,Delhi,Phone,2,2233,16,3751.44,Debit Card,Regular,2024-04-18,4
+CUST01602,Jennifer Campos,23,Male,Pune,Phone,2,28573,18,46859.72,UPI,Premium,2024-10-14,5
+CUST01603,Mark Mills,59,Female,Chennai,Tablet,2,54758,18,89803.12,Debit Card,VIP,2024-08-24,2
+CUST01604,Richard Young,26,Female,Chennai,Smartwatch,2,69650,25,104475.0,Credit Card,VIP,2025-01-08,4
+CUST01605,Timothy Melendez,48,Male,Hyderabad,Tablet,4,76070,25,228210.0,UPI,Regular,2025-01-31,5
+CUST01606,Stephanie Williams,37,Female,Pune,Laptop,2,19901,8,36617.84,Cash,VIP,2025-03-24,4
+CUST01607,Kathryn Wallace,27,Female,Chennai,Headphones,2,71986,24,109418.72,Debit Card,Regular,2024-05-26,5
+CUST01608,David Medina,57,Male,Bangalore,Tablet,5,47070,2,230643.0,Cash,Premium,2024-06-26,3
+CUST01609,Andrea Miller,42,Female,Pune,Headphones,3,17628,17,43893.72,Credit Card,Regular,2024-09-17,1
+CUST01610,Colton Gonzales,49,Male,Mumbai,Printer,4,9522,20,30470.4,Credit Card,VIP,2024-08-17,5
+CUST01611,Timothy Ruiz,48,Male,Bangalore,Speaker,1,7542,7,7014.0599999999995,Cash,VIP,2025-04-17,1
+CUST01612,Angela Baldwin,43,Male,Pune,Camera,2,79258,23,122057.32,Credit Card,VIP,2024-07-17,1
+CUST01613,Scott Woods,25,Female,Hyderabad,Headphones,5,35588,9,161925.4,Net Banking,Premium,2024-08-03,4
+CUST01614,Stephanie Smith,30,Female,Hyderabad,Camera,4,8366,3,32460.08,Cash,VIP,2024-01-14,1
+CUST01615,Lisa Frederick,44,Female,Chennai,Camera,1,53586,16,45012.24,Debit Card,Regular,2025-02-18,1
+CUST01616,Joseph Ryan,49,Male,Mumbai,Printer,4,5298,29,15046.32,Credit Card,Premium,2024-10-19,1
+CUST01617,Ralph Thompson,19,Female,Bangalore,Phone,1,60222,20,48177.6,Cash,Regular,2025-03-14,5
+CUST01618,Jessica Mann,58,Female,Bangalore,Printer,5,6052,20,24208.0,Net Banking,VIP,2024-09-03,4
+CUST01619,Crystal Campbell,35,Female,Kolkata,Speaker,4,51058,27,149089.36,Cash,VIP,2024-09-26,5
+CUST01620,Lauren Houston,51,Female,Jaipur,Printer,4,2204,14,7581.76,Debit Card,Premium,2025-01-30,3
+CUST01621,William Estrada,19,Female,Hyderabad,Printer,5,47548,30,166418.0,Credit Card,Premium,2024-01-11,2
+CUST01622,Jessica Jones,27,Male,Jaipur,Phone,4,78813,3,305794.44,Cash,Premium,2024-03-31,3
+CUST01623,Natasha Long,38,Female,Mumbai,Camera,4,7956,24,24186.239999999998,UPI,VIP,2025-02-07,2
+CUST01624,Edward Wheeler,26,Male,Hyderabad,Headphones,2,61742,27,90143.32,Net Banking,Regular,2024-12-04,5
+CUST01625,Marissa Rodriguez,31,Female,Delhi,Smartwatch,4,26517,24,80611.68,Cash,Premium,2024-12-25,5
+CUST01626,Timothy Shepherd,27,Male,Kolkata,Printer,3,22500,2,66150.0,Debit Card,Premium,2024-04-21,3
+CUST01627,Erin Dudley,41,Male,Mumbai,Printer,2,56544,6,106302.72,Net Banking,Premium,2024-02-04,4
+CUST01628,James Nguyen PhD,40,Male,Kolkata,Phone,1,35530,0,35530.0,Net Banking,VIP,2024-01-03,2
+CUST01629,Angelica Singleton,51,Female,Chennai,Smartwatch,4,56468,4,216837.12,Debit Card,VIP,2024-03-24,2
+CUST01630,Stacey Hobbs,53,Female,Delhi,Camera,5,19560,29,69438.0,Net Banking,VIP,2025-01-11,4
+CUST01631,Kristen Greene,49,Male,Delhi,Headphones,1,50142,24,38107.92,Debit Card,Premium,2024-10-11,1
+CUST01632,Eric Massey,33,Female,Mumbai,Phone,2,38871,10,69967.8,Debit Card,Regular,2025-02-28,5
+CUST01633,Paula Perkins,53,Female,Pune,Smartwatch,2,14173,19,22960.260000000002,Net Banking,Premium,2024-03-01,2
+CUST01634,Christine Jacobs,52,Female,Kolkata,Speaker,1,78571,17,65213.93,Net Banking,VIP,2024-12-31,1
+CUST01635,Courtney Gay,38,Female,Delhi,Printer,5,45998,1,227690.1,Cash,Regular,2024-12-22,1
+CUST01636,Ann Carroll,18,Male,Delhi,Camera,2,58852,16,98871.36,Debit Card,VIP,2024-09-20,3
+CUST01637,Brian Patterson,35,Male,Hyderabad,Camera,3,75501,28,163082.16,Debit Card,Regular,2025-03-28,1
+CUST01638,Mary Kim,60,Male,Pune,Tablet,3,15401,14,39734.58,Credit Card,Premium,2024-03-24,4
+CUST01639,Angela Todd,26,Female,Hyderabad,Smartwatch,5,68151,15,289641.75,Debit Card,Premium,2024-05-12,1
+CUST01640,Timothy Roberson,59,Male,Delhi,Tablet,2,77582,27,113269.72,Net Banking,Regular,2024-01-03,3
+CUST01641,Carly Gutierrez,23,Male,Kolkata,Smartwatch,4,53872,4,206868.48,Credit Card,Regular,2024-07-16,5
+CUST01642,Aimee Guerra,56,Male,Delhi,Speaker,3,34927,23,80681.37,Debit Card,Premium,2024-07-25,1
+CUST01643,Jeffery Moore,57,Female,Hyderabad,Phone,4,79527,26,235399.91999999998,Cash,Regular,2024-09-25,4
+CUST01644,Mark Hardy,32,Male,Jaipur,Printer,1,56447,3,54753.59,UPI,Regular,2025-04-22,3
+CUST01645,Rachel Bush,43,Male,Delhi,Printer,5,42482,13,184796.7,Credit Card,Premium,2024-07-24,3
+CUST01646,Douglas Flores,27,Male,Hyderabad,Phone,2,36435,29,51737.7,UPI,Regular,2024-10-08,1
+CUST01647,Scott Gonzalez,53,Male,Bangalore,Camera,1,77824,25,58368.0,UPI,VIP,2024-12-26,4
+CUST01648,Sarah Guerra,25,Male,Chennai,Laptop,2,46187,27,67433.02,Cash,Regular,2024-01-17,1
+CUST01649,Christine Johnson,29,Female,Delhi,Phone,5,45410,6,213427.0,Cash,Regular,2024-10-08,1
+CUST01650,Rita Ballard,43,Female,Bangalore,Speaker,4,18928,10,68140.8,Credit Card,Regular,2024-10-04,3
+CUST01651,James Jones,54,Male,Delhi,Speaker,1,4089,2,4007.22,Credit Card,VIP,2024-11-21,1
+CUST01652,Emily Thomas,19,Male,Kolkata,Printer,3,1251,12,3302.64,Debit Card,Regular,2024-10-25,1
+CUST01653,Kimberly Mitchell,20,Female,Mumbai,Speaker,5,2981,28,10731.6,Cash,Premium,2025-01-20,5
+CUST01654,Timothy Johnson,40,Male,Pune,Tablet,4,72482,0,289928.0,UPI,Regular,2025-04-03,5
+CUST01655,Tamara Berry,51,Female,Bangalore,Speaker,4,18446,18,60502.88,Cash,VIP,2024-10-03,4
+CUST01656,Alicia Novak,57,Male,Pune,Printer,1,63317,24,48120.92,Cash,Regular,2024-03-03,4
+CUST01657,Lydia Evans,43,Female,Pune,Phone,1,49505,24,37623.8,UPI,Premium,2024-05-03,2
+CUST01658,Brenda Velazquez,25,Male,Hyderabad,Phone,5,25119,29,89172.45,UPI,Regular,2025-04-14,3
+CUST01659,Sandra Rice,50,Male,Bangalore,Printer,2,7463,22,11642.28,Credit Card,Premium,2025-01-06,5
+CUST01660,Donald Booth,41,Female,Hyderabad,Camera,1,67140,2,65797.2,Cash,Premium,2024-07-05,5
+CUST01661,George Vance,18,Male,Jaipur,Printer,2,74088,16,124467.84,Cash,VIP,2024-06-10,2
+CUST01662,Robin Smith,59,Female,Chennai,Laptop,2,5638,13,9810.119999999999,UPI,VIP,2025-04-25,5
+CUST01663,Amber Taylor,42,Female,Mumbai,Camera,5,44697,10,201136.5,Debit Card,VIP,2024-12-05,5
+CUST01664,Lisa Armstrong,26,Male,Mumbai,Headphones,3,57921,15,147698.55,Credit Card,Regular,2025-01-24,1
+CUST01665,Louis Gonzalez,52,Female,Kolkata,Smartwatch,3,60859,7,169796.61,Cash,VIP,2024-05-03,5
+CUST01666,Debra Sims,50,Male,Delhi,Laptop,2,51409,2,100761.64,Net Banking,Regular,2024-10-22,1
+CUST01667,Christopher Harmon,19,Male,Mumbai,Headphones,1,56086,20,44868.8,Debit Card,Regular,2025-03-12,3
+CUST01668,Tamara Nunez,30,Female,Bangalore,Camera,5,67493,25,253098.75,UPI,VIP,2024-06-11,3
+CUST01669,Philip Rodriguez,50,Male,Mumbai,Headphones,2,44788,25,67182.0,Debit Card,VIP,2024-08-17,2
+CUST01670,Edward Mcfarland,30,Female,Kolkata,Headphones,4,65051,30,182142.8,Credit Card,VIP,2024-09-12,1
+CUST01671,Christopher Steele,37,Female,Kolkata,Headphones,2,19047,8,35046.48,Cash,Regular,2024-08-13,5
+CUST01672,Jacob Salas,41,Male,Pune,Phone,5,65352,1,323492.4,Net Banking,Premium,2025-02-10,5
+CUST01673,Elizabeth Perry,36,Female,Mumbai,Smartwatch,4,53663,27,156695.96,Cash,Regular,2024-01-30,1
+CUST01674,Jessica Thomas,48,Male,Hyderabad,Laptop,4,8732,11,31085.92,Debit Card,Regular,2024-01-04,4
+CUST01675,Kerry Hunter,32,Female,Bangalore,Camera,2,44608,28,64235.520000000004,Net Banking,VIP,2024-07-04,3
+CUST01676,Jennifer Mcmahon,23,Male,Kolkata,Printer,4,46930,17,155807.6,Debit Card,VIP,2024-04-13,4
+CUST01677,Collin Hayes,40,Male,Pune,Smartwatch,1,77769,2,76213.62,Cash,Premium,2024-05-06,4
+CUST01678,Betty Butler,50,Female,Hyderabad,Laptop,5,55736,3,270319.6,Cash,VIP,2024-09-10,3
+CUST01679,Michael King,28,Male,Chennai,Printer,3,21829,6,61557.78,UPI,Premium,2024-03-18,5
+CUST01680,Jack Foster,23,Female,Pune,Camera,1,56996,29,40467.16,Credit Card,Premium,2024-09-11,4
+CUST01681,Shawn Rose,55,Female,Chennai,Smartwatch,2,38600,18,63304.0,Debit Card,Regular,2024-02-03,5
+CUST01682,Cynthia Christian,30,Male,Hyderabad,Camera,5,39009,12,171639.6,Net Banking,VIP,2024-12-17,5
+CUST01683,Alan Ward,50,Female,Bangalore,Phone,1,54613,8,50243.96,Credit Card,Regular,2024-03-24,2
+CUST01684,Vanessa Smith,38,Female,Jaipur,Printer,5,47245,22,184255.5,Net Banking,Premium,2025-02-10,5
+CUST01685,John Wallace,22,Male,Jaipur,Speaker,2,15146,17,25142.36,Credit Card,Premium,2024-12-11,2
+CUST01686,David Ritter,55,Female,Jaipur,Camera,1,41638,28,29979.36,Credit Card,Regular,2024-09-29,4
+CUST01687,Nicole Lewis,35,Female,Jaipur,Phone,1,6336,12,5575.68,UPI,Regular,2025-04-30,5
+CUST01688,Bailey Mathis,27,Female,Jaipur,Tablet,2,67579,24,102720.08,Debit Card,VIP,2024-08-11,4
+CUST01689,Jeffery Burke,38,Female,Jaipur,Speaker,2,56998,15,96896.6,Debit Card,Premium,2024-09-02,4
+CUST01690,Latoya Gallegos,55,Female,Delhi,Phone,4,39943,7,148587.96,Credit Card,Premium,2024-09-28,5
+CUST01691,Peter Cowan,20,Male,Pune,Printer,5,69705,17,289275.75,Cash,VIP,2024-11-20,4
+CUST01692,Nicholas Curtis,39,Female,Kolkata,Printer,3,71109,30,149328.9,UPI,Premium,2024-03-13,2
+CUST01693,Scott Davis,30,Female,Pune,Laptop,3,5757,11,15371.19,Credit Card,Premium,2025-05-05,2
+CUST01694,Charles Cox,33,Female,Pune,Tablet,2,42557,6,80007.16,Debit Card,VIP,2024-08-03,4
+CUST01695,Patricia Willis,19,Female,Chennai,Speaker,5,53917,23,207580.45,Net Banking,VIP,2025-04-20,1
+CUST01696,Kelly Mason,55,Female,Bangalore,Tablet,2,63658,4,122223.36,UPI,Regular,2024-12-25,3
+CUST01697,Stephen Tate,58,Male,Bangalore,Phone,1,48722,18,39952.04,Credit Card,VIP,2024-08-21,1
+CUST01698,Martha Davis,29,Female,Mumbai,Laptop,1,57013,12,50171.44,UPI,Premium,2024-07-30,3
+CUST01699,John Castro,60,Female,Kolkata,Headphones,5,59281,8,272692.6,Net Banking,Regular,2024-01-07,4
+CUST01700,Eric Brewer,29,Male,Mumbai,Camera,4,8511,6,32001.36,Net Banking,Premium,2024-07-17,3
+CUST01701,John Jones,60,Female,Delhi,Smartwatch,3,20261,8,55920.36,UPI,VIP,2024-12-19,5
+CUST01702,Joseph Francis,40,Male,Jaipur,Laptop,4,75796,5,288024.8,UPI,Premium,2025-02-23,2
+CUST01703,Melvin Wagner,31,Female,Chennai,Camera,4,27117,29,77012.28,Cash,VIP,2024-07-25,2
+CUST01704,Alexander Donovan,59,Male,Chennai,Speaker,1,74584,10,67125.6,Cash,Regular,2024-04-30,4
+CUST01705,Brittany Odom,24,Male,Hyderabad,Headphones,4,16706,8,61478.08,UPI,Regular,2024-03-01,2
+CUST01706,Victoria Contreras,22,Male,Delhi,Laptop,3,55782,23,128856.42,Credit Card,VIP,2024-06-30,5
+CUST01707,Miss Stephanie Warren DDS,58,Female,Delhi,Laptop,5,76334,26,282435.8,Cash,Regular,2024-08-12,5
+CUST01708,Megan Jackson,28,Male,Kolkata,Smartwatch,4,14847,1,58794.12,Debit Card,VIP,2024-03-15,1
+CUST01709,Katrina Hughes,22,Male,Jaipur,Smartwatch,3,78593,3,228705.63,UPI,Regular,2024-02-18,1
+CUST01710,Timothy Allen,59,Male,Bangalore,Laptop,4,4078,27,11907.76,UPI,Premium,2025-04-06,5
+CUST01711,Candice Espinoza,52,Male,Mumbai,Headphones,4,68591,24,208516.64,Net Banking,Premium,2024-05-01,2
+CUST01712,Jacob Olson,37,Male,Kolkata,Speaker,2,41359,17,68655.94,Credit Card,VIP,2024-05-05,1
+CUST01713,Lawrence Schwartz,24,Female,Chennai,Laptop,2,48659,21,76881.22,Net Banking,Premium,2024-05-17,2
+CUST01714,Ashley Chan,25,Male,Mumbai,Phone,1,23575,2,23103.5,Credit Card,Regular,2025-03-08,4
+CUST01715,Bruce Cervantes,44,Female,Kolkata,Headphones,4,30580,25,91740.0,Debit Card,Premium,2025-01-26,2
+CUST01716,Oscar Hogan,59,Male,Delhi,Smartwatch,2,22183,22,34605.479999999996,Credit Card,Regular,2025-03-14,4
+CUST01717,Sonia Hawkins,53,Female,Hyderabad,Speaker,2,12276,21,19396.08,Cash,Regular,2024-05-16,4
+CUST01718,Rebecca Thompson,60,Female,Jaipur,Tablet,1,57079,29,40526.09,Debit Card,Premium,2025-04-26,2
+CUST01719,Dr. David Castro DDS,23,Male,Delhi,Laptop,2,39997,4,76794.24,Debit Card,VIP,2024-03-09,5
+CUST01720,Deanna Jensen,40,Male,Chennai,Camera,4,18350,11,65326.0,UPI,Regular,2024-09-15,1
+CUST01721,Tiffany Snyder,30,Female,Delhi,Laptop,2,76029,27,111002.34,Cash,VIP,2024-07-19,1
+CUST01722,Michael Schwartz,45,Male,Pune,Speaker,5,59343,17,246273.45,Cash,VIP,2024-03-04,2
+CUST01723,Keith Gutierrez,18,Male,Mumbai,Printer,3,42001,3,122222.91,UPI,Premium,2024-07-15,3
+CUST01724,Edward Reyes,23,Male,Chennai,Headphones,2,79016,19,128005.92,UPI,Premium,2024-10-21,4
+CUST01725,Holly Cordova,59,Male,Bangalore,Phone,1,72383,27,52839.59,Debit Card,VIP,2024-04-08,2
+CUST01726,Michelle Bates,41,Male,Bangalore,Speaker,4,34357,30,96199.6,UPI,VIP,2024-06-18,1
+CUST01727,Erica Caldwell,31,Male,Hyderabad,Laptop,3,55980,30,117558.0,Debit Card,Regular,2025-05-05,2
+CUST01728,Sean Kirk,33,Male,Chennai,Smartwatch,3,6947,1,20632.59,Credit Card,VIP,2024-09-05,2
+CUST01729,David Carpenter,58,Male,Delhi,Printer,1,3032,19,2455.92,Debit Card,VIP,2024-08-29,1
+CUST01730,Ryan Lewis,59,Male,Delhi,Speaker,2,78091,10,140563.8,Net Banking,VIP,2024-09-07,1
+CUST01731,Taylor Kelly,29,Male,Pune,Printer,3,79109,30,166128.9,Cash,VIP,2025-02-05,4
+CUST01732,Carlos Prince,43,Male,Kolkata,Smartwatch,3,17812,3,51832.92,Cash,Premium,2024-04-23,5
+CUST01733,David Brown,50,Male,Hyderabad,Smartwatch,2,59692,12,105057.92,Credit Card,Premium,2024-02-15,2
+CUST01734,Michael Massey,34,Female,Hyderabad,Headphones,3,45738,6,128981.16,Net Banking,Premium,2024-01-28,3
+CUST01735,Jennifer Graham,31,Male,Jaipur,Tablet,1,34823,0,34823.0,Debit Card,VIP,2024-12-15,1
+CUST01736,Michael Garner,24,Male,Delhi,Speaker,5,33790,5,160502.5,Cash,Regular,2024-06-17,4
+CUST01737,Kenneth Garcia,18,Male,Mumbai,Smartwatch,4,20275,26,60014.0,Net Banking,Premium,2024-02-21,5
+CUST01738,Bryan Bruce,31,Female,Mumbai,Tablet,1,7984,8,7345.28,Credit Card,Premium,2025-05-14,3
+CUST01739,Teresa Lucero,27,Male,Bangalore,Phone,2,56128,9,102152.95999999999,Net Banking,Premium,2024-02-13,3
+CUST01740,Jeffrey Humphrey,58,Male,Pune,Camera,3,11591,20,27818.4,Credit Card,VIP,2025-05-09,1
+CUST01741,Michael Grimes,26,Male,Kolkata,Tablet,2,50859,6,95614.92,UPI,Regular,2024-08-09,3
+CUST01742,Alan Clements,29,Male,Jaipur,Printer,2,19170,17,31822.2,UPI,Premium,2025-03-29,2
+CUST01743,Sean Walters,42,Female,Pune,Laptop,4,13889,5,52778.2,Debit Card,Premium,2024-12-02,2
+CUST01744,Shannon Cline,44,Female,Mumbai,Tablet,5,48523,1,240188.85,UPI,Regular,2024-10-25,5
+CUST01745,Ryan Sherman,38,Female,Delhi,Printer,3,36138,6,101909.16,UPI,Premium,2025-01-06,2
+CUST01746,Jennifer Osborne,29,Female,Jaipur,Speaker,3,60996,28,131751.36,Cash,Premium,2024-12-26,1
+CUST01747,Jennifer Lewis,50,Male,Hyderabad,Phone,4,73461,30,205690.8,Cash,VIP,2024-12-27,4
+CUST01748,David Gibson,29,Female,Bangalore,Tablet,4,78877,1,312352.92,Debit Card,Premium,2024-03-25,1
+CUST01749,Felicia Martinez,33,Male,Hyderabad,Headphones,2,60826,1,120435.48,Cash,Premium,2024-05-25,2
+CUST01750,Angela Hamilton,38,Male,Jaipur,Phone,1,30940,30,21658.0,Credit Card,Premium,2024-05-19,3
+CUST01751,Shannon Taylor,46,Female,Kolkata,Phone,1,75967,29,53936.57,Cash,VIP,2025-05-04,1
+CUST01752,Joe Stevenson,50,Female,Delhi,Headphones,4,74960,16,251865.6,Credit Card,Regular,2024-07-22,3
+CUST01753,Christina Castillo,39,Female,Jaipur,Smartwatch,5,79287,19,321112.35,Credit Card,Regular,2024-02-19,5
+CUST01754,Lori Orr,32,Female,Bangalore,Printer,3,2880,0,8640.0,Credit Card,VIP,2024-10-08,3
+CUST01755,Christian Donovan,44,Female,Kolkata,Laptop,3,53844,10,145378.8,Credit Card,VIP,2024-12-25,1
+CUST01756,Anthony Fletcher,25,Female,Delhi,Headphones,3,79285,1,235476.45,Cash,Premium,2024-12-06,1
+CUST01757,Ricky Harris,36,Female,Pune,Printer,5,15477,0,77385.0,Debit Card,Regular,2024-04-25,4
+CUST01758,Wendy Williams,26,Male,Jaipur,Camera,4,57929,22,180738.48,Debit Card,Regular,2024-04-22,4
+CUST01759,Helen Oneill,46,Female,Delhi,Camera,1,51878,5,49284.1,Net Banking,Premium,2025-04-26,5
+CUST01760,Allison West,28,Male,Bangalore,Headphones,2,40077,5,76146.3,UPI,Regular,2024-01-10,2
+CUST01761,Stephanie Taylor,37,Female,Kolkata,Tablet,3,30617,11,81747.39,Debit Card,VIP,2024-07-24,4
+CUST01762,Jeremy Farrell,40,Female,Jaipur,Headphones,1,51867,12,45642.96,Cash,Premium,2024-12-30,4
+CUST01763,Sarah Nichols DDS,59,Female,Pune,Phone,4,79372,22,247640.64,Debit Card,Premium,2024-11-01,4
+CUST01764,Nicholas Leon,31,Female,Kolkata,Headphones,1,46296,28,33333.12,UPI,VIP,2024-10-18,5
+CUST01765,Kristie Lee,46,Female,Pune,Camera,3,48357,9,132014.61,UPI,Regular,2024-12-19,4
+CUST01766,Samantha Anderson,20,Female,Kolkata,Camera,1,6737,2,6602.26,Net Banking,VIP,2024-11-28,4
+CUST01767,William Khan,44,Male,Pune,Tablet,4,45343,3,175930.84,Debit Card,Regular,2024-08-03,3
+CUST01768,Michael Morton,45,Male,Pune,Smartwatch,1,43650,9,39721.5,Cash,Premium,2025-04-26,2
+CUST01769,Elizabeth Russell,55,Male,Delhi,Laptop,1,68754,26,50877.96,Debit Card,Regular,2024-07-11,3
+CUST01770,Jason Cantu,37,Male,Chennai,Camera,5,64152,24,243777.6,Cash,VIP,2024-12-15,3
+CUST01771,Michelle Gibson,52,Male,Chennai,Printer,4,59277,14,203912.88,Credit Card,VIP,2024-11-14,2
+CUST01772,Christopher Gray,54,Female,Chennai,Printer,2,41655,24,63315.6,Debit Card,Regular,2025-05-03,1
+CUST01773,Patty Miller,40,Male,Delhi,Laptop,3,27500,20,66000.0,Cash,Premium,2025-05-14,1
+CUST01774,Jeremy Terrell,51,Male,Chennai,Laptop,5,41520,12,182688.0,UPI,Regular,2024-06-10,4
+CUST01775,Patrick Miller,57,Male,Kolkata,Phone,5,23193,0,115965.0,UPI,Premium,2024-07-22,5
+CUST01776,Karen Dunn,48,Male,Kolkata,Speaker,4,57097,4,219252.48,Net Banking,Regular,2025-04-18,2
+CUST01777,Christopher Lloyd,44,Male,Chennai,Tablet,4,54083,24,164412.32,UPI,Premium,2025-03-29,1
+CUST01778,Erin Oliver,26,Male,Jaipur,Headphones,2,57831,26,85589.88,Credit Card,VIP,2024-09-14,5
+CUST01779,Angela Browning,58,Female,Delhi,Tablet,2,1306,10,2350.8,Debit Card,Premium,2025-05-04,5
+CUST01780,Mrs. Kristin Williams,43,Female,Delhi,Tablet,4,75367,8,277350.56,UPI,Regular,2024-07-12,4
+CUST01781,Marie Decker,54,Male,Bangalore,Speaker,3,60701,9,165713.73,Net Banking,Premium,2024-12-21,2
+CUST01782,Katherine Gibbs,18,Male,Delhi,Camera,2,29343,14,50469.96,UPI,Regular,2024-11-27,3
+CUST01783,Joshua Long,59,Female,Bangalore,Speaker,2,56799,2,111326.04,Cash,Regular,2024-12-23,4
+CUST01784,Mary Gonzalez,39,Female,Delhi,Headphones,3,11444,23,26435.64,Net Banking,VIP,2024-04-27,4
+CUST01785,Andre Sanchez,23,Male,Delhi,Speaker,3,42070,24,95919.6,Cash,Regular,2024-07-12,4
+CUST01786,Timothy Oconnor,49,Male,Hyderabad,Tablet,1,76325,19,61823.25,UPI,VIP,2025-05-05,3
+CUST01787,Sharon Holloway,18,Female,Chennai,Tablet,5,59436,2,291236.4,Debit Card,Premium,2024-04-16,4
+CUST01788,Andrew Curtis,35,Male,Chennai,Smartwatch,5,24520,29,87046.0,Net Banking,Premium,2024-03-24,2
+CUST01789,Thomas Jones,42,Male,Chennai,Phone,2,71535,23,110163.9,UPI,Premium,2024-12-03,3
+CUST01790,Tina Flores,50,Female,Bangalore,Phone,5,4040,26,14948.0,Debit Card,Regular,2024-04-26,1
+CUST01791,Vickie Wilson,27,Female,Bangalore,Headphones,4,49458,23,152330.64,Debit Card,VIP,2024-07-26,2
+CUST01792,Cory Leonard PhD,54,Male,Pune,Phone,1,19175,9,17449.25,UPI,Premium,2024-04-08,5
+CUST01793,Joshua Fox,49,Male,Mumbai,Headphones,5,21928,6,103061.6,Credit Card,Regular,2024-04-26,2
+CUST01794,Kyle White,37,Male,Hyderabad,Phone,2,67926,16,114115.68,Debit Card,VIP,2024-06-16,2
+CUST01795,Dawn Hood,50,Male,Kolkata,Camera,3,74155,1,220240.35,UPI,Regular,2024-07-20,3
+CUST01796,Jessica Mcmahon,18,Male,Chennai,Speaker,3,25884,7,72216.36,Debit Card,Regular,2024-12-20,3
+CUST01797,Molly Tran,42,Female,Pune,Camera,4,49289,2,193212.88,UPI,VIP,2024-08-09,5
+CUST01798,Cheryl Johnson DDS,20,Female,Kolkata,Smartwatch,1,57442,15,48825.7,Debit Card,Premium,2024-10-15,4
+CUST01799,Shelly Perez,20,Female,Chennai,Camera,4,40831,11,145358.36,Net Banking,VIP,2025-04-22,5
+CUST01800,Willie Waller,28,Female,Hyderabad,Camera,1,24629,2,24136.42,Cash,VIP,2024-09-28,5
+CUST01801,Tyler Johnson,53,Female,Hyderabad,Printer,3,19549,4,56301.12,Credit Card,VIP,2024-12-11,1
+CUST01802,William Smith,23,Female,Delhi,Phone,1,15989,20,12791.2,Cash,Premium,2025-01-08,3
+CUST01803,Emily Anderson,40,Female,Pune,Camera,4,62014,29,176119.76,Credit Card,VIP,2024-04-19,5
+CUST01804,Mark Morales,43,Female,Jaipur,Camera,3,37942,14,97890.36,UPI,Regular,2024-07-30,5
+CUST01805,Joshua Martin,33,Female,Bangalore,Tablet,4,4909,18,16101.52,Cash,VIP,2024-04-19,4
+CUST01806,Kimberly Shelton,50,Male,Kolkata,Smartwatch,2,22296,1,44146.08,Debit Card,Premium,2024-03-23,1
+CUST01807,Ryan Blankenship,25,Male,Hyderabad,Headphones,3,19146,10,51694.2,Credit Card,VIP,2024-10-22,4
+CUST01808,Justin Brown,28,Male,Hyderabad,Camera,5,14543,3,70533.55,UPI,Regular,2024-06-13,2
+CUST01809,Lisa Clark,20,Female,Jaipur,Headphones,2,67385,3,130726.9,Net Banking,VIP,2025-01-24,1
+CUST01810,Jeffery Wilkinson,54,Female,Kolkata,Smartwatch,5,34198,11,152181.1,Credit Card,VIP,2025-01-06,2
+CUST01811,Peter Lynch,31,Male,Kolkata,Headphones,5,65860,21,260147.0,Debit Card,VIP,2024-02-10,4
+CUST01812,Andrea Johnson,59,Female,Mumbai,Smartwatch,2,2743,16,4608.24,Credit Card,Premium,2024-04-24,4
+CUST01813,Edwin Robinson,20,Male,Bangalore,Smartwatch,2,74733,30,104626.2,Net Banking,Premium,2024-05-13,1
+CUST01814,Joe Martin,50,Female,Hyderabad,Camera,1,43051,29,30566.21,UPI,Premium,2025-05-12,4
+CUST01815,Ryan Noble,56,Male,Bangalore,Tablet,5,9859,13,42886.65,Cash,Premium,2024-09-21,2
+CUST01816,Dawn Cook,54,Male,Mumbai,Printer,1,8305,21,6560.95,Debit Card,Regular,2024-03-14,5
+CUST01817,Jennifer Perez,27,Male,Pune,Laptop,5,35530,17,147449.5,Cash,VIP,2024-11-13,1
+CUST01818,Kevin Waters,33,Female,Jaipur,Speaker,5,39588,12,174187.2,Cash,Premium,2024-08-12,5
+CUST01819,Sandra Perry,58,Female,Delhi,Tablet,3,27579,12,72808.56,Net Banking,Premium,2024-10-07,4
+CUST01820,Holly Parker,54,Female,Pune,Printer,2,7895,14,13579.4,Cash,Premium,2024-12-01,2
+CUST01821,Kyle Alexander,19,Male,Chennai,Camera,3,28938,15,73791.9,Credit Card,VIP,2025-04-19,2
+CUST01822,Christina Young,38,Female,Jaipur,Smartwatch,4,28701,24,87251.04000000001,UPI,Premium,2024-09-18,2
+CUST01823,Robert Myers,20,Female,Kolkata,Headphones,1,52849,20,42279.2,Debit Card,Premium,2024-01-29,1
+CUST01824,Christopher Arroyo,23,Female,Pune,Speaker,1,17267,19,13986.27,Cash,Premium,2024-09-16,2
+CUST01825,Brittney Lewis,31,Female,Kolkata,Camera,1,49716,11,44247.24,Debit Card,VIP,2024-11-20,5
+CUST01826,Victoria Johnson,20,Female,Mumbai,Phone,3,27914,27,61131.66,Net Banking,Premium,2024-07-16,2
+CUST01827,Jonathan Ellison,24,Male,Pune,Phone,4,29603,5,112491.4,Debit Card,Regular,2024-08-30,3
+CUST01828,Adam Ward,55,Female,Chennai,Camera,2,32107,18,52655.479999999996,UPI,VIP,2025-02-23,3
+CUST01829,Katie Martin,27,Male,Chennai,Laptop,5,29122,3,141241.7,UPI,Premium,2024-10-07,3
+CUST01830,Mark Schneider,41,Male,Jaipur,Headphones,1,65097,9,59238.270000000004,Credit Card,Premium,2024-12-12,1
+CUST01831,Kevin Reed,31,Female,Bangalore,Phone,2,6430,17,10673.8,UPI,Regular,2024-12-30,3
+CUST01832,Justin Leon,20,Male,Chennai,Laptop,3,928,4,2672.64,Credit Card,Premium,2025-04-24,2
+CUST01833,Megan Montgomery,32,Female,Mumbai,Printer,5,40665,2,199258.5,Debit Card,VIP,2024-06-20,1
+CUST01834,Patrick Davis,55,Female,Hyderabad,Camera,5,28787,28,103633.2,Debit Card,Regular,2024-05-30,5
+CUST01835,Anthony Woodard,59,Female,Chennai,Laptop,4,28428,4,109163.52,UPI,Regular,2025-03-10,2
+CUST01836,Wesley Hubbard,50,Male,Pune,Tablet,4,59301,5,225343.8,Credit Card,VIP,2024-02-29,2
+CUST01837,John Baker,29,Male,Jaipur,Smartwatch,1,71818,10,64636.2,Cash,Premium,2024-10-20,3
+CUST01838,Joan Davis,48,Female,Pune,Headphones,3,8645,14,22304.1,Net Banking,Premium,2024-05-07,4
+CUST01839,Brittany Savage,33,Male,Jaipur,Phone,2,55804,8,102679.36,Net Banking,VIP,2025-04-21,5
+CUST01840,Edgar Murphy,18,Male,Delhi,Speaker,4,30923,27,90295.16,Net Banking,Regular,2024-09-03,2
+CUST01841,Natalie Powell,57,Female,Pune,Tablet,2,52524,30,73533.6,Debit Card,Premium,2025-01-11,4
+CUST01842,Jacqueline Curry,57,Female,Bangalore,Camera,2,37209,25,55813.5,Debit Card,VIP,2024-01-05,3
+CUST01843,Donna Thomas,33,Female,Mumbai,Laptop,2,27707,27,40452.22,Debit Card,Premium,2024-05-25,1
+CUST01844,Jamie Bird,30,Male,Bangalore,Camera,4,18688,0,74752.0,Debit Card,VIP,2024-11-13,5
+CUST01845,Miranda Johnson,60,Female,Chennai,Printer,1,43376,3,42074.72,Cash,Premium,2024-07-17,3
+CUST01846,Christopher Snow,33,Male,Bangalore,Laptop,5,27003,10,121513.5,Debit Card,Regular,2024-01-12,5
+CUST01847,Gabrielle Jones,40,Female,Kolkata,Laptop,4,52226,25,156678.0,Cash,Premium,2024-09-25,4
+CUST01848,Kerry Daniel,49,Female,Jaipur,Speaker,2,4011,21,6337.38,Debit Card,Premium,2024-07-08,4
+CUST01849,Adrian Thompson,31,Male,Delhi,Tablet,4,34356,28,98945.28,UPI,Premium,2025-02-20,3
+CUST01850,Michelle Johnson,48,Male,Delhi,Speaker,5,79476,6,373537.2,Net Banking,Regular,2024-09-13,5
+CUST01851,Matthew Preston,29,Male,Chennai,Tablet,1,62053,0,62053.0,Cash,Premium,2025-03-12,1
+CUST01852,David Gomez,29,Male,Delhi,Laptop,1,19246,29,13664.66,Credit Card,VIP,2024-05-27,4
+CUST01853,Elizabeth Brown,53,Male,Jaipur,Laptop,3,71748,10,193719.6,Credit Card,VIP,2024-02-16,1
+CUST01854,Lisa English,35,Female,Bangalore,Speaker,2,60015,12,105626.4,Cash,VIP,2024-11-18,4
+CUST01855,Brandi Tucker,18,Male,Pune,Camera,5,6902,6,32439.4,Debit Card,VIP,2024-12-29,2
+CUST01856,Brenda Rush,43,Male,Pune,Headphones,4,63539,12,223657.28,Debit Card,Premium,2024-05-22,3
+CUST01857,Kimberly Brown,47,Male,Jaipur,Phone,5,10015,26,37055.5,Net Banking,VIP,2025-04-25,1
+CUST01858,Jeremy Cohen,48,Male,Jaipur,Speaker,3,57050,5,162592.5,Cash,Regular,2025-05-08,3
+CUST01859,Luke Scott,41,Male,Hyderabad,Smartwatch,2,7941,18,13023.24,Debit Card,VIP,2024-05-10,4
+CUST01860,Ian Thomas III,49,Male,Delhi,Smartwatch,5,60528,5,287508.0,Credit Card,VIP,2024-10-28,4
+CUST01861,Tara Hicks,57,Male,Hyderabad,Headphones,4,63029,4,242031.36,Cash,Premium,2024-01-10,1
+CUST01862,Michael Moore,34,Male,Delhi,Laptop,3,11101,10,29972.7,Net Banking,VIP,2024-03-01,1
+CUST01863,Lori Thompson,25,Female,Bangalore,Smartwatch,3,7208,8,19894.08,Credit Card,Premium,2025-04-11,5
+CUST01864,Collin Martinez,42,Female,Pune,Tablet,2,1906,12,3354.56,Credit Card,Premium,2025-02-18,4
+CUST01865,Patricia Steele,19,Male,Kolkata,Tablet,4,58236,7,216637.92,Net Banking,Regular,2025-02-09,4
+CUST01866,Kelly Daniel,58,Male,Kolkata,Tablet,3,2510,11,6701.7,UPI,Regular,2024-10-08,2
+CUST01867,William Savage,35,Female,Jaipur,Smartwatch,1,39183,4,37615.68,Debit Card,Regular,2025-04-27,4
+CUST01868,Meagan Medina,56,Male,Hyderabad,Camera,4,51082,21,161419.12,Cash,Regular,2025-01-14,2
+CUST01869,Susan Meadows,49,Female,Mumbai,Laptop,5,33086,26,122418.2,Net Banking,VIP,2025-01-27,1
+CUST01870,Megan Gentry,27,Female,Delhi,Tablet,4,5703,27,16652.760000000002,Credit Card,Premium,2024-02-03,1
+CUST01871,Charles Morales,47,Male,Hyderabad,Laptop,4,74292,7,276366.24,UPI,Regular,2025-04-11,3
+CUST01872,Gina Washington,29,Female,Jaipur,Laptop,4,25243,8,92894.24,UPI,VIP,2024-10-21,5
+CUST01873,Patrick Russo,45,Female,Pune,Camera,3,34633,10,93509.1,Debit Card,Regular,2024-05-01,4
+CUST01874,John Rodriguez,58,Female,Chennai,Tablet,4,54528,9,198481.91999999998,Cash,Premium,2024-10-14,3
+CUST01875,Melissa Martin,22,Male,Hyderabad,Laptop,3,28284,6,79760.88,Credit Card,Regular,2024-12-17,3
+CUST01876,Christopher Rose,44,Male,Kolkata,Printer,2,2439,16,4097.52,Net Banking,Regular,2025-04-10,2
+CUST01877,Jonathan Watson,23,Female,Pune,Speaker,5,49062,3,237950.7,Debit Card,VIP,2024-06-01,5
+CUST01878,Ariel Suarez,25,Female,Hyderabad,Speaker,5,45379,10,204205.5,UPI,Premium,2024-02-05,3
+CUST01879,Brian Best,52,Female,Bangalore,Camera,5,62419,20,249676.0,Credit Card,VIP,2025-05-05,5
+CUST01880,Karen Rodriguez,28,Male,Mumbai,Phone,5,22437,9,102088.35,Credit Card,VIP,2024-07-15,2
+CUST01881,Adam Rivera,40,Female,Hyderabad,Laptop,5,44152,13,192061.2,UPI,VIP,2025-04-07,5
+CUST01882,Tammy Grimes,59,Male,Jaipur,Speaker,1,24425,16,20517.0,Net Banking,Regular,2024-02-27,5
+CUST01883,Angela Sawyer,21,Male,Jaipur,Smartwatch,2,11465,8,21095.6,Cash,Premium,2024-02-01,5
+CUST01884,Rita Austin,31,Female,Jaipur,Phone,2,37076,5,70444.4,Cash,Regular,2025-02-05,5
+CUST01885,James Travis,36,Female,Jaipur,Phone,4,31832,4,122234.88,Debit Card,VIP,2024-06-06,4
+CUST01886,Lori Hernandez,38,Male,Bangalore,Smartwatch,2,41798,22,65204.880000000005,Cash,Regular,2024-02-01,4
+CUST01887,Stacy Mullen,24,Male,Hyderabad,Phone,5,28212,22,110026.8,Net Banking,VIP,2024-11-27,3
+CUST01888,Ryan Anderson,30,Male,Jaipur,Phone,2,29082,10,52347.6,UPI,VIP,2024-04-19,5
+CUST01889,Allison Johnson,43,Male,Kolkata,Laptop,5,17241,1,85342.95,UPI,Regular,2024-06-21,4
+CUST01890,Brandon Hunter,34,Female,Bangalore,Printer,3,35757,0,107271.0,Net Banking,Premium,2025-03-31,3
+CUST01891,Madeline White,59,Female,Hyderabad,Speaker,4,9538,4,36625.92,Debit Card,Premium,2025-02-11,2
+CUST01892,Michael Chen,42,Male,Bangalore,Printer,3,44934,2,132105.96,Debit Card,Regular,2024-11-09,5
+CUST01893,Andrew Serrano,47,Female,Chennai,Headphones,4,74882,2,293537.44,Net Banking,Regular,2024-01-21,3
+CUST01894,William Mccall,53,Female,Hyderabad,Headphones,1,25528,7,23741.04,Net Banking,Premium,2024-04-21,4
+CUST01895,William Hendricks,35,Female,Pune,Phone,1,16640,3,16140.8,Debit Card,Regular,2024-03-10,3
+CUST01896,Daniel Mclaughlin,18,Female,Bangalore,Speaker,4,8881,23,27353.48,UPI,Premium,2024-11-21,3
+CUST01897,Kimberly Byrd,23,Female,Bangalore,Tablet,3,12409,5,35365.65,Net Banking,Premium,2024-08-07,3
+CUST01898,Adam Hines,25,Male,Chennai,Phone,5,22708,0,113540.0,Credit Card,VIP,2024-11-20,4
+CUST01899,Brandon Archer,30,Female,Mumbai,Printer,5,28992,24,110169.6,Net Banking,VIP,2025-02-01,1
+CUST01900,Grace Pennington,40,Female,Jaipur,Printer,4,42897,4,164724.48,Net Banking,VIP,2025-02-14,5
+CUST01901,Cheyenne Lowe,22,Male,Mumbai,Laptop,5,10481,8,48212.6,Cash,Regular,2024-08-19,3
+CUST01902,Amanda Serrano,38,Male,Delhi,Tablet,3,19964,4,57496.32,Cash,Regular,2024-02-03,2
+CUST01903,Kevin Nash,50,Male,Jaipur,Speaker,2,26382,27,38517.72,Net Banking,Premium,2025-05-03,5
+CUST01904,Andrew Vasquez,33,Female,Kolkata,Speaker,1,9440,27,6891.2,Cash,Premium,2024-12-17,4
+CUST01905,Donna Cox,60,Male,Kolkata,Tablet,5,44305,3,214879.25,Cash,VIP,2024-10-25,3
+CUST01906,Tyler Perkins,40,Female,Jaipur,Camera,3,38633,7,107786.07,Debit Card,Premium,2024-03-25,1
+CUST01907,Richard Parker,24,Female,Pune,Tablet,5,60980,13,265263.0,Credit Card,Premium,2025-02-02,5
+CUST01908,Joseph Jackson,21,Male,Kolkata,Laptop,1,63787,28,45926.64,Cash,Premium,2025-01-17,1
+CUST01909,Erika Ferguson,50,Male,Delhi,Tablet,1,14906,20,11924.8,Net Banking,Premium,2024-05-20,3
+CUST01910,Phillip Roberts,29,Male,Pune,Speaker,5,40202,27,146737.3,Cash,VIP,2024-08-30,3
+CUST01911,Savannah Williams,35,Male,Mumbai,Smartwatch,2,77716,21,122791.28,UPI,Premium,2024-07-21,4
+CUST01912,Angelica Smith,21,Female,Bangalore,Tablet,5,71557,0,357785.0,UPI,Premium,2024-10-16,5
+CUST01913,Robert Maddox,56,Female,Bangalore,Smartwatch,3,67931,25,152844.75,Debit Card,Premium,2025-04-17,3
+CUST01914,Aaron Dominguez,38,Female,Kolkata,Tablet,5,15114,10,68013.0,UPI,VIP,2024-09-12,2
+CUST01915,Ronnie Combs,36,Male,Chennai,Tablet,4,41140,13,143167.2,Credit Card,VIP,2024-05-12,4
+CUST01916,Scott Thompson,53,Female,Mumbai,Tablet,2,55716,18,91374.24,Cash,VIP,2024-12-05,3
+CUST01917,Breanna Gonzalez,50,Female,Chennai,Speaker,4,13301,0,53204.0,UPI,Regular,2025-01-27,3
+CUST01918,Ian Alexander,59,Male,Kolkata,Speaker,2,56174,15,95495.8,UPI,Regular,2024-08-03,2
+CUST01919,Tony Moore,29,Female,Hyderabad,Camera,1,4018,0,4018.0,Net Banking,VIP,2025-01-16,5
+CUST01920,Isaac Curtis,22,Female,Jaipur,Camera,2,45305,18,74300.2,Credit Card,Regular,2024-02-14,2
+CUST01921,Willie Clark,29,Female,Hyderabad,Printer,5,72964,6,342930.8,UPI,Premium,2024-06-05,4
+CUST01922,Joseph Cardenas,54,Female,Delhi,Phone,1,11438,17,9493.54,Cash,VIP,2024-07-31,3
+CUST01923,James Savage,60,Male,Jaipur,Printer,1,51795,27,37810.35,Credit Card,Premium,2024-05-08,4
+CUST01924,Kendra Little,35,Female,Pune,Phone,1,74895,5,71150.25,Net Banking,Regular,2024-09-10,5
+CUST01925,Christopher Patrick,35,Male,Pune,Phone,5,37679,9,171439.45,Debit Card,Premium,2024-01-14,5
+CUST01926,Christian Jones,55,Male,Chennai,Tablet,1,74282,29,52740.22,Cash,Regular,2024-06-19,3
+CUST01927,William Wells,47,Male,Bangalore,Camera,4,17177,2,67333.84,Credit Card,VIP,2024-11-17,2
+CUST01928,Michael Hart,49,Male,Kolkata,Phone,1,61795,14,53143.7,UPI,VIP,2024-09-19,3
+CUST01929,Joel Rowland,31,Female,Bangalore,Headphones,4,17327,30,48515.6,Debit Card,Premium,2024-10-18,4
+CUST01930,Bryan Mora,37,Female,Pune,Printer,2,55554,8,102219.36,Cash,Regular,2024-02-29,5
+CUST01931,Brooke Herrera,20,Male,Hyderabad,Laptop,2,15056,27,21981.760000000002,UPI,VIP,2025-05-14,3
+CUST01932,Jeffrey Foster,20,Female,Kolkata,Tablet,1,42879,5,40735.05,Credit Card,VIP,2025-04-11,4
+CUST01933,Jeffrey Dunlap,48,Male,Hyderabad,Phone,5,70783,16,297288.6,Credit Card,VIP,2025-03-18,3
+CUST01934,Kevin Smith,23,Female,Chennai,Phone,5,46299,29,164361.45,Cash,VIP,2024-08-18,1
+CUST01935,Brianna Williams,30,Female,Mumbai,Camera,5,59293,11,263853.85,Net Banking,Regular,2024-06-29,3
+CUST01936,Ryan Thomas,38,Male,Pune,Laptop,4,28075,23,86471.0,Cash,Regular,2024-08-07,2
+CUST01937,Natalie Tran,24,Male,Chennai,Tablet,5,11873,29,42149.15,UPI,Regular,2024-11-13,4
+CUST01938,Matthew Nelson,57,Male,Delhi,Phone,2,42069,1,83296.62,UPI,Regular,2024-11-23,1
+CUST01939,Edward Jones,26,Male,Mumbai,Laptop,5,8307,10,37381.5,Credit Card,VIP,2024-11-09,4
+CUST01940,Dr. Ricky Palmer,55,Female,Pune,Camera,1,45076,20,36060.8,Net Banking,VIP,2024-01-04,4
+CUST01941,Amanda Palmer,23,Male,Jaipur,Camera,5,67930,24,258134.0,UPI,VIP,2025-04-16,4
+CUST01942,Matthew Thomas,38,Male,Chennai,Speaker,3,11367,7,31713.93,Credit Card,VIP,2024-11-16,3
+CUST01943,Mary Fisher,45,Male,Hyderabad,Laptop,1,29775,11,26499.75,Credit Card,Premium,2024-10-31,4
+CUST01944,Eric Allen,32,Male,Jaipur,Speaker,3,13203,10,35648.1,Debit Card,Premium,2024-10-04,2
+CUST01945,Courtney Mcgee,51,Male,Mumbai,Speaker,4,1971,2,7726.32,Cash,VIP,2024-09-14,4
+CUST01946,John Mccann,19,Female,Delhi,Tablet,5,4572,6,21488.4,UPI,Premium,2024-02-20,2
+CUST01947,David Scott,26,Female,Mumbai,Laptop,2,24279,27,35447.34,UPI,Premium,2024-11-04,1
+CUST01948,Adam Moore,49,Female,Chennai,Smartwatch,3,61720,26,137018.4,UPI,Regular,2024-08-07,2
+CUST01949,Terry Chavez,25,Male,Delhi,Speaker,1,57035,0,57035.0,Debit Card,Premium,2024-01-05,1
+CUST01950,Travis Smith,24,Male,Jaipur,Smartwatch,4,731,15,2485.4,UPI,Premium,2024-12-29,4
+CUST01951,Roberto Montgomery,25,Male,Mumbai,Printer,5,74002,15,314508.5,UPI,VIP,2025-02-22,3
+CUST01952,Adriana Griffin,24,Male,Mumbai,Tablet,5,703,27,2565.95,Cash,VIP,2024-09-29,4
+CUST01953,Emily Floyd,55,Female,Kolkata,Camera,1,5711,27,4169.03,Net Banking,VIP,2024-02-04,1
+CUST01954,Karla Robinson,57,Male,Hyderabad,Phone,5,52609,4,252523.2,Debit Card,Premium,2024-11-05,3
+CUST01955,Sarah Mcdowell,40,Male,Kolkata,Headphones,3,65893,8,181864.68,Net Banking,Premium,2024-05-05,5
+CUST01956,Jordan Adams,57,Female,Hyderabad,Smartwatch,3,33663,5,95939.55,UPI,Premium,2024-08-09,1
+CUST01957,Joan Williams,60,Male,Delhi,Phone,4,45052,28,129749.76000000001,Debit Card,Regular,2024-10-22,4
+CUST01958,Cindy Berger,57,Male,Bangalore,Camera,4,70110,17,232765.2,Debit Card,VIP,2025-02-07,2
+CUST01959,Daniel Gonzalez,38,Female,Delhi,Camera,2,63155,8,116205.2,Cash,Premium,2025-05-12,1
+CUST01960,Joseph Martinez,26,Male,Kolkata,Tablet,3,30944,24,70552.32,Credit Card,Premium,2025-03-28,2
+CUST01961,Victor Webb,18,Female,Mumbai,Tablet,1,47112,22,36747.36,Credit Card,Premium,2024-04-21,2
+CUST01962,Susan Mitchell,57,Female,Kolkata,Camera,1,59916,26,44337.84,UPI,Premium,2024-07-09,4
+CUST01963,Logan Graves,48,Male,Delhi,Printer,4,7794,28,22446.72,Net Banking,Premium,2024-06-22,5
+CUST01964,Jeffrey Anderson,60,Male,Delhi,Tablet,5,24491,4,117556.8,Debit Card,Premium,2024-03-25,1
+CUST01965,Stephanie Hunter,25,Male,Delhi,Laptop,4,14749,13,51326.520000000004,Credit Card,VIP,2024-08-17,5
+CUST01966,Erica Davis,39,Male,Mumbai,Tablet,4,13963,1,55293.48,UPI,Premium,2024-02-25,5
+CUST01967,Linda Stephens,20,Male,Chennai,Camera,2,8903,9,16203.46,UPI,VIP,2024-10-30,3
+CUST01968,Andrew Brown,46,Male,Pune,Phone,2,44126,2,86486.96,Debit Card,VIP,2024-01-22,2
+CUST01969,Meredith Campbell,20,Female,Kolkata,Printer,5,9613,0,48065.0,Cash,Premium,2025-03-19,5
+CUST01970,Austin Watts,59,Male,Hyderabad,Phone,5,6043,20,24172.0,Credit Card,Premium,2024-04-08,3
+CUST01971,Randy Ayala,25,Male,Jaipur,Camera,2,63312,8,116494.08,Cash,Regular,2024-08-15,4
+CUST01972,Laura Frazier,24,Male,Hyderabad,Smartwatch,2,40441,10,72793.8,Debit Card,VIP,2024-11-21,3
+CUST01973,Charles Clark,45,Male,Kolkata,Speaker,4,45107,7,167798.04,Cash,Premium,2024-12-05,3
+CUST01974,Daniel Parker,25,Female,Chennai,Printer,3,71779,28,155042.64,Net Banking,Regular,2025-02-28,3
+CUST01975,Malik Pearson,59,Male,Jaipur,Printer,2,59421,13,103392.54000000001,UPI,VIP,2025-02-27,2
+CUST01976,Kimberly Davis,50,Male,Mumbai,Camera,4,34040,6,127990.4,UPI,VIP,2024-03-20,1
+CUST01977,Maria Peters,22,Female,Kolkata,Printer,5,25931,9,117986.05,Cash,Premium,2025-02-02,5
+CUST01978,Diane Welch,56,Female,Bangalore,Phone,2,71921,13,125142.54000000001,UPI,Premium,2024-08-06,4
+CUST01979,Joseph Stephens,50,Female,Jaipur,Printer,1,56469,20,45175.2,Credit Card,Premium,2025-02-04,4
+CUST01980,Leslie Thomas,60,Female,Pune,Speaker,5,38005,28,136818.0,UPI,VIP,2024-01-01,5
+CUST01981,Jordan Harris,40,Female,Pune,Speaker,5,50082,13,217856.7,Debit Card,Regular,2024-04-05,4
+CUST01982,Timothy Bishop,57,Male,Delhi,Laptop,3,5067,16,12768.84,UPI,Premium,2024-12-28,1
+CUST01983,Gabrielle Logan,26,Male,Mumbai,Phone,1,67070,29,47619.7,Debit Card,Regular,2024-11-08,4
+CUST01984,Joseph Schultz,33,Female,Mumbai,Speaker,1,37494,24,28495.440000000002,Net Banking,Regular,2024-05-17,4
+CUST01985,Jeremy Miller,28,Male,Kolkata,Speaker,4,69303,24,210681.12,Credit Card,Regular,2024-09-25,3
+CUST01986,Matthew Adams,41,Male,Chennai,Headphones,1,34882,23,26859.14,Debit Card,Premium,2025-03-10,2
+CUST01987,Eric Taylor,59,Female,Delhi,Speaker,2,10845,10,19521.0,Credit Card,VIP,2024-10-22,4
+CUST01988,Laurie Perkins,55,Male,Chennai,Headphones,2,41571,7,77322.06,Net Banking,Premium,2024-09-22,1
+CUST01989,Lindsay Fuller,47,Male,Bangalore,Smartwatch,1,19264,15,16374.4,UPI,Premium,2024-05-22,4
+CUST01990,Kristen Castaneda,52,Male,Bangalore,Phone,1,34223,9,31142.93,Debit Card,Premium,2024-02-06,4
+CUST01991,Andrea Vance,42,Female,Hyderabad,Speaker,4,73501,18,241083.28,Net Banking,VIP,2024-11-17,4
+CUST01992,William Donovan,57,Male,Hyderabad,Laptop,1,31328,5,29761.6,UPI,VIP,2024-12-09,4
+CUST01993,Gerald Best,33,Female,Delhi,Phone,1,41384,3,40142.48,Net Banking,Regular,2025-05-10,3
+CUST01994,Holly Mack,24,Female,Pune,Smartwatch,3,68379,27,149750.01,Credit Card,Regular,2024-09-14,3
+CUST01995,Steven Morales,52,Female,Bangalore,Camera,2,27643,6,51968.84,Cash,VIP,2024-05-13,3
+CUST01996,Crystal Hill,38,Male,Delhi,Phone,1,33273,19,26951.13,Net Banking,VIP,2024-06-09,1
+CUST01997,Holly Jenkins,43,Male,Chennai,Tablet,4,40367,10,145321.2,UPI,Premium,2024-01-26,2
+CUST01998,Kelly Brown,29,Male,Delhi,Speaker,5,11111,29,39444.05,Credit Card,VIP,2024-07-25,2
+CUST01999,Robin Barry,59,Female,Bangalore,Laptop,1,18265,20,14612.0,Debit Card,Premium,2025-02-08,5
+CUST02000,Sara Joseph,46,Male,Hyderabad,Speaker,3,55157,21,130722.09,UPI,Premium,2024-01-05,5
